@@ -1,0 +1,1851 @@
+s.no,Age,Gender,Occupation,Mental_Health_Condition,Severity,Consultation_History,Stress_Level,Sleep_Hours,Work_Hours,Physical_Activity_Hours,State,Year,Type of Mental Disorder,Occupation,"New Cases / 100,000"
+1,36,Non-binary,Sales,No,Medium,Yes,Medium,7.1,46,5,Jammu & Kashmir and Ladakh,2024,Anxiety disorders,School Student,363
+2,34,Female,Education,Yes,None,No,Low,7.5,47,8,Arunachal Pradesh,2024,Anxiety disorders,School Student,363
+3,65,Non-binary,Sales,Yes,High,No,Low,8.4,58,10,Uttarakhand,2024,Anxiety disorders,School Student,363
+4,34,Male,Other,No,Low,No,Medium,9.8,30,2,Himachal Pradesh,2024,Anxiety disorders,School Student,361
+5,22,Female,Healthcare,Yes,Low,No,Medium,4.9,62,5,Other Union Territories,2024,Anxiety disorders,School Student,362
+6,64,Non-binary,IT,Yes,High,No,High,6.3,34,0,Andhra Pradesh,2024,Anxiety disorders,School Student,363
+7,26,Female,Engineering,No,Medium,No,Medium,5.1,58,6,Assam,2024,Anxiety disorders,School Student,365
+8,57,Male,IT,Yes,Medium,Yes,High,4.2,57,9,Delhi,2024,Anxiety disorders,School Student,360
+9,25,Male,Education,Yes,None,No,Medium,6.7,67,9,Goa,2024,Anxiety disorders,School Student,253
+10,65,Non-binary,Healthcare,No,None,Yes,Low,8.9,57,6,Haryana,2024,Anxiety disorders,School Student,362
+11,52,Female,Other,No,None,No,Medium,8.3,79,10,Karnataka,2024,Anxiety disorders,School Student,362
+12,23,Male,Engineering,Yes,None,No,High,5.7,57,2,Kerala,2024,Anxiety disorders,School Student,421
+13,36,Female,Finance,Yes,None,No,Low,4.1,77,5,Maharashtra,2024,Anxiety disorders,School Student,361
+14,30,Non-binary,Other,No,None,Yes,High,9.9,58,2,Manipur,2024,Anxiety disorders,School Student,437
+15,30,Female,Other,Yes,None,No,High,6.9,40,2,Meghalaya,2024,Anxiety disorders,School Student,363
+16,23,Female,Finance,No,None,No,Low,9.5,39,9,Mizoram,2024,Anxiety disorders,School Student,362
+17,18,Prefer not to say,Education,Yes,None,No,Medium,8.8,74,5,Nagaland,2024,Anxiety disorders,School Student,363
+18,30,Male,Sales,No,High,Yes,High,8,38,9,Odisha,2024,Anxiety disorders,School Student,363
+19,53,Prefer not to say,Engineering,No,High,No,Low,6.9,50,4,Punjab,2024,Anxiety disorders,School Student,320
+20,42,Non-binary,Education,Yes,High,No,Low,8.5,36,2,Rajasthan,2024,Anxiety disorders,School Student,406
+21,23,Male,Finance,No,None,No,Low,5.7,58,2,Sikkim,2024,Anxiety disorders,School Student,362
+22,50,Non-binary,Finance,Yes,High,Yes,Low,5.1,69,3,Tamil Nadu,2024,Anxiety disorders,School Student,328
+23,65,Male,IT,No,None,Yes,Medium,7,53,5,Tripura,2024,Anxiety disorders,School Student,363
+24,60,Female,Engineering,Yes,Medium,No,High,7.1,39,9,West Bengal,2024,Anxiety disorders,School Student,342
+25,35,Male,Healthcare,Yes,Low,No,High,6.4,65,6,Bihar,2024,Anxiety disorders,School Student,362
+26,49,Male,Healthcare,Yes,None,No,High,6.6,74,3,Chhattisgarh,2024,Anxiety disorders,School Student,249
+27,47,Prefer not to say,Finance,Yes,Medium,No,Low,5.7,30,0,Jharkhand,2024,Anxiety disorders,School Student,418
+28,63,Female,Engineering,No,Low,No,Medium,5.5,32,1,Madhya Pradesh,2024,Anxiety disorders,School Student,260
+29,26,Female,Education,Yes,None,Yes,High,4.5,54,6,Uttar Pradesh,2024,Anxiety disorders,School Student,309
+30,34,Prefer not to say,IT,No,Medium,Yes,High,9.3,48,8,Gujarat,2024,Anxiety disorders,School Student,295
+31,18,Non-binary,Sales,No,None,Yes,Medium,9.2,67,3,Telangana,2024,Anxiety disorders,School Student,363
+32,20,Non-binary,Engineering,Yes,Medium,Yes,High,8.9,77,7,Jammu & Kashmir and Ladakh,2024,Anxiety disorders,School Student,553
+33,45,Prefer not to say,Sales,No,None,No,Low,8,70,10,Arunachal Pradesh,2024,Anxiety disorders,School Student,555
+34,40,Non-binary,Healthcare,Yes,None,No,Low,4.7,33,3,Uttarakhand,2024,Anxiety disorders,School Student,555
+35,56,Prefer not to say,Finance,Yes,Low,No,Low,4.1,67,5,Himachal Pradesh,2024,Anxiety disorders,School Student,554
+36,36,Non-binary,Engineering,Yes,Low,Yes,Medium,7.5,56,7,Other Union Territories,2024,Anxiety disorders,School Student,554
+37,42,Female,Education,Yes,Low,No,High,7.8,56,0,Andhra Pradesh,2024,Anxiety disorders,School Student,555
+38,39,Non-binary,IT,Yes,None,Yes,High,4.2,76,10,Assam,2024,Anxiety disorders,School Student,552
+39,48,Female,Other,No,None,No,Low,10,67,3,Delhi,2024,Anxiety disorders,School Student,554
+40,36,Non-binary,Engineering,No,None,Yes,Medium,4.9,56,8,Goa,2024,Anxiety disorders,School Student,389
+41,53,Male,Engineering,No,Low,No,Low,4.6,56,10,Haryana,2024,Anxiety disorders,School Student,553
+42,46,Non-binary,Sales,Yes,None,Yes,Low,6.8,42,0,Karnataka,2024,Anxiety disorders,School Student,551
+43,39,Prefer not to say,Sales,No,None,No,Low,8.5,45,7,Kerala,2024,Anxiety disorders,School Student,738
+44,30,Female,Education,Yes,Medium,No,Low,8.6,50,3,Maharashtra,2024,Anxiety disorders,School Student,553
+45,25,Female,Engineering,Yes,None,Yes,High,9.4,54,7,Manipur,2024,Anxiety disorders,School Student,739
+46,64,Female,Other,No,Low,No,Low,6,65,2,Meghalaya,2024,Anxiety disorders,School Student,555
+47,59,Male,Other,Yes,None,No,Medium,6.1,44,0,Mizoram,2024,Anxiety disorders,School Student,553
+48,43,Male,Engineering,Yes,Low,Yes,Low,4.3,38,8,Nagaland,2024,Anxiety disorders,School Student,554
+49,49,Male,Education,Yes,Medium,Yes,High,6.8,36,10,Odisha,2024,Anxiety disorders,School Student,554
+50,58,Non-binary,Finance,No,Low,Yes,Low,5.1,45,3,Punjab,2024,Anxiety disorders,School Student,491
+51,60,Non-binary,Other,Yes,None,Yes,Low,8.9,75,8,Rajasthan,2024,Anxiety disorders,School Student,598
+52,22,Non-binary,IT,Yes,High,Yes,High,4.8,50,8,Sikkim,2024,Anxiety disorders,School Student,552
+53,43,Non-binary,Other,No,Low,No,Low,9.8,70,9,Tamil Nadu,2024,Anxiety disorders,School Student,552
+54,45,Non-binary,Finance,Yes,None,Yes,Medium,6.3,52,9,Tripura,2024,Anxiety disorders,School Student,553
+55,65,Non-binary,Other,Yes,None,Yes,Low,9.7,71,5,West Bengal,2024,Anxiety disorders,School Student,621
+56,38,Prefer not to say,Other,No,Low,Yes,Low,7.1,38,0,Bihar,2024,Anxiety disorders,School Student,555
+57,65,Male,Education,Yes,None,No,Medium,8.4,52,3,Chhattisgarh,2024,Anxiety disorders,School Student,408
+58,54,Non-binary,Education,No,None,Yes,Medium,6,71,10,Jharkhand,2024,Anxiety disorders,School Student,599
+59,24,Prefer not to say,Finance,No,None,Yes,Medium,9.7,46,0,Madhya Pradesh,2024,Anxiety disorders,School Student,389
+60,50,Non-binary,Sales,Yes,None,Yes,High,7.4,69,9,Uttar Pradesh,2024,Anxiety disorders,School Student,545
+61,36,Male,Education,No,None,Yes,Low,4.4,41,4,Gujarat,2024,Anxiety disorders,School Student,515
+62,32,Prefer not to say,Healthcare,Yes,None,No,Low,9.5,50,2,Telangana,2024,Anxiety disorders,School Student,552
+63,21,Male,Sales,Yes,None,No,Low,9.4,72,3,Jammu & Kashmir and Ladakh,2024,Bipolar disorder,School Student,52
+64,18,Female,Other,No,Medium,Yes,Medium,9,31,6,Arunachal Pradesh,2024,Bipolar disorder,School Student,53
+65,62,Female,Sales,Yes,High,No,High,9.7,42,6,Uttarakhand,2024,Bipolar disorder,School Student,53
+66,30,Prefer not to say,Engineering,No,None,Yes,High,9.3,72,7,Himachal Pradesh,2024,Bipolar disorder,School Student,52
+67,61,Prefer not to say,Sales,Yes,None,Yes,Medium,7.7,50,1,Other Union Territories,2024,Bipolar disorder,School Student,52
+68,56,Male,Engineering,No,Low,Yes,Low,4.8,64,0,Andhra Pradesh,2024,Bipolar disorder,School Student,52
+69,44,Non-binary,IT,Yes,None,Yes,High,8.2,67,10,Assam,2024,Bipolar disorder,School Student,53
+70,33,Non-binary,Sales,Yes,None,No,High,4.6,44,1,Delhi,2024,Bipolar disorder,School Student,52
+71,30,Prefer not to say,Education,No,Low,No,Low,7.3,78,3,Goa,2024,Bipolar disorder,School Student,51
+72,62,Male,Education,Yes,None,Yes,Low,5.5,74,6,Haryana,2024,Bipolar disorder,School Student,52
+73,38,Non-binary,Other,Yes,None,Yes,Medium,7.3,39,7,Karnataka,2024,Bipolar disorder,School Student,52
+74,55,Non-binary,Engineering,No,Medium,Yes,Low,9,46,0,Kerala,2024,Bipolar disorder,School Student,51
+75,30,Non-binary,IT,Yes,High,No,High,4.3,33,6,Maharashtra,2024,Bipolar disorder,School Student,52
+76,47,Prefer not to say,Education,No,Medium,Yes,High,7.7,31,10,Manipur,2024,Bipolar disorder,School Student,52
+77,28,Male,Healthcare,Yes,High,Yes,Medium,4.9,68,4,Meghalaya,2024,Bipolar disorder,School Student,52
+78,65,Female,Education,No,Low,No,High,7.7,44,1,Mizoram,2024,Bipolar disorder,School Student,52
+79,50,Female,Sales,Yes,Low,Yes,Medium,7,43,9,Nagaland,2024,Bipolar disorder,School Student,52
+80,22,Male,IT,Yes,Low,No,Low,9.7,45,0,Odisha,2024,Bipolar disorder,School Student,53
+81,28,Male,Other,No,Low,Yes,Medium,7.3,67,8,Punjab,2024,Bipolar disorder,School Student,52
+82,37,Non-binary,Education,No,Low,Yes,Low,9.5,43,1,Rajasthan,2024,Bipolar disorder,School Student,53
+83,44,Non-binary,Other,Yes,High,No,Medium,7.1,63,8,Sikkim,2024,Bipolar disorder,School Student,52
+84,27,Non-binary,Finance,Yes,None,No,Low,6.4,71,7,Tamil Nadu,2024,Bipolar disorder,School Student,41
+85,44,Prefer not to say,Engineering,Yes,Medium,Yes,High,6.6,42,3,Tripura,2024,Bipolar disorder,School Student,52
+86,25,Female,Healthcare,No,None,Yes,Medium,9.2,39,0,West Bengal,2024,Bipolar disorder,School Student,52
+87,36,Female,Education,Yes,None,Yes,High,6.2,46,4,Bihar,2024,Bipolar disorder,School Student,53
+88,42,Non-binary,Other,Yes,None,Yes,High,7,56,0,Chhattisgarh,2024,Bipolar disorder,School Student,53
+89,46,Female,Finance,No,Low,No,Medium,7.4,50,4,Jharkhand,2024,Bipolar disorder,School Student,53
+90,22,Non-binary,Engineering,Yes,Low,No,Medium,4.9,58,9,Madhya Pradesh,2024,Bipolar disorder,School Student,53
+91,54,Female,Other,No,None,Yes,Low,6.2,76,6,Uttar Pradesh,2024,Bipolar disorder,School Student,53
+92,51,Prefer not to say,Engineering,Yes,Medium,No,Medium,6.4,47,9,Gujarat,2024,Bipolar disorder,School Student,52
+93,64,Prefer not to say,Engineering,Yes,None,No,High,5.4,71,7,Telangana,2024,Bipolar disorder,School Student,52
+94,58,Prefer not to say,Other,Yes,None,No,Medium,5.4,52,10,Jammu & Kashmir and Ladakh,2024,Bipolar disorder,School Student,46
+95,53,Non-binary,Engineering,No,Medium,Yes,Low,7.7,79,7,Arunachal Pradesh,2024,Bipolar disorder,School Student,47
+96,31,Male,Healthcare,Yes,None,Yes,Medium,6,61,3,Uttarakhand,2024,Bipolar disorder,School Student,47
+97,53,Male,Engineering,Yes,None,No,Low,7,76,10,Himachal Pradesh,2024,Bipolar disorder,School Student,46
+98,44,Male,Healthcare,Yes,None,No,Medium,5.6,46,8,Other Union Territories,2024,Bipolar disorder,School Student,46
+99,57,Female,IT,No,Medium,No,Low,9.4,44,3,Andhra Pradesh,2024,Bipolar disorder,School Student,47
+100,32,Prefer not to say,IT,Yes,None,Yes,Medium,9.2,68,8,Assam,2024,Bipolar disorder,School Student,48
+101,27,Prefer not to say,Healthcare,Yes,High,Yes,Low,5.4,31,2,Delhi,2024,Bipolar disorder,School Student,46
+102,28,Female,Education,Yes,None,Yes,High,7.3,37,9,Goa,2024,Bipolar disorder,School Student,46
+103,65,Male,Other,Yes,Low,Yes,Medium,8.2,46,4,Haryana,2024,Bipolar disorder,School Student,47
+104,35,Female,Healthcare,Yes,None,Yes,Low,8,53,6,Karnataka,2024,Bipolar disorder,School Student,47
+105,28,Non-binary,Education,No,None,No,Medium,8.1,69,5,Kerala,2024,Bipolar disorder,School Student,45
+106,18,Non-binary,Other,No,None,No,Low,7.7,42,1,Maharashtra,2024,Bipolar disorder,School Student,46
+107,48,Prefer not to say,Education,No,None,Yes,High,5.7,36,9,Manipur,2024,Bipolar disorder,School Student,47
+108,42,Male,Engineering,No,None,Yes,Medium,6.7,66,2,Meghalaya,2024,Bipolar disorder,School Student,47
+109,45,Female,Finance,Yes,None,No,Low,8.7,42,4,Mizoram,2024,Bipolar disorder,School Student,47
+110,57,Non-binary,Finance,No,High,No,Low,5.7,54,5,Nagaland,2024,Bipolar disorder,School Student,47
+111,64,Male,Healthcare,Yes,Low,Yes,Medium,5.4,30,5,Odisha,2024,Bipolar disorder,School Student,48
+112,29,Female,Sales,Yes,Medium,Yes,High,8.6,52,6,Punjab,2024,Bipolar disorder,School Student,46
+113,54,Prefer not to say,Education,No,None,No,High,7.1,62,6,Rajasthan,2024,Bipolar disorder,School Student,47
+114,20,Male,Other,Yes,Low,No,Low,8,49,4,Sikkim,2024,Bipolar disorder,School Student,46
+115,36,Male,IT,Yes,None,No,High,8.8,80,7,Tamil Nadu,2024,Bipolar disorder,School Student,36
+116,21,Non-binary,Engineering,No,None,No,High,6.9,61,3,Tripura,2024,Bipolar disorder,School Student,47
+117,26,Male,Healthcare,No,High,No,High,5.6,77,2,West Bengal,2024,Bipolar disorder,School Student,47
+118,43,Prefer not to say,Finance,No,Low,No,Medium,5.3,51,1,Bihar,2024,Bipolar disorder,School Student,48
+119,22,Non-binary,Other,Yes,None,Yes,Low,7.6,66,10,Chhattisgarh,2024,Bipolar disorder,School Student,48
+120,46,Female,Engineering,No,High,No,High,5.1,46,8,Jharkhand,2024,Bipolar disorder,School Student,47
+121,39,Female,IT,No,None,No,Medium,6.8,41,7,Madhya Pradesh,2024,Bipolar disorder,School Student,47
+122,55,Non-binary,Finance,Yes,None,No,High,7.5,76,6,Uttar Pradesh,2024,Bipolar disorder,School Student,48
+123,57,Prefer not to say,Finance,Yes,Low,Yes,High,7.6,78,0,Gujarat,2024,Bipolar disorder,School Student,47
+124,21,Prefer not to say,Healthcare,Yes,Low,No,Low,9.6,38,5,Telangana,2024,Bipolar disorder,School Student,47
+125,50,Prefer not to say,Other,No,None,Yes,Low,6.1,69,8,Jammu & Kashmir and Ladakh,2024,Conduct disorder,School Student,1443
+126,63,Non-binary,Engineering,No,None,Yes,High,7,60,3,Arunachal Pradesh,2024,Conduct disorder,School Student,1443
+127,25,Male,IT,Yes,High,Yes,High,7.3,74,8,Uttarakhand,2024,Conduct disorder,School Student,1443
+128,64,Prefer not to say,Sales,Yes,None,No,Low,6.8,32,10,Himachal Pradesh,2024,Conduct disorder,School Student,1443
+129,27,Prefer not to say,Other,Yes,Medium,No,Medium,6.7,54,1,Other Union Territories,2024,Conduct disorder,School Student,1443
+130,34,Prefer not to say,IT,No,None,No,Medium,6.8,77,7,Andhra Pradesh,2024,Conduct disorder,School Student,1443
+131,56,Prefer not to say,Education,No,High,No,Low,5.5,35,8,Assam,2024,Conduct disorder,School Student,1443
+132,64,Female,Sales,No,None,No,Low,6.3,64,8,Delhi,2024,Conduct disorder,School Student,1443
+133,55,Prefer not to say,Education,No,None,Yes,Low,9.3,30,0,Goa,2024,Conduct disorder,School Student,1443
+134,38,Non-binary,Finance,Yes,High,No,High,7,64,6,Haryana,2024,Conduct disorder,School Student,1443
+135,48,Male,IT,No,Low,Yes,High,5,54,3,Karnataka,2024,Conduct disorder,School Student,1346
+136,38,Female,Other,Yes,None,Yes,Low,6.9,72,1,Kerala,2024,Conduct disorder,School Student,1408
+137,50,Non-binary,Education,Yes,Medium,Yes,High,4.3,65,8,Maharashtra,2024,Conduct disorder,School Student,1443
+138,61,Prefer not to say,Other,Yes,None,No,Low,7.1,62,9,Manipur,2024,Conduct disorder,School Student,1443
+139,36,Male,Sales,No,Low,No,Low,8.2,40,2,Meghalaya,2024,Conduct disorder,School Student,1443
+140,47,Prefer not to say,Engineering,No,None,No,Medium,4.5,38,0,Mizoram,2024,Conduct disorder,School Student,1443
+141,56,Prefer not to say,Finance,No,None,No,Medium,5.2,40,2,Nagaland,2024,Conduct disorder,School Student,1443
+142,56,Male,Engineering,Yes,None,No,Medium,7.7,56,0,Odisha,2024,Conduct disorder,School Student,1443
+143,22,Non-binary,Finance,Yes,None,Yes,Medium,9.8,74,8,Punjab,2024,Conduct disorder,School Student,1443
+144,59,Non-binary,Finance,Yes,High,No,Low,7.1,59,9,Rajasthan,2024,Conduct disorder,School Student,1443
+145,45,Female,Education,No,None,Yes,Medium,6.3,34,4,Sikkim,2024,Conduct disorder,School Student,1443
+146,20,Prefer not to say,Education,Yes,None,Yes,Low,9.4,67,6,Tamil Nadu,2024,Conduct disorder,School Student,1443
+147,36,Male,Sales,Yes,None,Yes,Low,4.6,31,7,Tripura,2024,Conduct disorder,School Student,1443
+148,25,Prefer not to say,IT,Yes,Low,No,Medium,4.6,36,6,West Bengal,2024,Conduct disorder,School Student,1443
+149,54,Female,Finance,No,Medium,Yes,Medium,4.1,39,5,Bihar,2024,Conduct disorder,School Student,1443
+150,65,Female,IT,Yes,High,Yes,Low,6.7,41,4,Chhattisgarh,2024,Conduct disorder,School Student,1443
+151,48,Male,Finance,Yes,High,No,Low,5.3,62,5,Jharkhand,2024,Conduct disorder,School Student,1650
+152,47,Male,Engineering,No,None,No,High,6,33,0,Madhya Pradesh,2024,Conduct disorder,School Student,1443
+153,52,Prefer not to say,Other,Yes,Low,No,Medium,9.2,46,1,Uttar Pradesh,2024,Conduct disorder,School Student,1443
+154,53,Female,Sales,No,Low,No,Low,4.2,39,8,Gujarat,2024,Conduct disorder,School Student,1443
+155,29,Non-binary,Other,Yes,None,No,Medium,4.4,43,1,Telangana,2024,Conduct disorder,School Student,1443
+156,24,Male,Finance,Yes,None,Yes,Medium,6.9,71,9,Jammu & Kashmir and Ladakh,2024,Conduct disorder,School Student,859
+157,57,Male,Sales,No,Medium,Yes,High,8,38,5,Arunachal Pradesh,2024,Conduct disorder,School Student,859
+158,38,Prefer not to say,Engineering,Yes,None,No,Medium,5.9,40,3,Uttarakhand,2024,Conduct disorder,School Student,859
+159,19,Male,Engineering,Yes,None,No,Medium,8.9,57,1,Himachal Pradesh,2024,Conduct disorder,School Student,859
+160,43,Female,Finance,No,Low,Yes,Medium,8.8,47,5,Other Union Territories,2024,Conduct disorder,School Student,859
+161,56,Prefer not to say,Sales,No,None,No,High,6.1,33,5,Andhra Pradesh,2024,Conduct disorder,School Student,859
+162,30,Prefer not to say,Sales,No,Medium,Yes,Medium,6.7,72,6,Assam,2024,Conduct disorder,School Student,859
+163,28,Prefer not to say,Engineering,No,None,No,High,6.8,76,7,Delhi,2024,Conduct disorder,School Student,859
+164,61,Male,IT,Yes,None,Yes,Low,4.2,32,7,Goa,2024,Conduct disorder,School Student,859
+165,24,Male,Sales,No,None,Yes,Low,6.1,70,10,Haryana,2024,Conduct disorder,School Student,859
+166,51,Prefer not to say,Other,No,High,No,High,5.9,60,8,Karnataka,2024,Conduct disorder,School Student,918
+167,38,Non-binary,Healthcare,No,Medium,Yes,Low,5.3,75,10,Kerala,2024,Conduct disorder,School Student,833
+168,23,Female,Education,No,Low,Yes,High,7.8,30,1,Maharashtra,2024,Conduct disorder,School Student,859
+169,44,Non-binary,IT,No,Medium,Yes,Medium,9.6,38,6,Manipur,2024,Conduct disorder,School Student,859
+170,22,Prefer not to say,Finance,No,Medium,No,High,5.6,43,1,Meghalaya,2024,Conduct disorder,School Student,859
+171,27,Prefer not to say,Healthcare,No,High,Yes,Medium,6.2,37,0,Mizoram,2024,Conduct disorder,School Student,859
+172,30,Female,Healthcare,No,Low,No,Medium,5.4,73,5,Nagaland,2024,Conduct disorder,School Student,859
+173,47,Female,Finance,No,None,No,Low,7.1,73,4,Odisha,2024,Conduct disorder,School Student,859
+174,51,Non-binary,Healthcare,Yes,None,No,Medium,5.5,68,0,Punjab,2024,Conduct disorder,School Student,859
+175,49,Female,Finance,No,Low,No,Medium,5.5,44,9,Rajasthan,2024,Conduct disorder,School Student,859
+176,47,Non-binary,Sales,Yes,High,No,Medium,8.6,30,3,Sikkim,2024,Conduct disorder,School Student,859
+177,61,Non-binary,IT,No,Medium,No,Low,8.4,66,8,Tamil Nadu,2024,Conduct disorder,School Student,859
+178,28,Male,Healthcare,Yes,None,Yes,High,4.3,73,7,Tripura,2024,Conduct disorder,School Student,859
+179,48,Female,Finance,No,None,No,Low,7.1,75,7,West Bengal,2024,Conduct disorder,School Student,859
+180,49,Male,Other,Yes,None,Yes,Low,8.6,41,6,Bihar,2024,Conduct disorder,School Student,859
+181,26,Male,Engineering,No,Low,No,High,9.5,42,4,Chhattisgarh,2024,Conduct disorder,School Student,859
+182,65,Male,Engineering,Yes,None,Yes,Medium,8.4,42,0,Jharkhand,2024,Conduct disorder,School Student,855
+183,27,Male,Finance,No,Medium,Yes,Low,7.9,32,3,Madhya Pradesh,2024,Conduct disorder,School Student,859
+184,61,Non-binary,Education,Yes,None,Yes,Low,4.9,51,6,Uttar Pradesh,2024,Conduct disorder,School Student,859
+185,56,Male,Healthcare,Yes,Medium,Yes,High,5.2,34,2,Gujarat,2024,Conduct disorder,School Student,859
+186,40,Non-binary,Education,No,High,Yes,Low,5.5,67,5,Telangana,2024,Conduct disorder,School Student,859
+187,46,Non-binary,Sales,No,None,No,Low,9.9,60,1,Jammu & Kashmir and Ladakh,2024,Depressive disorders,School Student,705
+188,56,Male,Finance,Yes,None,Yes,Medium,4.7,31,0,Arunachal Pradesh,2024,Depressive disorders,School Student,784
+189,65,Female,Sales,No,None,Yes,High,6.8,36,8,Uttarakhand,2024,Depressive disorders,School Student,708
+190,45,Non-binary,Other,Yes,None,Yes,Medium,4.6,42,4,Himachal Pradesh,2024,Depressive disorders,School Student,734
+191,62,Female,Healthcare,Yes,None,No,Medium,6.2,76,4,Other Union Territories,2024,Depressive disorders,School Student,749
+192,30,Prefer not to say,Finance,No,High,No,Low,6.1,36,10,Andhra Pradesh,2024,Depressive disorders,School Student,778
+193,22,Male,IT,No,None,Yes,Low,5.5,40,8,Assam,2024,Depressive disorders,School Student,564
+194,62,Female,Engineering,Yes,None,Yes,Medium,5.6,35,5,Delhi,2024,Depressive disorders,School Student,730
+195,44,Female,Engineering,Yes,Low,Yes,Medium,7.8,57,9,Goa,2024,Depressive disorders,School Student,733
+196,34,Non-binary,Sales,No,High,No,Low,5.3,68,0,Haryana,2024,Depressive disorders,School Student,954
+197,48,Male,Healthcare,Yes,Medium,Yes,High,6.7,49,1,Karnataka,2024,Depressive disorders,School Student,521
+198,39,Prefer not to say,Healthcare,No,Medium,Yes,Low,9.7,38,2,Kerala,2024,Depressive disorders,School Student,689
+199,50,Female,Finance,Yes,None,No,High,6.7,48,6,Maharashtra,2024,Depressive disorders,School Student,875
+200,65,Female,Engineering,No,None,Yes,Low,9,76,10,Manipur,2024,Depressive disorders,School Student,725
+201,23,Prefer not to say,Finance,Yes,None,No,Medium,7.3,57,0,Meghalaya,2024,Depressive disorders,School Student,783
+202,55,Non-binary,Other,No,Low,No,High,5.8,42,5,Mizoram,2024,Depressive disorders,School Student,708
+203,61,Prefer not to say,Healthcare,No,Medium,Yes,High,8.4,62,8,Nagaland,2024,Depressive disorders,School Student,719
+204,29,Male,Education,No,High,No,Low,7.5,38,3,Odisha,2024,Depressive disorders,School Student,774
+205,53,Male,Other,Yes,None,Yes,Low,8.6,44,2,Punjab,2024,Depressive disorders,School Student,535
+206,26,Female,Other,Yes,High,No,Low,8,39,8,Rajasthan,2024,Depressive disorders,School Student,706
+207,49,Female,Engineering,No,Medium,No,High,8,30,0,Sikkim,2024,Depressive disorders,School Student,714
+208,32,Non-binary,Other,No,Low,No,Low,7.5,79,1,Tamil Nadu,2024,Depressive disorders,School Student,903
+209,60,Male,Finance,Yes,None,No,Low,7.5,62,3,Tripura,2024,Depressive disorders,School Student,709
+210,41,Non-binary,Other,Yes,None,No,Low,4.4,78,4,West Bengal,2024,Depressive disorders,School Student,672
+211,62,Non-binary,Sales,Yes,None,Yes,Medium,8.2,39,5,Bihar,2024,Depressive disorders,School Student,720
+212,40,Prefer not to say,Engineering,Yes,None,No,Low,5.7,77,0,Chhattisgarh,2024,Depressive disorders,School Student,455
+213,22,Non-binary,Healthcare,Yes,Medium,No,High,4.7,56,7,Jharkhand,2024,Depressive disorders,School Student,841
+214,54,Male,Sales,No,None,No,High,8.8,69,1,Madhya Pradesh,2024,Depressive disorders,School Student,493
+215,42,Female,Other,Yes,None,Yes,Medium,5.4,76,0,Uttar Pradesh,2024,Depressive disorders,School Student,592
+216,49,Non-binary,Healthcare,No,Low,No,High,8.2,30,6,Gujarat,2024,Depressive disorders,School Student,588
+217,41,Female,IT,No,Low,Yes,High,5.8,71,9,Telangana,2024,Depressive disorders,School Student,775
+218,29,Female,Education,Yes,None,Yes,Low,7.6,63,4,Jammu & Kashmir and Ladakh,2024,Depressive disorders,School Student,1157
+219,35,Male,Engineering,Yes,Medium,No,Low,7.4,44,0,Arunachal Pradesh,2024,Depressive disorders,School Student,1306
+220,32,Male,Other,No,None,Yes,High,9.4,62,4,Uttarakhand,2024,Depressive disorders,School Student,1159
+221,62,Prefer not to say,Other,No,None,No,High,8.5,44,5,Himachal Pradesh,2024,Depressive disorders,School Student,1187
+222,60,Female,IT,Yes,None,Yes,High,4.7,58,4,Other Union Territories,2024,Depressive disorders,School Student,1238
+223,57,Female,Finance,No,High,Yes,High,8.9,43,5,Andhra Pradesh,2024,Depressive disorders,School Student,1297
+224,20,Female,Other,No,High,No,Medium,7.7,51,3,Assam,2024,Depressive disorders,School Student,896
+225,26,Female,Healthcare,No,Low,Yes,High,8.3,50,7,Delhi,2024,Depressive disorders,School Student,1180
+226,61,Non-binary,Healthcare,No,Low,Yes,Medium,5.2,46,9,Goa,2024,Depressive disorders,School Student,1181
+227,33,Non-binary,Healthcare,No,High,Yes,Low,4.8,44,2,Haryana,2024,Depressive disorders,School Student,1804
+228,37,Prefer not to say,Other,Yes,None,No,Low,8.9,37,2,Karnataka,2024,Depressive disorders,School Student,841
+229,46,Female,Other,Yes,None,Yes,High,5.3,68,10,Kerala,2024,Depressive disorders,School Student,1165
+230,21,Non-binary,Sales,Yes,None,No,Low,7.1,51,8,Maharashtra,2024,Depressive disorders,School Student,1515
+231,65,Female,Sales,No,None,Yes,Medium,6.7,70,4,Manipur,2024,Depressive disorders,School Student,1442
+232,26,Prefer not to say,Healthcare,Yes,Low,Yes,Medium,5.7,35,10,Meghalaya,2024,Depressive disorders,School Student,1263
+233,30,Prefer not to say,Education,Yes,None,Yes,High,6.3,75,6,Mizoram,2024,Depressive disorders,School Student,1164
+234,43,Male,Other,Yes,Medium,No,Medium,8.7,76,6,Nagaland,2024,Depressive disorders,School Student,1202
+235,47,Male,Finance,No,None,No,Medium,4.1,32,1,Odisha,2024,Depressive disorders,School Student,1274
+236,48,Prefer not to say,Engineering,No,High,No,Medium,7.5,52,4,Punjab,2024,Depressive disorders,School Student,1110
+237,45,Male,Other,Yes,Low,No,High,4.6,48,9,Rajasthan,2024,Depressive disorders,School Student,1040
+238,27,Male,IT,Yes,Medium,No,High,9,69,2,Sikkim,2024,Depressive disorders,School Student,1195
+239,54,Female,Engineering,Yes,None,Yes,High,9.8,71,8,Tamil Nadu,2024,Depressive disorders,School Student,1730
+240,40,Female,Engineering,Yes,None,No,Medium,6.9,43,7,Tripura,2024,Depressive disorders,School Student,1174
+241,37,Non-binary,Engineering,Yes,Medium,Yes,Medium,8.9,59,1,West Bengal,2024,Depressive disorders,School Student,1383
+242,62,Female,Engineering,No,High,Yes,High,9.6,73,3,Bihar,2024,Depressive disorders,School Student,1168
+243,23,Male,Healthcare,No,Medium,Yes,High,6.3,61,5,Chhattisgarh,2024,Depressive disorders,School Student,857
+244,51,Male,Healthcare,Yes,High,No,High,6.4,62,3,Jharkhand,2024,Depressive disorders,School Student,1059
+245,64,Female,Healthcare,No,None,Yes,High,8.1,55,5,Madhya Pradesh,2024,Depressive disorders,School Student,915
+246,44,Non-binary,Other,No,None,Yes,Low,9.1,60,5,Uttar Pradesh,2024,Depressive disorders,School Student,925
+247,36,Non-binary,Sales,No,None,Yes,Low,7.4,31,8,Gujarat,2024,Depressive disorders,School Student,817
+248,36,Female,Finance,No,Medium,No,High,5.8,47,3,Telangana,2024,Depressive disorders,School Student,1291
+249,33,Male,Other,Yes,None,Yes,Low,7.5,70,3,Jammu & Kashmir and Ladakh,2024,Eating disorders,School Student,340
+250,65,Male,Education,Yes,None,No,Low,9.8,53,4,Arunachal Pradesh,2024,Eating disorders,School Student,358
+251,61,Male,IT,No,None,Yes,High,9.7,42,6,Uttarakhand,2024,Eating disorders,School Student,385
+252,58,Male,Finance,No,None,Yes,Low,4.5,51,5,Himachal Pradesh,2024,Eating disorders,School Student,381
+253,57,Male,Finance,Yes,None,No,High,8.5,56,4,Other Union Territories,2024,Eating disorders,School Student,404
+254,52,Non-binary,IT,No,Low,No,Low,7.6,30,8,Andhra Pradesh,2024,Eating disorders,School Student,359
+255,37,Male,Education,Yes,Low,Yes,Medium,7.6,57,4,Assam,2024,Eating disorders,School Student,322
+256,46,Male,Finance,No,High,No,Low,4.9,73,6,Delhi,2024,Eating disorders,School Student,436
+257,46,Female,Education,No,None,No,Low,6.5,78,4,Goa,2024,Eating disorders,School Student,453
+258,55,Female,Other,No,None,No,High,4.4,61,6,Haryana,2024,Eating disorders,School Student,394
+259,62,Male,Education,No,Medium,No,High,5.5,60,10,Karnataka,2024,Eating disorders,School Student,378
+260,44,Non-binary,Other,No,None,Yes,Medium,9.8,67,5,Kerala,2024,Eating disorders,School Student,387
+261,60,Non-binary,IT,Yes,High,No,Medium,8.8,50,9,Maharashtra,2024,Eating disorders,School Student,384
+262,32,Non-binary,IT,No,Low,No,Low,4.9,59,7,Manipur,2024,Eating disorders,School Student,319
+263,49,Female,Other,No,None,No,Medium,7.1,32,4,Meghalaya,2024,Eating disorders,School Student,335
+264,26,Female,Sales,Yes,None,No,High,7.1,30,5,Mizoram,2024,Eating disorders,School Student,359
+265,61,Prefer not to say,Sales,Yes,None,No,Medium,9.7,32,4,Nagaland,2024,Eating disorders,School Student,356
+266,28,Non-binary,Healthcare,Yes,Low,Yes,Low,6.8,44,3,Odisha,2024,Eating disorders,School Student,327
+267,47,Non-binary,Sales,No,Low,No,Low,5.2,66,9,Punjab,2024,Eating disorders,School Student,369
+268,51,Prefer not to say,Sales,No,High,No,Low,6.5,79,3,Rajasthan,2024,Eating disorders,School Student,339
+269,62,Non-binary,Engineering,No,None,Yes,Low,4,75,2,Sikkim,2024,Eating disorders,School Student,424
+270,56,Male,Sales,Yes,Medium,No,Medium,7.7,57,7,Tamil Nadu,2024,Eating disorders,School Student,379
+271,24,Male,IT,Yes,Medium,Yes,Medium,4.8,40,7,Tripura,2024,Eating disorders,School Student,339
+272,28,Non-binary,Education,Yes,High,No,Low,6.5,58,7,West Bengal,2024,Eating disorders,School Student,338
+273,53,Male,IT,Yes,Low,Yes,High,7.4,72,0,Bihar,2024,Eating disorders,School Student,281
+274,44,Prefer not to say,Finance,Yes,High,Yes,High,9.8,54,8,Chhattisgarh,2024,Eating disorders,School Student,336
+275,34,Prefer not to say,Other,Yes,Medium,No,Medium,5.4,45,3,Jharkhand,2024,Eating disorders,School Student,316
+276,20,Prefer not to say,Healthcare,No,None,No,Medium,8.9,31,10,Madhya Pradesh,2024,Eating disorders,School Student,324
+277,18,Female,IT,No,None,Yes,Medium,8.4,60,0,Uttar Pradesh,2024,Eating disorders,School Student,307
+278,45,Non-binary,IT,No,None,No,Low,5.8,50,9,Gujarat,2024,Eating disorders,School Student,381
+279,32,Female,Other,No,Medium,Yes,Medium,8.3,47,7,Telangana,2024,Eating disorders,School Student,382
+280,54,Male,Engineering,Yes,None,No,High,6.1,47,5,Jammu & Kashmir and Ladakh,2024,Eating disorders,School Student,171
+281,26,Prefer not to say,Other,Yes,None,No,Medium,8.6,50,2,Arunachal Pradesh,2024,Eating disorders,School Student,181
+282,49,Non-binary,Other,No,None,Yes,Medium,6.5,71,5,Uttarakhand,2024,Eating disorders,School Student,192
+283,63,Male,Education,No,Medium,No,Medium,8.3,40,10,Himachal Pradesh,2024,Eating disorders,School Student,190
+284,36,Male,Healthcare,No,None,No,Low,8.2,59,4,Other Union Territories,2024,Eating disorders,School Student,203
+285,24,Non-binary,Healthcare,No,None,Yes,High,5.2,36,8,Andhra Pradesh,2024,Eating disorders,School Student,181
+286,27,Prefer not to say,Sales,No,Medium,Yes,Low,7,56,2,Assam,2024,Eating disorders,School Student,166
+287,34,Prefer not to say,Sales,No,Medium,Yes,Medium,5.7,67,3,Delhi,2024,Eating disorders,School Student,217
+288,21,Prefer not to say,Sales,No,None,No,Low,5.6,64,2,Goa,2024,Eating disorders,School Student,224
+289,36,Non-binary,Sales,Yes,None,Yes,Medium,7.5,69,6,Haryana,2024,Eating disorders,School Student,197
+290,56,Female,Healthcare,No,None,Yes,High,7.8,79,2,Karnataka,2024,Eating disorders,School Student,191
+291,33,Male,Engineering,Yes,Low,Yes,Medium,4.2,57,9,Kerala,2024,Eating disorders,School Student,193
+292,65,Female,Healthcare,Yes,High,Yes,Low,6.8,66,7,Maharashtra,2024,Eating disorders,School Student,193
+293,57,Male,IT,No,Low,Yes,Medium,9.9,38,4,Manipur,2024,Eating disorders,School Student,162
+294,57,Non-binary,Engineering,No,None,No,Low,8.1,43,4,Meghalaya,2024,Eating disorders,School Student,171
+295,37,Non-binary,Education,No,None,No,Low,7.7,40,3,Mizoram,2024,Eating disorders,School Student,182
+296,50,Male,Healthcare,Yes,Low,Yes,Low,8,31,3,Nagaland,2024,Eating disorders,School Student,178
+297,47,Non-binary,IT,Yes,None,Yes,Medium,5,80,1,Odisha,2024,Eating disorders,School Student,168
+298,28,Prefer not to say,Finance,Yes,None,No,High,7.5,50,1,Punjab,2024,Eating disorders,School Student,186
+299,37,Male,Education,No,None,No,High,5.2,75,1,Rajasthan,2024,Eating disorders,School Student,172
+300,44,Non-binary,Engineering,Yes,Low,Yes,High,7.3,57,3,Sikkim,2024,Eating disorders,School Student,211
+301,18,Prefer not to say,Education,No,Low,No,Low,8.6,65,8,Tamil Nadu,2024,Eating disorders,School Student,190
+302,31,Prefer not to say,IT,Yes,None,No,High,9.2,66,3,Tripura,2024,Eating disorders,School Student,173
+303,42,Prefer not to say,IT,Yes,None,No,Low,7.9,64,9,West Bengal,2024,Eating disorders,School Student,173
+304,58,Non-binary,Sales,No,None,No,High,6.4,53,9,Bihar,2024,Eating disorders,School Student,146
+305,58,Male,Engineering,Yes,None,Yes,Medium,7.2,61,6,Chhattisgarh,2024,Eating disorders,School Student,172
+306,45,Male,Engineering,Yes,None,Yes,High,4.9,56,1,Jharkhand,2024,Eating disorders,School Student,162
+307,52,Male,Sales,Yes,None,No,High,5.5,50,2,Madhya Pradesh,2024,Eating disorders,School Student,164
+308,61,Non-binary,IT,No,None,No,High,8.3,76,5,Uttar Pradesh,2024,Eating disorders,School Student,158
+309,20,Male,Sales,Yes,None,Yes,High,8.5,59,3,Gujarat,2024,Eating disorders,School Student,190
+310,26,Non-binary,IT,No,None,No,High,4.2,34,5,Telangana,2024,Eating disorders,School Student,192
+311,59,Prefer not to say,IT,No,None,Yes,High,7.7,47,5,Jammu & Kashmir and Ladakh,2024,Attention-deficit/hyperactivity disorder,School Student,26
+312,54,Female,Engineering,Yes,None,No,Medium,5.5,71,4,Arunachal Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,26
+313,52,Male,Engineering,Yes,None,Yes,Low,4.8,50,10,Uttarakhand,2024,Attention-deficit/hyperactivity disorder,School Student,26
+314,51,Prefer not to say,IT,Yes,High,Yes,High,6.4,59,9,Himachal Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,41
+315,52,Prefer not to say,Sales,Yes,Medium,Yes,High,4.2,74,5,Other Union Territories,2024,Attention-deficit/hyperactivity disorder,School Student,23
+316,57,Non-binary,Healthcare,Yes,Medium,No,Low,5.6,67,5,Andhra Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,26
+317,21,Non-binary,Other,No,High,Yes,Medium,4.9,63,5,Assam,2024,Attention-deficit/hyperactivity disorder,School Student,26
+318,62,Female,Healthcare,No,Medium,No,High,9.9,76,8,Delhi,2024,Attention-deficit/hyperactivity disorder,School Student,26
+319,53,Non-binary,Education,No,High,No,Low,4.5,70,5,Goa,2024,Attention-deficit/hyperactivity disorder,School Student,14
+320,62,Male,Education,No,Medium,No,Low,7.9,44,7,Haryana,2024,Attention-deficit/hyperactivity disorder,School Student,22
+321,18,Male,Sales,No,Low,No,Medium,5,67,1,Karnataka,2024,Attention-deficit/hyperactivity disorder,School Student,26
+322,35,Non-binary,Engineering,No,None,No,Medium,6.4,45,5,Kerala,2024,Attention-deficit/hyperactivity disorder,School Student,23
+323,58,Male,Engineering,No,None,Yes,High,4.7,52,6,Maharashtra,2024,Attention-deficit/hyperactivity disorder,School Student,42
+324,47,Prefer not to say,IT,Yes,Low,No,High,8.7,63,7,Manipur,2024,Attention-deficit/hyperactivity disorder,School Student,26
+325,39,Female,IT,Yes,Medium,No,Medium,5.8,71,6,Meghalaya,2024,Attention-deficit/hyperactivity disorder,School Student,26
+326,19,Female,Finance,No,Medium,Yes,High,7.9,76,3,Mizoram,2024,Attention-deficit/hyperactivity disorder,School Student,26
+327,27,Female,Sales,Yes,None,Yes,High,9,72,7,Nagaland,2024,Attention-deficit/hyperactivity disorder,School Student,26
+328,53,Female,Engineering,Yes,High,Yes,Low,9.2,66,4,Odisha,2024,Attention-deficit/hyperactivity disorder,School Student,18
+329,63,Male,Other,Yes,Medium,Yes,Low,7,41,10,Punjab,2024,Attention-deficit/hyperactivity disorder,School Student,26
+330,38,Prefer not to say,Finance,Yes,High,No,Medium,4,37,5,Rajasthan,2024,Attention-deficit/hyperactivity disorder,School Student,26
+331,24,Non-binary,IT,No,None,No,Medium,5.1,61,10,Sikkim,2024,Attention-deficit/hyperactivity disorder,School Student,26
+332,21,Male,IT,Yes,None,Yes,Low,5.8,40,10,Tamil Nadu,2024,Attention-deficit/hyperactivity disorder,School Student,29
+333,21,Non-binary,Engineering,No,Low,Yes,Low,5.2,58,1,Tripura,2024,Attention-deficit/hyperactivity disorder,School Student,26
+334,24,Prefer not to say,Engineering,Yes,None,No,Low,8.3,34,6,West Bengal,2024,Attention-deficit/hyperactivity disorder,School Student,26
+335,43,Prefer not to say,Finance,No,None,Yes,Medium,6.8,49,3,Bihar,2024,Attention-deficit/hyperactivity disorder,School Student,26
+336,18,Prefer not to say,Healthcare,Yes,Medium,No,Medium,9,80,2,Chhattisgarh,2024,Attention-deficit/hyperactivity disorder,School Student,26
+337,32,Female,Engineering,Yes,None,Yes,Medium,5.2,50,2,Jharkhand,2024,Attention-deficit/hyperactivity disorder,School Student,26
+338,40,Prefer not to say,Finance,No,Low,No,Medium,8.1,58,0,Madhya Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,26
+339,50,Female,IT,No,Low,No,Low,8.3,54,0,Uttar Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,26
+340,18,Male,Engineering,No,None,Yes,Low,5.8,40,9,Gujarat,2024,Attention-deficit/hyperactivity disorder,School Student,26
+341,55,Female,Finance,Yes,High,Yes,Low,9.5,62,10,Telangana,2024,Attention-deficit/hyperactivity disorder,School Student,23
+342,27,Non-binary,IT,No,None,Yes,High,8.6,40,3,Jammu & Kashmir and Ladakh,2024,Attention-deficit/hyperactivity disorder,School Student,10
+343,59,Male,Healthcare,Yes,Medium,No,Medium,5.1,35,2,Arunachal Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,10
+344,52,Non-binary,IT,No,Medium,Yes,Low,7.2,32,8,Uttarakhand,2024,Attention-deficit/hyperactivity disorder,School Student,10
+345,43,Prefer not to say,IT,Yes,Low,No,Medium,9.3,71,4,Himachal Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,16
+346,61,Non-binary,Other,Yes,None,No,High,7.6,65,9,Other Union Territories,2024,Attention-deficit/hyperactivity disorder,School Student,9
+347,26,Non-binary,IT,Yes,None,No,Low,9.5,77,4,Andhra Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,10
+348,60,Non-binary,Education,Yes,High,No,High,7.4,33,9,Assam,2024,Attention-deficit/hyperactivity disorder,School Student,10
+349,22,Male,Other,No,High,No,Medium,4.1,37,5,Delhi,2024,Attention-deficit/hyperactivity disorder,School Student,10
+350,46,Prefer not to say,Other,Yes,None,Yes,Low,8.1,53,10,Goa,2024,Attention-deficit/hyperactivity disorder,School Student,5
+351,64,Non-binary,IT,Yes,High,No,Medium,5.7,36,9,Haryana,2024,Attention-deficit/hyperactivity disorder,School Student,8
+352,55,Prefer not to say,IT,No,None,Yes,High,6,46,6,Karnataka,2024,Attention-deficit/hyperactivity disorder,School Student,10
+353,31,Non-binary,Sales,Yes,Low,No,High,8.5,65,8,Kerala,2024,Attention-deficit/hyperactivity disorder,School Student,9
+354,54,Non-binary,Finance,Yes,Medium,No,High,9.1,63,4,Maharashtra,2024,Attention-deficit/hyperactivity disorder,School Student,17
+355,33,Female,Engineering,No,None,No,High,5.1,76,1,Manipur,2024,Attention-deficit/hyperactivity disorder,School Student,10
+356,24,Female,Other,Yes,None,Yes,Medium,4.3,58,7,Meghalaya,2024,Attention-deficit/hyperactivity disorder,School Student,10
+357,38,Female,Sales,Yes,High,Yes,High,5.6,65,4,Mizoram,2024,Attention-deficit/hyperactivity disorder,School Student,10
+358,57,Male,Finance,No,Medium,Yes,Low,5.6,60,0,Nagaland,2024,Attention-deficit/hyperactivity disorder,School Student,10
+359,58,Female,Healthcare,Yes,Low,Yes,Medium,4.4,67,2,Odisha,2024,Attention-deficit/hyperactivity disorder,School Student,7
+360,37,Female,Finance,Yes,None,No,Medium,6.6,53,3,Punjab,2024,Attention-deficit/hyperactivity disorder,School Student,10
+361,31,Prefer not to say,Other,Yes,None,Yes,Low,9.5,48,10,Rajasthan,2024,Attention-deficit/hyperactivity disorder,School Student,10
+362,34,Non-binary,IT,Yes,None,No,Medium,4.2,76,5,Sikkim,2024,Attention-deficit/hyperactivity disorder,School Student,10
+363,31,Non-binary,Healthcare,No,Low,No,Medium,4.4,58,8,Tamil Nadu,2024,Attention-deficit/hyperactivity disorder,School Student,11
+364,57,Prefer not to say,Finance,Yes,None,No,Medium,6.2,51,6,Tripura,2024,Attention-deficit/hyperactivity disorder,School Student,10
+365,62,Male,Finance,No,Low,Yes,Low,7.3,74,6,West Bengal,2024,Attention-deficit/hyperactivity disorder,School Student,10
+366,30,Female,Sales,Yes,None,Yes,Medium,4.5,44,8,Bihar,2024,Attention-deficit/hyperactivity disorder,School Student,10
+367,49,Prefer not to say,IT,Yes,Medium,Yes,Medium,4.6,62,2,Chhattisgarh,2024,Attention-deficit/hyperactivity disorder,School Student,10
+368,21,Prefer not to say,Education,No,None,No,Low,7.5,72,7,Jharkhand,2024,Attention-deficit/hyperactivity disorder,School Student,10
+369,32,Female,Healthcare,Yes,High,Yes,Low,8.8,46,7,Madhya Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,10
+370,58,Non-binary,IT,Yes,High,Yes,High,6.9,68,4,Uttar Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,10
+371,24,Non-binary,Engineering,Yes,None,No,High,5.5,41,3,Gujarat,2024,Attention-deficit/hyperactivity disorder,School Student,10
+372,57,Non-binary,Engineering,Yes,None,Yes,Low,7.9,30,9,Telangana,2024,Attention-deficit/hyperactivity disorder,School Student,9
+373,20,Male,IT,Yes,None,No,Medium,8.1,62,9,Jammu & Kashmir and Ladakh,2024,Schizophrenia,School Student,4
+374,61,Male,Healthcare,No,None,No,Low,6.4,66,7,Arunachal Pradesh,2024,Schizophrenia,School Student,4
+375,37,Female,Healthcare,Yes,None,Yes,Medium,6.2,57,0,Uttarakhand,2024,Schizophrenia,School Student,4
+376,31,Male,Finance,No,None,Yes,Medium,4.8,67,4,Himachal Pradesh,2024,Schizophrenia,School Student,4
+377,43,Male,Finance,Yes,High,Yes,Low,6.7,73,6,Other Union Territories,2024,Schizophrenia,School Student,4
+378,43,Non-binary,Healthcare,No,Low,Yes,Low,9.3,39,7,Andhra Pradesh,2024,Schizophrenia,School Student,4
+379,47,Non-binary,Healthcare,No,None,No,High,6.3,48,7,Assam,2024,Schizophrenia,School Student,4
+380,54,Male,Other,No,Medium,No,Low,6.3,63,3,Delhi,2024,Schizophrenia,School Student,4
+381,33,Non-binary,Finance,No,Medium,Yes,Low,4.6,61,9,Goa,2024,Schizophrenia,School Student,4
+382,26,Non-binary,Healthcare,No,High,No,Medium,4.2,33,7,Haryana,2024,Schizophrenia,School Student,4
+383,61,Female,Other,Yes,None,No,Medium,5.8,46,8,Karnataka,2024,Schizophrenia,School Student,4
+384,59,Female,Education,Yes,Low,No,High,8.4,37,2,Kerala,2024,Schizophrenia,School Student,4
+385,36,Female,Finance,No,None,Yes,Medium,9.2,51,1,Maharashtra,2024,Schizophrenia,School Student,4
+386,27,Female,Finance,Yes,Medium,Yes,Medium,5.6,73,2,Manipur,2024,Schizophrenia,School Student,4
+387,28,Female,IT,No,None,No,Low,9.9,34,5,Meghalaya,2024,Schizophrenia,School Student,4
+388,24,Female,Healthcare,Yes,High,No,Medium,8.1,58,9,Mizoram,2024,Schizophrenia,School Student,4
+389,22,Male,Sales,Yes,Low,Yes,Medium,5.2,72,7,Nagaland,2024,Schizophrenia,School Student,4
+390,23,Prefer not to say,Sales,No,None,No,Low,8,75,9,Odisha,2024,Schizophrenia,School Student,4
+391,33,Female,Finance,No,None,No,High,9.5,56,5,Punjab,2024,Schizophrenia,School Student,4
+392,24,Female,Finance,No,Medium,Yes,Low,8.5,36,2,Rajasthan,2024,Schizophrenia,School Student,4
+393,38,Prefer not to say,Finance,No,Low,Yes,High,4.2,54,1,Sikkim,2024,Schizophrenia,School Student,4
+394,44,Female,Other,Yes,None,Yes,Medium,7.4,58,3,Tamil Nadu,2024,Schizophrenia,School Student,4
+395,51,Female,Education,Yes,None,Yes,Low,5.1,54,0,Tripura,2024,Schizophrenia,School Student,4
+396,39,Male,Engineering,Yes,None,Yes,High,7.3,49,9,West Bengal,2024,Schizophrenia,School Student,4
+397,45,Prefer not to say,Healthcare,No,Medium,Yes,Low,8.6,49,8,Bihar,2024,Schizophrenia,School Student,4
+398,62,Male,Finance,Yes,None,Yes,High,9.4,40,7,Chhattisgarh,2024,Schizophrenia,School Student,4
+399,58,Female,Sales,Yes,High,Yes,High,4.4,46,4,Jharkhand,2024,Schizophrenia,School Student,4
+400,52,Male,Finance,Yes,High,Yes,Low,9.3,75,0,Madhya Pradesh,2024,Schizophrenia,School Student,4
+401,32,Non-binary,Other,No,None,Yes,Medium,6,57,2,Uttar Pradesh,2024,Schizophrenia,School Student,4
+402,60,Female,Engineering,No,None,Yes,Medium,8.6,30,8,Gujarat,2024,Schizophrenia,School Student,4
+403,23,Male,Engineering,No,None,Yes,Medium,6.4,67,8,Telangana,2024,Schizophrenia,School Student,4
+404,64,Prefer not to say,Other,Yes,None,No,High,5.2,36,9,Jammu & Kashmir and Ladakh,2024,Schizophrenia,School Student,3
+405,19,Non-binary,Engineering,No,Low,Yes,Low,8.9,36,1,Arunachal Pradesh,2024,Schizophrenia,School Student,3
+406,64,Prefer not to say,Healthcare,No,Medium,No,Low,4.8,37,9,Uttarakhand,2024,Schizophrenia,School Student,3
+407,64,Female,IT,No,High,No,Low,8.6,40,5,Himachal Pradesh,2024,Schizophrenia,School Student,3
+408,39,Prefer not to say,IT,No,Low,Yes,High,6.9,48,6,Other Union Territories,2024,Schizophrenia,School Student,3
+409,58,Female,Engineering,Yes,None,No,Medium,9.3,79,5,Andhra Pradesh,2024,Schizophrenia,School Student,3
+410,41,Male,Finance,Yes,Medium,Yes,Low,5.9,67,5,Assam,2024,Schizophrenia,School Student,3
+411,21,Male,Education,Yes,None,Yes,High,5.6,72,4,Delhi,2024,Schizophrenia,School Student,3
+412,55,Non-binary,Finance,No,None,No,Low,7.9,64,10,Goa,2024,Schizophrenia,School Student,3
+413,30,Male,Other,Yes,None,Yes,High,6.6,53,3,Haryana,2024,Schizophrenia,School Student,3
+414,40,Female,Other,Yes,High,Yes,High,7,30,3,Karnataka,2024,Schizophrenia,School Student,3
+415,39,Non-binary,IT,Yes,High,No,Medium,4.5,79,6,Kerala,2024,Schizophrenia,School Student,3
+416,55,Female,Sales,Yes,Medium,Yes,Medium,8.2,42,9,Maharashtra,2024,Schizophrenia,School Student,3
+417,29,Prefer not to say,Education,No,None,Yes,High,9.9,47,1,Manipur,2024,Schizophrenia,School Student,3
+418,28,Non-binary,Engineering,Yes,Medium,Yes,High,9.9,75,0,Meghalaya,2024,Schizophrenia,School Student,3
+419,38,Male,Finance,Yes,None,Yes,High,5.4,73,4,Mizoram,2024,Schizophrenia,School Student,3
+420,24,Male,Other,Yes,None,Yes,Low,9.1,78,6,Nagaland,2024,Schizophrenia,School Student,3
+421,45,Non-binary,Other,No,High,Yes,High,7.8,40,3,Odisha,2024,Schizophrenia,School Student,3
+422,43,Female,IT,Yes,Low,No,Medium,5.6,68,2,Punjab,2024,Schizophrenia,School Student,3
+423,18,Non-binary,IT,Yes,None,Yes,Low,4.3,80,7,Rajasthan,2024,Schizophrenia,School Student,3
+424,22,Male,Sales,Yes,None,No,Low,9.2,75,10,Sikkim,2024,Schizophrenia,School Student,3
+425,30,Female,Finance,Yes,Medium,No,High,5.7,57,7,Tamil Nadu,2024,Schizophrenia,School Student,3
+426,32,Prefer not to say,IT,Yes,None,Yes,Medium,4.9,55,1,Tripura,2024,Schizophrenia,School Student,3
+427,45,Prefer not to say,Healthcare,Yes,High,Yes,Medium,7.4,76,5,West Bengal,2024,Schizophrenia,School Student,3
+428,47,Male,Healthcare,Yes,Low,No,Medium,4.2,30,4,Bihar,2024,Schizophrenia,School Student,3
+429,51,Male,Sales,Yes,None,No,Medium,5.3,34,1,Chhattisgarh,2024,Schizophrenia,School Student,3
+430,31,Prefer not to say,IT,No,None,No,Low,5.1,80,6,Jharkhand,2024,Schizophrenia,School Student,3
+431,40,Prefer not to say,Sales,Yes,Medium,Yes,Medium,6,31,8,Madhya Pradesh,2024,Schizophrenia,School Student,3
+432,28,Female,Other,No,Low,Yes,High,8.7,63,3,Uttar Pradesh,2024,Schizophrenia,School Student,3
+433,21,Female,Engineering,No,None,Yes,Medium,6.4,60,8,Gujarat,2024,Schizophrenia,School Student,3
+434,51,Male,Sales,No,High,Yes,Low,9.4,37,3,Telangana,2024,Schizophrenia,School Student,3
+435,39,Female,IT,Yes,None,Yes,High,6.7,78,5,Jammu & Kashmir and Ladakh,2024,Anxiety disorders,School Student,439
+436,47,Male,Sales,Yes,None,No,Low,8.3,77,7,Arunachal Pradesh,2024,Anxiety disorders,School Student,441
+437,41,Male,Sales,No,High,Yes,High,9,53,5,Uttarakhand,2024,Anxiety disorders,School Student,441
+438,44,Prefer not to say,Education,Yes,None,No,Medium,4.6,67,8,Himachal Pradesh,2024,Anxiety disorders,School Student,436
+439,38,Non-binary,Education,Yes,None,Yes,Low,8.3,43,7,Other Union Territories,2024,Anxiety disorders,School Student,443
+440,65,Non-binary,IT,No,High,No,Low,7.1,57,2,Andhra Pradesh,2024,Anxiety disorders,School Student,443
+441,64,Male,Finance,Yes,Low,No,Medium,5.2,42,2,Assam,2024,Anxiety disorders,School Student,447
+442,31,Prefer not to say,Engineering,Yes,None,Yes,High,7,77,3,Delhi,2024,Anxiety disorders,School Student,435
+443,47,Female,Education,Yes,None,No,Low,7.4,78,4,Goa,2024,Anxiety disorders,School Student,326
+444,47,Prefer not to say,Sales,Yes,High,Yes,Low,9.9,65,8,Haryana,2024,Anxiety disorders,School Student,438
+445,36,Prefer not to say,Engineering,Yes,Low,Yes,Medium,4.9,52,2,Karnataka,2024,Anxiety disorders,School Student,439
+446,31,Prefer not to say,Sales,No,Medium,No,Medium,4.8,58,6,Kerala,2024,Anxiety disorders,School Student,509
+447,54,Non-binary,Healthcare,Yes,None,Yes,Medium,7.4,60,9,Maharashtra,2024,Anxiety disorders,School Student,435
+448,64,Female,Education,No,Low,No,Medium,8.9,66,7,Manipur,2024,Anxiety disorders,School Student,527
+449,24,Male,Other,No,Medium,No,Medium,8.7,49,6,Meghalaya,2024,Anxiety disorders,School Student,440
+450,53,Female,Engineering,No,None,Yes,Low,5.9,76,7,Mizoram,2024,Anxiety disorders,School Student,438
+451,48,Male,Other,Yes,None,No,High,9,59,1,Nagaland,2024,Anxiety disorders,School Student,439
+452,48,Prefer not to say,Sales,No,None,Yes,High,9.7,52,4,Odisha,2024,Anxiety disorders,School Student,442
+453,34,Female,Engineering,No,None,No,High,6.5,41,7,Punjab,2024,Anxiety disorders,School Student,391
+454,58,Non-binary,Engineering,Yes,None,Yes,Medium,7.2,45,2,Rajasthan,2024,Anxiety disorders,School Student,491
+455,53,Non-binary,Engineering,No,None,No,Medium,6.4,55,5,Sikkim,2024,Anxiety disorders,School Student,438
+456,54,Male,IT,Yes,Low,Yes,High,6,31,3,Tamil Nadu,2024,Anxiety disorders,School Student,404
+457,52,Male,Engineering,Yes,None,Yes,High,9.5,40,2,Tripura,2024,Anxiety disorders,School Student,442
+458,28,Male,Finance,No,None,No,Low,8.3,80,9,West Bengal,2024,Anxiety disorders,School Student,417
+459,26,Non-binary,Other,No,High,No,High,6.1,71,1,Bihar,2024,Anxiety disorders,School Student,440
+460,45,Non-binary,Engineering,Yes,Medium,No,Low,8.5,78,6,Chhattisgarh,2024,Anxiety disorders,School Student,302
+461,34,Female,Sales,No,High,Yes,Medium,10,34,7,Jharkhand,2024,Anxiety disorders,School Student,506
+462,62,Male,Other,No,None,No,High,7.6,64,10,Madhya Pradesh,2024,Anxiety disorders,School Student,317
+463,27,Male,Other,No,None,Yes,Medium,5.4,43,2,Uttar Pradesh,2024,Anxiety disorders,School Student,377
+464,56,Female,Healthcare,No,Medium,Yes,Low,7.5,31,4,Gujarat,2024,Anxiety disorders,School Student,361
+465,31,Female,Finance,Yes,High,No,Medium,8.3,66,4,Telangana,2024,Anxiety disorders,School Student,439
+466,61,Non-binary,Education,No,None,Yes,Low,7.8,72,6,Jammu & Kashmir and Ladakh,2024,Anxiety disorders,School Student,604
+467,58,Non-binary,Finance,No,High,No,Medium,5.1,35,2,Arunachal Pradesh,2024,Anxiety disorders,School Student,601
+468,60,Prefer not to say,Other,Yes,None,No,Medium,7.6,42,4,Uttarakhand,2024,Anxiety disorders,School Student,606
+469,54,Female,Healthcare,Yes,High,Yes,Low,8.1,47,4,Himachal Pradesh,2024,Anxiety disorders,School Student,602
+470,52,Prefer not to say,Healthcare,No,None,No,Low,6.9,67,9,Other Union Territories,2024,Anxiety disorders,School Student,600
+471,39,Prefer not to say,Finance,No,High,No,Medium,9.1,49,4,Andhra Pradesh,2024,Anxiety disorders,School Student,603
+472,65,Female,Healthcare,Yes,None,Yes,Low,5.8,42,1,Assam,2024,Anxiety disorders,School Student,597
+473,54,Prefer not to say,Sales,Yes,None,Yes,Medium,8.6,59,6,Delhi,2024,Anxiety disorders,School Student,606
+474,52,Female,IT,Yes,None,Yes,Medium,8.1,46,2,Goa,2024,Anxiety disorders,School Student,458
+475,59,Male,Other,Yes,Low,Yes,High,9.9,47,5,Haryana,2024,Anxiety disorders,School Student,603
+476,46,Female,Healthcare,Yes,Low,Yes,Low,8.6,59,4,Karnataka,2024,Anxiety disorders,School Student,601
+477,33,Female,Healthcare,No,None,No,Low,7,60,8,Kerala,2024,Anxiety disorders,School Student,777
+478,60,Female,Sales,Yes,Low,No,Low,9.3,66,10,Maharashtra,2024,Anxiety disorders,School Student,600
+479,18,Non-binary,Other,No,None,Yes,High,4.6,47,0,Manipur,2024,Anxiety disorders,School Student,779
+480,21,Non-binary,Engineering,No,None,No,Medium,6,53,4,Meghalaya,2024,Anxiety disorders,School Student,607
+481,38,Non-binary,Engineering,No,None,Yes,High,5.8,80,1,Mizoram,2024,Anxiety disorders,School Student,602
+482,44,Male,Other,Yes,Medium,No,High,5.3,70,9,Nagaland,2024,Anxiety disorders,School Student,603
+483,19,Non-binary,Engineering,No,High,No,High,9.1,53,10,Odisha,2024,Anxiety disorders,School Student,607
+484,43,Female,Engineering,Yes,Low,Yes,Medium,8.5,49,10,Punjab,2024,Anxiety disorders,School Student,536
+485,22,Female,Engineering,Yes,Medium,No,High,9.1,34,3,Rajasthan,2024,Anxiety disorders,School Student,642
+486,43,Female,IT,Yes,None,No,Low,8.8,66,6,Sikkim,2024,Anxiety disorders,School Student,600
+487,20,Prefer not to say,Other,Yes,None,Yes,Medium,7.5,33,10,Tamil Nadu,2024,Anxiety disorders,School Student,604
+488,44,Female,Healthcare,No,None,No,Low,9.5,69,9,Tripura,2024,Anxiety disorders,School Student,599
+489,60,Non-binary,Finance,No,Medium,No,High,9.8,58,5,West Bengal,2024,Anxiety disorders,School Student,667
+490,45,Female,Healthcare,No,Medium,No,Medium,8.6,55,1,Bihar,2024,Anxiety disorders,School Student,608
+491,26,Female,Education,Yes,None,Yes,High,9.8,52,7,Chhattisgarh,2024,Anxiety disorders,School Student,451
+492,39,Male,Finance,Yes,Medium,Yes,Medium,7.8,42,6,Jharkhand,2024,Anxiety disorders,School Student,650
+493,49,Female,Other,Yes,Medium,No,High,9.8,70,10,Madhya Pradesh,2024,Anxiety disorders,School Student,433
+494,25,Female,Healthcare,No,None,No,Low,4.5,35,3,Uttar Pradesh,2024,Anxiety disorders,School Student,592
+495,31,Prefer not to say,Healthcare,No,None,No,Low,4.8,70,2,Gujarat,2024,Anxiety disorders,School Student,567
+496,20,Male,Sales,Yes,High,Yes,Medium,7.7,50,10,Telangana,2024,Anxiety disorders,School Student,602
+497,53,Female,Sales,Yes,None,No,High,8.6,78,1,Jammu & Kashmir and Ladakh,2024,Bipolar disorder,School Student,72
+498,38,Non-binary,Sales,Yes,Medium,Yes,Medium,6.7,51,4,Arunachal Pradesh,2024,Bipolar disorder,School Student,73
+499,44,Male,Engineering,Yes,None,No,High,4.6,59,5,Uttarakhand,2024,Bipolar disorder,School Student,75
+500,20,Male,Engineering,Yes,None,No,High,9.4,31,8,Himachal Pradesh,2024,Bipolar disorder,School Student,72
+501,42,Non-binary,Other,No,Medium,Yes,Medium,4.1,53,3,Other Union Territories,2024,Bipolar disorder,School Student,72
+502,56,Female,IT,Yes,Low,Yes,Medium,6.3,44,0,Andhra Pradesh,2024,Bipolar disorder,School Student,73
+503,42,Prefer not to say,Other,Yes,None,Yes,High,6.3,46,3,Assam,2024,Bipolar disorder,School Student,74
+504,29,Female,Other,No,High,No,High,5.8,59,3,Delhi,2024,Bipolar disorder,School Student,73
+505,58,Female,Other,Yes,None,Yes,Medium,7,39,0,Goa,2024,Bipolar disorder,School Student,71
+506,59,Male,Finance,No,Medium,No,High,8.4,66,10,Haryana,2024,Bipolar disorder,School Student,73
+507,42,Prefer not to say,Engineering,Yes,High,No,Low,9.1,78,9,Karnataka,2024,Bipolar disorder,School Student,73
+508,43,Female,IT,Yes,Low,No,Low,8.2,75,10,Kerala,2024,Bipolar disorder,School Student,71
+509,40,Prefer not to say,Sales,No,Low,No,Medium,8.7,30,9,Maharashtra,2024,Bipolar disorder,School Student,73
+510,64,Prefer not to say,Other,Yes,None,No,Low,6.4,79,4,Manipur,2024,Bipolar disorder,School Student,73
+511,54,Non-binary,Education,No,None,No,Low,8.7,74,7,Meghalaya,2024,Bipolar disorder,School Student,73
+512,43,Prefer not to say,Sales,Yes,None,Yes,Medium,6.1,46,0,Mizoram,2024,Bipolar disorder,School Student,73
+513,25,Male,IT,No,None,Yes,Medium,5.9,55,2,Nagaland,2024,Bipolar disorder,School Student,73
+514,50,Male,Healthcare,Yes,Medium,No,Low,6.9,50,5,Odisha,2024,Bipolar disorder,School Student,75
+515,41,Male,Education,No,High,No,Low,5.9,46,4,Punjab,2024,Bipolar disorder,School Student,73
+516,31,Prefer not to say,Sales,Yes,None,Yes,Medium,10,78,7,Rajasthan,2024,Bipolar disorder,School Student,74
+517,37,Non-binary,Other,No,High,Yes,Medium,9,35,4,Sikkim,2024,Bipolar disorder,School Student,72
+518,28,Non-binary,IT,No,None,Yes,Medium,4.7,69,7,Tamil Nadu,2024,Bipolar disorder,School Student,60
+519,21,Non-binary,Finance,No,Low,No,Low,7.1,72,5,Tripura,2024,Bipolar disorder,School Student,73
+520,50,Prefer not to say,Sales,Yes,None,No,Low,4.2,33,4,West Bengal,2024,Bipolar disorder,School Student,72
+521,51,Non-binary,Sales,Yes,High,No,Low,8.5,46,3,Bihar,2024,Bipolar disorder,School Student,74
+522,49,Female,Engineering,Yes,None,Yes,High,4.5,70,6,Chhattisgarh,2024,Bipolar disorder,School Student,75
+523,37,Female,Sales,Yes,Low,Yes,Low,5,37,1,Jharkhand,2024,Bipolar disorder,School Student,74
+524,55,Non-binary,Education,No,None,Yes,Medium,4.1,76,2,Madhya Pradesh,2024,Bipolar disorder,School Student,74
+525,62,Female,Healthcare,No,Medium,Yes,Medium,5.7,31,6,Uttar Pradesh,2024,Bipolar disorder,School Student,74
+526,37,Prefer not to say,Healthcare,Yes,None,Yes,Low,9.1,66,8,Gujarat,2024,Bipolar disorder,School Student,73
+527,28,Male,Other,No,None,No,High,9.8,37,3,Telangana,2024,Bipolar disorder,School Student,73
+528,22,Male,Other,No,Low,Yes,High,6.2,61,10,Jammu & Kashmir and Ladakh,2024,Bipolar disorder,School Student,63
+529,43,Prefer not to say,Sales,Yes,None,No,High,5.8,57,6,Arunachal Pradesh,2024,Bipolar disorder,School Student,64
+530,50,Female,Healthcare,No,None,No,Medium,6.7,48,8,Uttarakhand,2024,Bipolar disorder,School Student,65
+531,30,Prefer not to say,Education,No,None,Yes,Low,4.6,40,10,Himachal Pradesh,2024,Bipolar disorder,School Student,63
+532,40,Male,Healthcare,No,None,Yes,Medium,7.3,33,5,Other Union Territories,2024,Bipolar disorder,School Student,62
+533,47,Prefer not to say,Healthcare,No,High,Yes,High,7.7,43,10,Andhra Pradesh,2024,Bipolar disorder,School Student,64
+534,63,Male,Healthcare,Yes,None,No,High,7.4,59,10,Assam,2024,Bipolar disorder,School Student,66
+535,47,Non-binary,Healthcare,Yes,None,No,High,5.4,67,7,Delhi,2024,Bipolar disorder,School Student,63
+536,31,Male,Sales,No,None,Yes,Low,7.3,36,10,Goa,2024,Bipolar disorder,School Student,62
+537,19,Non-binary,Engineering,No,Medium,Yes,Medium,7,41,4,Haryana,2024,Bipolar disorder,School Student,63
+538,57,Female,Engineering,No,Low,No,Medium,8.4,30,9,Karnataka,2024,Bipolar disorder,School Student,64
+539,34,Female,Other,No,None,No,Medium,6.3,60,9,Kerala,2024,Bipolar disorder,School Student,60
+540,52,Female,Healthcare,No,None,No,High,6.8,49,2,Maharashtra,2024,Bipolar disorder,School Student,63
+541,65,Female,Sales,No,None,Yes,High,6.7,63,10,Manipur,2024,Bipolar disorder,School Student,64
+542,30,Male,Sales,No,None,No,Low,9.7,77,3,Meghalaya,2024,Bipolar disorder,School Student,64
+543,63,Male,Finance,No,None,Yes,High,4.4,48,8,Mizoram,2024,Bipolar disorder,School Student,63
+544,61,Non-binary,Healthcare,Yes,None,No,Low,7.2,77,5,Nagaland,2024,Bipolar disorder,School Student,63
+545,63,Prefer not to say,Sales,Yes,None,No,High,4.9,62,10,Odisha,2024,Bipolar disorder,School Student,66
+546,62,Male,Engineering,No,Low,No,High,9.1,60,6,Punjab,2024,Bipolar disorder,School Student,63
+547,38,Prefer not to say,Finance,Yes,None,Yes,Medium,4,62,10,Rajasthan,2024,Bipolar disorder,School Student,64
+548,63,Male,IT,Yes,High,No,Low,10,73,3,Sikkim,2024,Bipolar disorder,School Student,63
+549,62,Female,Healthcare,No,None,Yes,Low,8.1,33,9,Tamil Nadu,2024,Bipolar disorder,School Student,51
+550,55,Male,Education,No,None,No,High,9.3,61,9,Tripura,2024,Bipolar disorder,School Student,63
+551,60,Non-binary,Healthcare,Yes,Low,No,Medium,7,41,9,West Bengal,2024,Bipolar disorder,School Student,64
+552,41,Female,Sales,Yes,High,Yes,High,5.8,48,5,Bihar,2024,Bipolar disorder,School Student,65
+553,37,Female,Education,Yes,None,No,Low,5.9,80,9,Chhattisgarh,2024,Bipolar disorder,School Student,65
+554,21,Non-binary,IT,No,None,No,High,8.5,40,6,Jharkhand,2024,Bipolar disorder,School Student,65
+555,32,Non-binary,Finance,Yes,Medium,Yes,High,4.7,64,6,Madhya Pradesh,2024,Bipolar disorder,School Student,65
+556,58,Male,Education,No,Low,No,Low,4.6,52,4,Uttar Pradesh,2024,Bipolar disorder,School Student,66
+557,32,Prefer not to say,Education,No,None,No,High,4.7,46,4,Gujarat,2024,Bipolar disorder,School Student,64
+558,27,Prefer not to say,Sales,No,Low,Yes,High,5.5,49,10,Telangana,2024,Bipolar disorder,School Student,63
+559,24,Female,Healthcare,No,High,Yes,High,7.6,43,0,Jammu & Kashmir and Ladakh,2024,Conduct disorder,School Student,260
+560,22,Non-binary,IT,No,High,No,High,4.7,45,7,Arunachal Pradesh,2024,Conduct disorder,School Student,260
+561,42,Non-binary,IT,No,None,Yes,Low,5.1,41,9,Uttarakhand,2024,Conduct disorder,School Student,260
+562,53,Male,Sales,No,None,No,High,8.9,34,1,Himachal Pradesh,2024,Conduct disorder,School Student,260
+563,27,Prefer not to say,IT,Yes,High,Yes,High,4.7,35,6,Other Union Territories,2024,Conduct disorder,School Student,260
+564,62,Non-binary,IT,No,High,No,Low,4.8,64,6,Andhra Pradesh,2024,Conduct disorder,School Student,260
+565,46,Female,Education,No,Medium,No,Medium,5.6,36,6,Assam,2024,Conduct disorder,School Student,260
+566,19,Male,IT,No,Medium,Yes,Low,6.5,33,10,Delhi,2024,Conduct disorder,School Student,260
+567,19,Female,Education,No,Medium,No,Medium,7.1,41,7,Goa,2024,Conduct disorder,School Student,260
+568,36,Female,IT,Yes,High,Yes,Medium,6.2,30,4,Haryana,2024,Conduct disorder,School Student,260
+569,36,Male,Education,No,Medium,Yes,Low,7.7,53,10,Karnataka,2024,Conduct disorder,School Student,239
+570,19,Prefer not to say,Healthcare,No,None,No,Medium,4.2,42,6,Kerala,2024,Conduct disorder,School Student,254
+571,21,Non-binary,Sales,Yes,None,Yes,High,8.2,66,7,Maharashtra,2024,Conduct disorder,School Student,260
+572,27,Non-binary,IT,Yes,None,Yes,Medium,7.7,80,9,Manipur,2024,Conduct disorder,School Student,260
+573,26,Non-binary,Education,Yes,Low,No,High,8.3,37,5,Meghalaya,2024,Conduct disorder,School Student,260
+574,56,Male,IT,Yes,Low,No,Medium,5,70,5,Mizoram,2024,Conduct disorder,School Student,260
+575,59,Female,Education,No,Low,No,Low,8.1,56,9,Nagaland,2024,Conduct disorder,School Student,260
+576,36,Female,Engineering,Yes,None,Yes,High,9.8,33,0,Odisha,2024,Conduct disorder,School Student,260
+577,32,Male,Other,No,Medium,Yes,High,6.8,75,4,Punjab,2024,Conduct disorder,School Student,260
+578,53,Non-binary,Education,Yes,Medium,No,Medium,7.4,66,9,Rajasthan,2024,Conduct disorder,School Student,260
+579,38,Non-binary,Finance,Yes,Medium,No,High,6.4,53,1,Sikkim,2024,Conduct disorder,School Student,260
+580,22,Female,Other,No,None,Yes,High,6.2,62,4,Tamil Nadu,2024,Conduct disorder,School Student,260
+581,29,Male,Sales,Yes,Medium,Yes,Low,4.5,45,9,Tripura,2024,Conduct disorder,School Student,260
+582,26,Non-binary,Healthcare,Yes,None,Yes,Low,8.5,66,2,West Bengal,2024,Conduct disorder,School Student,260
+583,48,Male,Other,Yes,None,Yes,High,9.9,35,8,Bihar,2024,Conduct disorder,School Student,260
+584,24,Male,Healthcare,Yes,High,No,Medium,8.7,61,6,Chhattisgarh,2024,Conduct disorder,School Student,260
+585,32,Non-binary,Finance,No,None,Yes,Low,5.1,45,7,Jharkhand,2024,Conduct disorder,School Student,296
+586,41,Non-binary,Education,Yes,High,No,Medium,6.3,52,7,Madhya Pradesh,2024,Conduct disorder,School Student,260
+587,25,Non-binary,IT,Yes,Low,No,High,6.9,71,1,Uttar Pradesh,2024,Conduct disorder,School Student,260
+588,28,Female,Other,Yes,Medium,No,Medium,9.6,71,2,Gujarat,2024,Conduct disorder,School Student,260
+589,58,Non-binary,Other,Yes,None,Yes,High,6.2,59,2,Telangana,2024,Conduct disorder,School Student,260
+590,63,Male,Sales,Yes,None,Yes,Low,7.9,60,8,Jammu & Kashmir and Ladakh,2024,Conduct disorder,School Student,146
+591,21,Female,Sales,Yes,None,No,Medium,8.4,34,9,Arunachal Pradesh,2024,Conduct disorder,School Student,146
+592,56,Female,IT,No,Low,No,Medium,8.1,44,8,Uttarakhand,2024,Conduct disorder,School Student,146
+593,38,Female,Healthcare,Yes,Low,Yes,Low,5,44,0,Himachal Pradesh,2024,Conduct disorder,School Student,146
+594,23,Female,Education,Yes,Medium,No,High,5.9,47,5,Other Union Territories,2024,Conduct disorder,School Student,146
+595,36,Female,Finance,Yes,None,Yes,High,9.7,75,5,Andhra Pradesh,2024,Conduct disorder,School Student,146
+596,54,Prefer not to say,Education,No,None,Yes,High,6.9,30,8,Assam,2024,Conduct disorder,School Student,146
+597,35,Female,Education,Yes,None,Yes,High,6.6,61,8,Delhi,2024,Conduct disorder,School Student,146
+598,43,Female,Finance,Yes,Low,Yes,High,6.6,47,7,Goa,2024,Conduct disorder,School Student,146
+599,43,Prefer not to say,Healthcare,No,None,Yes,Medium,8,42,8,Haryana,2024,Conduct disorder,School Student,146
+600,52,Non-binary,Sales,Yes,None,Yes,Medium,6.7,63,6,Karnataka,2024,Conduct disorder,School Student,152
+601,63,Non-binary,Education,Yes,Medium,No,Medium,9.7,53,6,Kerala,2024,Conduct disorder,School Student,143
+602,39,Non-binary,Sales,No,None,No,Medium,5.4,47,9,Maharashtra,2024,Conduct disorder,School Student,146
+603,45,Non-binary,Other,No,None,No,Low,7.5,59,8,Manipur,2024,Conduct disorder,School Student,146
+604,44,Prefer not to say,Education,No,High,Yes,High,5.3,67,3,Meghalaya,2024,Conduct disorder,School Student,146
+605,44,Prefer not to say,Healthcare,No,None,No,High,4.6,68,7,Mizoram,2024,Conduct disorder,School Student,146
+606,35,Male,Finance,No,None,No,Medium,8,62,8,Nagaland,2024,Conduct disorder,School Student,146
+607,63,Female,Education,Yes,Medium,Yes,Medium,4.3,65,10,Odisha,2024,Conduct disorder,School Student,146
+608,46,Female,Healthcare,No,High,Yes,Medium,7.8,31,3,Punjab,2024,Conduct disorder,School Student,146
+609,30,Male,Finance,No,None,No,Medium,5.8,35,9,Rajasthan,2024,Conduct disorder,School Student,146
+610,26,Prefer not to say,Engineering,No,None,Yes,Low,5.4,54,2,Sikkim,2024,Conduct disorder,School Student,146
+611,47,Prefer not to say,Other,No,Medium,No,High,9.3,66,9,Tamil Nadu,2024,Conduct disorder,School Student,146
+612,61,Non-binary,Finance,No,Low,No,Low,6.8,66,5,Tripura,2024,Conduct disorder,School Student,146
+613,57,Male,Education,No,None,Yes,High,8.8,45,7,West Bengal,2024,Conduct disorder,School Student,146
+614,43,Non-binary,Sales,No,None,No,Medium,8,66,7,Bihar,2024,Conduct disorder,School Student,146
+615,25,Female,Other,Yes,None,No,High,5.4,47,2,Chhattisgarh,2024,Conduct disorder,School Student,146
+616,61,Prefer not to say,Education,No,High,Yes,High,6.6,76,3,Jharkhand,2024,Conduct disorder,School Student,145
+617,26,Prefer not to say,Other,Yes,Medium,Yes,Low,8,52,6,Madhya Pradesh,2024,Conduct disorder,School Student,146
+618,36,Prefer not to say,Engineering,No,None,No,High,5.5,64,5,Uttar Pradesh,2024,Conduct disorder,School Student,146
+619,29,Male,IT,Yes,Low,No,Low,7,70,4,Gujarat,2024,Conduct disorder,School Student,146
+620,43,Female,Other,No,None,No,High,9.3,40,4,Telangana,2024,Conduct disorder,School Student,146
+621,25,Male,IT,No,None,No,Low,6.7,33,9,Jammu & Kashmir and Ladakh,2024,Depressive disorders,School Student,1916
+622,43,Female,Other,Yes,High,No,Low,7.7,46,7,Arunachal Pradesh,2024,Depressive disorders,School Student,2659
+623,64,Non-binary,Finance,No,None,Yes,Low,4.8,76,7,Uttarakhand,2024,Depressive disorders,School Student,1864
+624,48,Female,Healthcare,Yes,High,Yes,High,7.5,35,2,Himachal Pradesh,2024,Depressive disorders,School Student,2158
+625,62,Female,Sales,Yes,Low,No,High,6.4,67,0,Other Union Territories,2024,Depressive disorders,School Student,2337
+626,40,Non-binary,Sales,Yes,Medium,Yes,Medium,7.8,77,1,Andhra Pradesh,2024,Depressive disorders,School Student,2772
+627,33,Non-binary,Sales,Yes,Low,No,High,4.2,70,8,Assam,2024,Depressive disorders,School Student,2037
+628,28,Female,Education,No,None,No,Low,9.6,45,3,Delhi,2024,Depressive disorders,School Student,1825
+629,20,Male,Engineering,No,Medium,Yes,High,6.4,72,10,Goa,2024,Depressive disorders,School Student,2165
+630,58,Male,Healthcare,No,None,No,High,8.7,67,5,Haryana,2024,Depressive disorders,School Student,2834
+631,27,Prefer not to say,Healthcare,Yes,High,Yes,Low,9.6,52,3,Karnataka,2024,Depressive disorders,School Student,1987
+632,38,Male,Healthcare,Yes,None,No,High,7.8,59,3,Kerala,2024,Depressive disorders,School Student,2201
+633,55,Male,Healthcare,No,Medium,No,Medium,8.9,67,6,Maharashtra,2024,Depressive disorders,School Student,2514
+634,62,Male,Other,No,None,No,Low,5.7,45,8,Manipur,2024,Depressive disorders,School Student,2379
+635,57,Prefer not to say,Other,Yes,None,No,Medium,8.3,79,0,Meghalaya,2024,Depressive disorders,School Student,2688
+636,53,Prefer not to say,IT,No,None,No,High,9.6,72,6,Mizoram,2024,Depressive disorders,School Student,1860
+637,63,Female,Healthcare,Yes,Low,No,Medium,6.3,72,3,Nagaland,2024,Depressive disorders,School Student,2048
+638,21,Non-binary,Other,No,None,Yes,Low,8.9,73,9,Odisha,2024,Depressive disorders,School Student,2656
+639,36,Non-binary,Education,Yes,Low,Yes,High,5,59,10,Punjab,2024,Depressive disorders,School Student,1523
+640,38,Male,Finance,No,High,Yes,High,6.8,74,3,Rajasthan,2024,Depressive disorders,School Student,1969
+641,57,Prefer not to say,Engineering,No,Low,No,Medium,8.2,58,9,Sikkim,2024,Depressive disorders,School Student,1999
+642,45,Female,Education,Yes,High,Yes,High,6.8,33,10,Tamil Nadu,2024,Depressive disorders,School Student,3028
+643,62,Non-binary,Engineering,Yes,High,Yes,Low,8.5,77,0,Tripura,2024,Depressive disorders,School Student,1890
+644,56,Prefer not to say,Finance,No,High,Yes,Low,9.9,51,5,West Bengal,2024,Depressive disorders,School Student,1768
+645,48,Non-binary,Finance,Yes,None,No,High,8.5,37,2,Bihar,2024,Depressive disorders,School Student,1846
+646,18,Female,Other,Yes,Medium,Yes,High,8.8,68,8,Chhattisgarh,2024,Depressive disorders,School Student,1270
+647,54,Male,Other,No,None,No,High,5.6,65,9,Jharkhand,2024,Depressive disorders,School Student,2255
+648,56,Female,Education,Yes,Medium,Yes,High,5.5,69,9,Madhya Pradesh,2024,Depressive disorders,School Student,1585
+649,47,Female,Finance,Yes,None,No,Low,9.6,38,8,Uttar Pradesh,2024,Depressive disorders,School Student,1800
+650,57,Prefer not to say,Education,No,High,Yes,High,7.4,73,4,Gujarat,2024,Depressive disorders,School Student,1802
+651,20,Non-binary,Finance,Yes,Low,No,High,8.9,35,6,Telangana,2024,Depressive disorders,School Student,2773
+652,65,Non-binary,Engineering,Yes,None,Yes,High,7.3,74,7,Jammu & Kashmir and Ladakh,2024,Depressive disorders,School Student,2783
+653,24,Male,Engineering,No,Low,Yes,Medium,5.3,62,5,Arunachal Pradesh,2024,Depressive disorders,School Student,3787
+654,45,Prefer not to say,Education,No,None,No,Low,9.9,50,0,Uttarakhand,2024,Depressive disorders,School Student,2736
+655,56,Male,Education,Yes,High,No,High,5.8,59,3,Himachal Pradesh,2024,Depressive disorders,School Student,3035
+656,31,Non-binary,Education,Yes,Medium,Yes,Low,9.2,33,8,Other Union Territories,2024,Depressive disorders,School Student,3241
+657,34,Male,Finance,Yes,Low,Yes,Medium,9.2,37,6,Andhra Pradesh,2024,Depressive disorders,School Student,3933
+658,23,Male,Finance,Yes,Medium,No,Low,9.6,74,1,Assam,2024,Depressive disorders,School Student,2929
+659,47,Female,Other,Yes,None,No,Medium,9.7,48,10,Delhi,2024,Depressive disorders,School Student,2673
+660,63,Non-binary,Healthcare,Yes,None,No,Medium,9.4,61,7,Goa,2024,Depressive disorders,School Student,2870
+661,26,Female,Other,No,High,No,High,4.5,58,0,Haryana,2024,Depressive disorders,School Student,4594
+662,65,Female,Sales,Yes,None,No,Medium,4.1,33,0,Karnataka,2024,Depressive disorders,School Student,2730
+663,38,Male,Healthcare,Yes,None,Yes,High,4.3,79,5,Kerala,2024,Depressive disorders,School Student,2927
+664,60,Non-binary,IT,No,None,Yes,Low,9.9,38,9,Maharashtra,2024,Depressive disorders,School Student,3641
+665,36,Non-binary,Other,No,High,No,High,7.7,79,5,Manipur,2024,Depressive disorders,School Student,3975
+666,20,Prefer not to say,Healthcare,Yes,Medium,Yes,High,9,66,5,Meghalaya,2024,Depressive disorders,School Student,3764
+667,38,Non-binary,Sales,Yes,Low,No,High,4.1,45,0,Mizoram,2024,Depressive disorders,School Student,2707
+668,33,Non-binary,Engineering,Yes,Low,No,Low,9.1,50,8,Nagaland,2024,Depressive disorders,School Student,3034
+669,37,Female,Other,No,Low,No,Low,9.9,76,4,Odisha,2024,Depressive disorders,School Student,3902
+670,56,Prefer not to say,IT,No,None,No,High,9,50,1,Punjab,2024,Depressive disorders,School Student,2700
+671,33,Non-binary,Engineering,Yes,None,No,High,9.8,51,5,Rajasthan,2024,Depressive disorders,School Student,2628
+672,65,Male,Education,No,None,No,Medium,8.1,58,0,Sikkim,2024,Depressive disorders,School Student,3050
+673,55,Female,IT,Yes,Medium,No,High,6.2,76,4,Tamil Nadu,2024,Depressive disorders,School Student,4759
+674,29,Prefer not to say,Engineering,Yes,Medium,No,Medium,8.5,62,6,Tripura,2024,Depressive disorders,School Student,2832
+675,33,Male,Sales,Yes,High,No,High,8.1,63,7,West Bengal,2024,Depressive disorders,School Student,3320
+676,61,Male,Healthcare,Yes,Low,Yes,High,9.5,30,9,Bihar,2024,Depressive disorders,School Student,2818
+677,42,Prefer not to say,Healthcare,No,Medium,No,Medium,7.4,53,9,Chhattisgarh,2024,Depressive disorders,School Student,2329
+678,31,Female,Other,No,None,No,High,8.9,73,10,Jharkhand,2024,Depressive disorders,School Student,2801
+679,25,Prefer not to say,Education,No,Low,Yes,Low,9.9,71,0,Madhya Pradesh,2024,Depressive disorders,School Student,2724
+680,21,Female,Other,No,None,No,High,8,48,6,Uttar Pradesh,2024,Depressive disorders,School Student,2617
+681,50,Male,Sales,No,Low,No,Low,8.1,61,2,Gujarat,2024,Depressive disorders,School Student,2426
+682,29,Male,Other,No,None,No,High,9.6,34,3,Telangana,2024,Depressive disorders,School Student,3881
+683,60,Female,Healthcare,Yes,None,No,High,5.7,43,9,Jammu & Kashmir and Ladakh,2024,Eating disorders,School Student,707
+684,59,Non-binary,Education,Yes,None,No,Medium,9.4,30,1,Arunachal Pradesh,2024,Eating disorders,School Student,747
+685,62,Female,Other,No,Low,No,Medium,7.3,75,8,Uttarakhand,2024,Eating disorders,School Student,797
+686,47,Male,IT,No,Medium,No,Low,8.4,70,1,Himachal Pradesh,2024,Eating disorders,School Student,796
+687,39,Male,Healthcare,No,Medium,Yes,High,8.4,73,2,Other Union Territories,2024,Eating disorders,School Student,839
+688,23,Prefer not to say,Sales,No,Low,Yes,Medium,7.5,72,3,Andhra Pradesh,2024,Eating disorders,School Student,747
+689,26,Male,Healthcare,No,None,Yes,High,7.1,80,4,Assam,2024,Eating disorders,School Student,675
+690,51,Male,IT,No,Medium,No,Medium,6.2,63,8,Delhi,2024,Eating disorders,School Student,893
+691,53,Male,IT,No,None,Yes,Low,8.9,68,10,Goa,2024,Eating disorders,School Student,930
+692,25,Female,Other,No,High,No,Low,8.6,62,3,Haryana,2024,Eating disorders,School Student,815
+693,31,Male,IT,No,None,No,Low,6,64,9,Karnataka,2024,Eating disorders,School Student,786
+694,30,Prefer not to say,Education,Yes,None,No,Low,9.5,31,8,Kerala,2024,Eating disorders,School Student,798
+695,28,Female,Education,No,Low,Yes,High,6.5,43,2,Maharashtra,2024,Eating disorders,School Student,802
+696,21,Male,Education,No,None,Yes,Medium,5.9,43,3,Manipur,2024,Eating disorders,School Student,666
+697,56,Male,Healthcare,No,Medium,No,Low,5,31,8,Meghalaya,2024,Eating disorders,School Student,702
+698,41,Prefer not to say,Healthcare,Yes,High,No,High,5.8,70,8,Mizoram,2024,Eating disorders,School Student,756
+699,53,Non-binary,Healthcare,Yes,None,Yes,High,9.7,70,3,Nagaland,2024,Eating disorders,School Student,739
+700,26,Male,Other,Yes,High,Yes,High,6.1,43,3,Odisha,2024,Eating disorders,School Student,691
+701,57,Non-binary,Education,Yes,None,Yes,Low,4,73,8,Punjab,2024,Eating disorders,School Student,771
+702,22,Prefer not to say,Finance,No,None,Yes,Low,9,64,7,Rajasthan,2024,Eating disorders,School Student,709
+703,62,Female,Sales,Yes,None,Yes,High,9.8,37,1,Sikkim,2024,Eating disorders,School Student,880
+704,59,Non-binary,Education,Yes,None,No,Low,4.6,31,2,Tamil Nadu,2024,Eating disorders,School Student,787
+705,43,Male,Sales,Yes,None,No,Low,5.7,43,1,Tripura,2024,Eating disorders,School Student,712
+706,53,Male,Sales,Yes,None,Yes,Low,8.2,63,5,West Bengal,2024,Eating disorders,School Student,707
+707,34,Female,Sales,Yes,Low,Yes,Medium,4.4,75,2,Bihar,2024,Eating disorders,School Student,595
+708,61,Prefer not to say,Finance,Yes,None,Yes,Medium,9.1,74,0,Chhattisgarh,2024,Eating disorders,School Student,708
+709,26,Female,IT,Yes,None,No,Medium,9.7,73,5,Jharkhand,2024,Eating disorders,School Student,668
+710,56,Male,Other,Yes,None,Yes,High,5.6,36,2,Madhya Pradesh,2024,Eating disorders,School Student,680
+711,47,Female,Engineering,No,Low,No,High,6,59,5,Uttar Pradesh,2024,Eating disorders,School Student,648
+712,46,Non-binary,Healthcare,No,None,Yes,Low,6.9,59,10,Gujarat,2024,Eating disorders,School Student,793
+713,23,Male,Engineering,Yes,None,Yes,Medium,7.5,51,5,Telangana,2024,Eating disorders,School Student,795
+714,23,Female,Finance,No,None,No,High,6.9,71,6,Jammu & Kashmir and Ladakh,2024,Eating disorders,School Student,338
+715,61,Prefer not to say,Education,Yes,Low,Yes,Low,5.4,56,10,Arunachal Pradesh,2024,Eating disorders,School Student,357
+716,56,Prefer not to say,IT,Yes,High,No,Medium,4,54,8,Uttarakhand,2024,Eating disorders,School Student,378
+717,37,Male,Sales,Yes,Medium,Yes,Low,10,71,9,Himachal Pradesh,2024,Eating disorders,School Student,374
+718,31,Female,Finance,Yes,Low,No,Medium,8.7,50,2,Other Union Territories,2024,Eating disorders,School Student,395
+719,30,Male,Other,Yes,Medium,No,Low,6.5,51,7,Andhra Pradesh,2024,Eating disorders,School Student,358
+720,60,Non-binary,Engineering,Yes,None,Yes,High,9.9,75,0,Assam,2024,Eating disorders,School Student,326
+721,37,Female,Other,Yes,Low,No,Low,5.4,66,7,Delhi,2024,Eating disorders,School Student,423
+722,20,Non-binary,Engineering,Yes,None,Yes,Low,9,66,4,Goa,2024,Eating disorders,School Student,435
+723,47,Male,Healthcare,No,Low,Yes,Low,7.4,35,2,Haryana,2024,Eating disorders,School Student,386
+724,30,Female,Healthcare,No,None,No,Medium,8.8,45,2,Karnataka,2024,Eating disorders,School Student,374
+725,35,Female,Healthcare,Yes,Low,No,Low,9.9,52,0,Kerala,2024,Eating disorders,School Student,378
+726,56,Non-binary,Finance,Yes,None,No,High,9,32,9,Maharashtra,2024,Eating disorders,School Student,379
+727,47,Non-binary,Other,No,Medium,Yes,Low,6.8,80,6,Manipur,2024,Eating disorders,School Student,320
+728,37,Male,Sales,No,Medium,No,High,4.8,54,7,Meghalaya,2024,Eating disorders,School Student,337
+729,33,Non-binary,Sales,No,None,Yes,Low,8.1,33,3,Mizoram,2024,Eating disorders,School Student,358
+730,35,Prefer not to say,Other,Yes,Medium,Yes,High,9.1,59,10,Nagaland,2024,Eating disorders,School Student,352
+731,60,Non-binary,Other,Yes,Low,No,Medium,8.1,40,8,Odisha,2024,Eating disorders,School Student,330
+732,19,Prefer not to say,Finance,Yes,None,Yes,Medium,5.7,45,2,Punjab,2024,Eating disorders,School Student,368
+733,63,Female,Finance,Yes,Medium,No,Medium,6.5,77,3,Rajasthan,2024,Eating disorders,School Student,337
+734,43,Prefer not to say,Sales,Yes,None,No,Low,6,33,1,Sikkim,2024,Eating disorders,School Student,412
+735,38,Male,Engineering,No,High,Yes,Medium,7.7,30,6,Tamil Nadu,2024,Eating disorders,School Student,373
+736,26,Male,IT,No,None,No,High,9.1,37,4,Tripura,2024,Eating disorders,School Student,341
+737,31,Prefer not to say,Sales,Yes,None,Yes,Low,5.7,58,2,West Bengal,2024,Eating disorders,School Student,339
+738,28,Male,Healthcare,No,None,Yes,High,9.6,71,5,Bihar,2024,Eating disorders,School Student,289
+739,44,Non-binary,Other,No,None,Yes,Low,8.5,63,2,Chhattisgarh,2024,Eating disorders,School Student,337
+740,56,Prefer not to say,Other,Yes,Low,No,High,4.4,62,9,Jharkhand,2024,Eating disorders,School Student,320
+741,19,Male,Finance,No,None,No,High,8.5,40,1,Madhya Pradesh,2024,Eating disorders,School Student,325
+742,42,Non-binary,Healthcare,No,Medium,No,Low,9.5,74,4,Uttar Pradesh,2024,Eating disorders,School Student,311
+743,21,Female,Education,No,Low,No,High,6.2,73,0,Gujarat,2024,Eating disorders,School Student,371
+744,64,Prefer not to say,IT,No,None,No,Medium,6.8,45,2,Telangana,2024,Eating disorders,School Student,375
+745,26,Prefer not to say,Engineering,No,High,Yes,Low,4.5,37,5,Jammu & Kashmir and Ladakh,2024,Attention-deficit/hyperactivity disorder,School Student,80
+746,40,Non-binary,Education,Yes,None,No,Medium,8.7,73,1,Arunachal Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,76
+747,32,Female,Healthcare,Yes,Low,Yes,Low,8,47,3,Uttarakhand,2024,Attention-deficit/hyperactivity disorder,School Student,243
+748,23,Prefer not to say,Education,Yes,None,No,Medium,7.6,76,4,Himachal Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,330
+749,34,Non-binary,IT,Yes,None,Yes,High,6.3,34,5,Other Union Territories,2024,Attention-deficit/hyperactivity disorder,School Student,87
+750,28,Prefer not to say,IT,No,Medium,No,Medium,7.7,56,0,Andhra Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,90
+751,54,Male,Finance,No,High,Yes,High,7.6,54,0,Assam,2024,Attention-deficit/hyperactivity disorder,School Student,86
+752,25,Prefer not to say,Finance,No,None,No,Low,7,65,4,Delhi,2024,Attention-deficit/hyperactivity disorder,School Student,123
+753,27,Non-binary,IT,Yes,None,Yes,High,6.3,80,2,Goa,2024,Attention-deficit/hyperactivity disorder,School Student,312
+754,19,Female,Engineering,No,None,Yes,Medium,5.4,34,0,Haryana,2024,Attention-deficit/hyperactivity disorder,School Student,89
+755,58,Female,IT,No,High,No,High,8.2,49,2,Karnataka,2024,Attention-deficit/hyperactivity disorder,School Student,78
+756,39,Male,Education,Yes,High,No,Medium,9.4,32,8,Kerala,2024,Attention-deficit/hyperactivity disorder,School Student,65
+757,26,Non-binary,Healthcare,Yes,Medium,No,Low,8.7,50,4,Maharashtra,2024,Attention-deficit/hyperactivity disorder,School Student,77
+758,32,Male,Other,Yes,None,Yes,Low,5.8,63,2,Manipur,2024,Attention-deficit/hyperactivity disorder,School Student,65
+759,41,Male,Other,Yes,Low,Yes,High,5.5,63,3,Meghalaya,2024,Attention-deficit/hyperactivity disorder,School Student,456
+760,46,Male,Sales,No,None,No,High,7.1,56,6,Mizoram,2024,Attention-deficit/hyperactivity disorder,School Student,76
+761,48,Female,Sales,Yes,Low,No,Medium,7.7,33,1,Nagaland,2024,Attention-deficit/hyperactivity disorder,School Student,54
+762,29,Female,Engineering,No,None,Yes,Low,9.9,76,10,Odisha,2024,Attention-deficit/hyperactivity disorder,School Student,76
+763,64,Non-binary,Education,No,Low,Yes,Low,8.6,78,7,Punjab,2024,Attention-deficit/hyperactivity disorder,School Student,87
+764,53,Female,Engineering,No,None,No,High,8.8,56,1,Rajasthan,2024,Attention-deficit/hyperactivity disorder,School Student,90
+765,23,Prefer not to say,Sales,No,Low,No,Medium,7.9,50,5,Sikkim,2024,Attention-deficit/hyperactivity disorder,School Student,65
+766,23,Non-binary,IT,Yes,None,Yes,Medium,8.9,79,1,Tamil Nadu,2024,Attention-deficit/hyperactivity disorder,School Student,98
+767,29,Female,Finance,No,High,Yes,Medium,8.4,31,9,Tripura,2024,Attention-deficit/hyperactivity disorder,School Student,54
+768,55,Female,Engineering,No,Low,Yes,Medium,6.1,44,10,West Bengal,2024,Attention-deficit/hyperactivity disorder,School Student,67
+769,65,Male,Other,No,High,Yes,Medium,6.4,64,8,Bihar,2024,Attention-deficit/hyperactivity disorder,School Student,89
+770,50,Female,Finance,Yes,None,Yes,High,9,78,10,Chhattisgarh,2024,Attention-deficit/hyperactivity disorder,School Student,243
+771,34,Non-binary,Engineering,No,High,Yes,High,9.2,38,1,Jharkhand,2024,Attention-deficit/hyperactivity disorder,School Student,65
+772,45,Prefer not to say,IT,Yes,Low,Yes,Low,9.9,71,10,Madhya Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,76
+773,55,Female,Healthcare,No,None,No,High,8.2,79,0,Uttar Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,45
+774,25,Male,Education,No,Low,No,Medium,8.8,65,2,Gujarat,2024,Attention-deficit/hyperactivity disorder,School Student,90
+775,23,Female,Healthcare,No,Medium,Yes,Medium,5.6,52,5,Telangana,2024,Attention-deficit/hyperactivity disorder,School Student,121
+776,45,Female,Finance,Yes,None,No,Low,5.1,55,7,Jammu & Kashmir and Ladakh,2024,Attention-deficit/hyperactivity disorder,School Student,213
+777,23,Female,Finance,No,None,No,Low,6.6,31,5,Arunachal Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,98
+778,62,Prefer not to say,Healthcare,No,High,Yes,Medium,7.5,31,2,Uttarakhand,2024,Attention-deficit/hyperactivity disorder,School Student,67
+779,34,Female,Engineering,Yes,None,No,High,8.5,41,9,Himachal Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,54
+780,46,Non-binary,Education,No,None,No,High,8.5,65,3,Other Union Territories,2024,Attention-deficit/hyperactivity disorder,School Student,36
+781,41,Prefer not to say,Finance,Yes,Medium,No,Low,8.7,46,9,Andhra Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,320
+782,30,Male,Engineering,No,None,Yes,High,7.3,40,6,Assam,2024,Attention-deficit/hyperactivity disorder,School Student,65
+783,58,Non-binary,Healthcare,No,None,Yes,Medium,4,38,3,Delhi,2024,Attention-deficit/hyperactivity disorder,School Student,43
+784,20,Female,IT,No,None,No,Medium,7.4,73,7,Goa,2024,Attention-deficit/hyperactivity disorder,School Student,21
+785,54,Non-binary,Education,Yes,High,No,Medium,6.2,69,10,Haryana,2024,Attention-deficit/hyperactivity disorder,School Student,32
+786,37,Non-binary,Other,Yes,Low,Yes,Low,5,61,2,Karnataka,2024,Attention-deficit/hyperactivity disorder,School Student,54
+787,23,Non-binary,Other,No,None,No,Low,6,80,9,Kerala,2024,Attention-deficit/hyperactivity disorder,School Student,386
+788,32,Non-binary,Engineering,Yes,None,No,Low,5.6,48,4,Maharashtra,2024,Attention-deficit/hyperactivity disorder,School Student,65
+789,19,Non-binary,Sales,No,None,Yes,Low,9.5,46,6,Manipur,2024,Attention-deficit/hyperactivity disorder,School Student,71
+790,44,Prefer not to say,Healthcare,Yes,Medium,No,Low,8.2,31,10,Meghalaya,2024,Attention-deficit/hyperactivity disorder,School Student,27
+791,25,Non-binary,Healthcare,No,Medium,Yes,Low,4.9,55,5,Mizoram,2024,Attention-deficit/hyperactivity disorder,School Student,87
+792,54,Prefer not to say,Education,No,Medium,Yes,High,9.8,67,2,Nagaland,2024,Attention-deficit/hyperactivity disorder,School Student,231
+793,37,Male,Sales,No,Low,Yes,Medium,4.3,78,7,Odisha,2024,Attention-deficit/hyperactivity disorder,School Student,64
+794,28,Prefer not to say,Finance,Yes,Low,Yes,Low,7.7,48,5,Punjab,2024,Attention-deficit/hyperactivity disorder,School Student,32
+795,22,Female,Healthcare,Yes,None,No,Medium,10,72,8,Rajasthan,2024,Attention-deficit/hyperactivity disorder,School Student,53
+796,21,Non-binary,Other,Yes,None,No,High,9.2,47,1,Sikkim,2024,Attention-deficit/hyperactivity disorder,School Student,63
+797,27,Female,Healthcare,No,Low,No,High,7.6,53,1,Tamil Nadu,2024,Attention-deficit/hyperactivity disorder,School Student,85
+798,50,Non-binary,Other,No,High,Yes,High,5.3,61,7,Tripura,2024,Attention-deficit/hyperactivity disorder,School Student,52
+799,60,Prefer not to say,Finance,No,High,Yes,High,8.2,33,3,West Bengal,2024,Attention-deficit/hyperactivity disorder,School Student,61
+800,41,Female,Engineering,Yes,Low,Yes,Medium,9.7,49,6,Bihar,2024,Attention-deficit/hyperactivity disorder,School Student,134
+801,65,Prefer not to say,Other,Yes,None,No,Low,6.4,43,10,Chhattisgarh,2024,Attention-deficit/hyperactivity disorder,School Student,97
+802,44,Male,Education,Yes,None,Yes,Low,4.9,47,0,Jharkhand,2024,Attention-deficit/hyperactivity disorder,School Student,54
+803,38,Prefer not to say,Healthcare,Yes,None,No,Medium,6.6,64,5,Madhya Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,53
+804,53,Male,Finance,No,None,No,High,4.7,67,4,Uttar Pradesh,2024,Attention-deficit/hyperactivity disorder,School Student,78
+805,38,Female,Engineering,No,High,No,Medium,8.8,62,8,Gujarat,2024,Attention-deficit/hyperactivity disorder,School Student,23
+806,60,Non-binary,Education,Yes,None,No,Medium,8.9,39,10,Telangana,2024,Attention-deficit/hyperactivity disorder,School Student,74
+807,47,Prefer not to say,Healthcare,No,None,Yes,High,6.7,58,10,Jammu & Kashmir and Ladakh,2024,Schizophrenia,School Student,25
+808,40,Non-binary,Other,Yes,Medium,No,Medium,5.4,37,8,Arunachal Pradesh,2024,Schizophrenia,School Student,25
+809,31,Non-binary,Engineering,No,Medium,No,Medium,8.3,53,3,Uttarakhand,2024,Schizophrenia,School Student,25
+810,35,Prefer not to say,Engineering,Yes,Medium,Yes,Low,8.8,51,9,Himachal Pradesh,2024,Schizophrenia,School Student,26
+811,53,Non-binary,Other,No,None,No,High,5.5,49,4,Other Union Territories,2024,Schizophrenia,School Student,26
+812,24,Non-binary,Other,Yes,None,Yes,Low,5.9,64,0,Andhra Pradesh,2024,Schizophrenia,School Student,25
+813,53,Prefer not to say,Engineering,No,High,No,Low,9.7,39,9,Assam,2024,Schizophrenia,School Student,25
+814,26,Male,Engineering,Yes,Medium,Yes,Low,8.3,40,1,Delhi,2024,Schizophrenia,School Student,26
+815,25,Non-binary,Engineering,No,None,No,High,9.8,67,3,Goa,2024,Schizophrenia,School Student,26
+816,24,Prefer not to say,Engineering,No,High,No,Medium,8.4,78,9,Haryana,2024,Schizophrenia,School Student,26
+817,62,Female,Other,Yes,None,Yes,Medium,8.1,71,0,Karnataka,2024,Schizophrenia,School Student,26
+818,47,Non-binary,Sales,No,Low,Yes,Medium,7.5,30,8,Kerala,2024,Schizophrenia,School Student,26
+819,49,Non-binary,Healthcare,No,Low,Yes,High,4.9,77,6,Maharashtra,2024,Schizophrenia,School Student,25
+820,60,Prefer not to say,Finance,Yes,None,Yes,High,4.9,72,10,Manipur,2024,Schizophrenia,School Student,25
+821,64,Male,Education,No,None,No,Medium,7.8,55,2,Meghalaya,2024,Schizophrenia,School Student,25
+822,18,Male,Engineering,Yes,Medium,Yes,Low,7.7,57,5,Mizoram,2024,Schizophrenia,School Student,26
+823,63,Male,Healthcare,Yes,High,No,Medium,5.1,52,1,Nagaland,2024,Schizophrenia,School Student,26
+824,42,Non-binary,Sales,No,Medium,Yes,Low,5.3,45,7,Odisha,2024,Schizophrenia,School Student,25
+825,22,Prefer not to say,Other,Yes,Low,No,High,5.8,52,10,Punjab,2024,Schizophrenia,School Student,25
+826,60,Prefer not to say,Finance,Yes,Medium,Yes,Medium,5.2,52,6,Rajasthan,2024,Schizophrenia,School Student,26
+827,33,Non-binary,Sales,No,None,Yes,High,6.4,65,0,Sikkim,2024,Schizophrenia,School Student,26
+828,32,Female,Healthcare,Yes,High,Yes,High,4.8,37,5,Tamil Nadu,2024,Schizophrenia,School Student,23
+829,59,Non-binary,Finance,No,Low,No,High,8.2,49,9,Tripura,2024,Schizophrenia,School Student,26
+830,35,Male,Education,No,High,No,High,9.4,70,6,West Bengal,2024,Schizophrenia,School Student,26
+831,21,Female,Education,Yes,None,Yes,Medium,7.1,34,6,Bihar,2024,Schizophrenia,School Student,25
+832,63,Male,IT,Yes,None,Yes,Low,5.8,66,4,Chhattisgarh,2024,Schizophrenia,School Student,26
+833,54,Female,Other,Yes,Low,Yes,Medium,6.1,34,8,Jharkhand,2024,Schizophrenia,School Student,25
+834,60,Female,Other,No,None,Yes,Low,7.5,77,0,Madhya Pradesh,2024,Schizophrenia,School Student,25
+835,38,Female,Education,Yes,Medium,No,Medium,5,35,9,Uttar Pradesh,2024,Schizophrenia,School Student,25
+836,59,Female,Sales,No,None,Yes,Low,6,36,2,Gujarat,2024,Schizophrenia,School Student,25
+837,59,Male,Education,Yes,Low,No,High,9,31,9,Telangana,2024,Schizophrenia,School Student,26
+838,54,Male,Sales,No,Medium,Yes,Medium,6.4,57,4,Jammu & Kashmir and Ladakh,2024,Schizophrenia,School Student,19
+839,28,Female,Other,Yes,Medium,No,High,5.4,80,4,Arunachal Pradesh,2024,Schizophrenia,School Student,19
+840,49,Non-binary,Finance,Yes,None,No,Low,6,68,5,Uttarakhand,2024,Schizophrenia,School Student,19
+841,36,Non-binary,Engineering,Yes,None,No,Medium,7.6,79,7,Himachal Pradesh,2024,Schizophrenia,School Student,19
+842,65,Non-binary,Finance,Yes,None,No,High,5.1,43,1,Other Union Territories,2024,Schizophrenia,School Student,19
+843,23,Prefer not to say,Engineering,No,None,Yes,Low,8,45,8,Andhra Pradesh,2024,Schizophrenia,School Student,19
+844,25,Male,Sales,No,Medium,No,Medium,7.8,41,6,Assam,2024,Schizophrenia,School Student,19
+845,65,Male,Healthcare,No,None,Yes,Low,7.2,40,7,Delhi,2024,Schizophrenia,School Student,19
+846,46,Non-binary,Finance,No,Medium,Yes,Medium,9.5,45,1,Goa,2024,Schizophrenia,School Student,19
+847,32,Non-binary,Education,Yes,None,No,Low,6.9,53,3,Haryana,2024,Schizophrenia,School Student,19
+848,24,Prefer not to say,Engineering,Yes,Low,Yes,Medium,6.7,58,2,Karnataka,2024,Schizophrenia,School Student,19
+849,54,Non-binary,Other,No,Low,Yes,Low,7,69,6,Kerala,2024,Schizophrenia,School Student,19
+850,45,Prefer not to say,Education,No,High,Yes,Medium,4.1,69,6,Maharashtra,2024,Schizophrenia,School Student,19
+851,52,Male,Finance,No,None,Yes,High,6.9,50,1,Manipur,2024,Schizophrenia,School Student,19
+852,39,Female,Education,Yes,None,No,Medium,9.4,53,6,Meghalaya,2024,Schizophrenia,School Student,19
+853,19,Non-binary,Education,Yes,None,Yes,Low,4.5,43,5,Mizoram,2024,Schizophrenia,School Student,19
+854,38,Female,Education,No,Medium,Yes,High,5,78,2,Nagaland,2024,Schizophrenia,School Student,19
+855,33,Non-binary,Other,Yes,None,Yes,Medium,7.9,54,5,Odisha,2024,Schizophrenia,School Student,19
+856,56,Prefer not to say,Finance,No,None,Yes,High,9.9,62,8,Punjab,2024,Schizophrenia,School Student,19
+857,20,Male,Healthcare,Yes,None,No,Medium,8.4,36,2,Rajasthan,2024,Schizophrenia,School Student,19
+858,31,Male,IT,No,None,No,Medium,8.8,35,10,Sikkim,2024,Schizophrenia,School Student,19
+859,64,Female,Engineering,No,Medium,Yes,High,6.6,33,4,Tamil Nadu,2024,Schizophrenia,School Student,17
+860,45,Female,Other,Yes,Medium,No,Medium,7.3,61,7,Tripura,2024,Schizophrenia,School Student,19
+861,36,Female,Finance,Yes,None,No,Medium,4.9,57,1,West Bengal,2024,Schizophrenia,School Student,19
+862,25,Female,Sales,No,None,No,High,9.4,45,4,Bihar,2024,Schizophrenia,School Student,19
+863,41,Non-binary,Engineering,No,High,Yes,Low,8.1,37,5,Chhattisgarh,2024,Schizophrenia,School Student,19
+864,52,Male,Education,No,High,No,High,9.9,36,5,Jharkhand,2024,Schizophrenia,School Student,19
+865,47,Prefer not to say,Sales,No,Low,Yes,Medium,7.7,67,0,Madhya Pradesh,2024,Schizophrenia,School Student,19
+866,55,Non-binary,Education,Yes,None,No,High,4.3,51,2,Uttar Pradesh,2024,Schizophrenia,School Student,19
+867,38,Female,Other,Yes,None,Yes,High,9.9,43,4,Gujarat,2024,Schizophrenia,School Student,19
+868,61,Female,Healthcare,No,Medium,No,Low,5.2,67,10,Telangana,2024,Schizophrenia,School Student,19
+869,63,Prefer not to say,Education,No,None,No,Medium,9.2,80,4,Jammu & Kashmir and Ladakh,2024,Anxiety disorders,College Student,499
+870,53,Female,Education,Yes,None,Yes,High,6,66,4,Arunachal Pradesh,2024,Anxiety disorders,College Student,501
+871,28,Prefer not to say,Healthcare,Yes,Low,No,High,6.1,46,0,Uttarakhand,2024,Anxiety disorders,College Student,500
+872,51,Non-binary,IT,No,None,No,Medium,6.4,79,10,Himachal Pradesh,2024,Anxiety disorders,College Student,497
+873,64,Prefer not to say,Engineering,No,None,No,Low,4.2,63,6,Other Union Territories,2024,Anxiety disorders,College Student,503
+874,33,Non-binary,Education,No,High,Yes,Low,5.6,55,4,Andhra Pradesh,2024,Anxiety disorders,College Student,503
+875,55,Female,Healthcare,Yes,None,Yes,High,4.4,39,8,Assam,2024,Anxiety disorders,College Student,507
+876,38,Female,Finance,Yes,None,No,Medium,7.8,32,8,Delhi,2024,Anxiety disorders,College Student,495
+877,54,Female,Finance,Yes,Low,Yes,Medium,7,38,10,Goa,2024,Anxiety disorders,College Student,377
+878,60,Non-binary,Finance,No,Low,No,High,6,49,7,Haryana,2024,Anxiety disorders,College Student,498
+879,62,Female,Engineering,Yes,High,Yes,Low,8.1,38,7,Karnataka,2024,Anxiety disorders,College Student,499
+880,19,Male,Finance,Yes,None,Yes,High,9.6,55,4,Kerala,2024,Anxiety disorders,College Student,577
+881,42,Female,Engineering,Yes,High,No,Low,5.8,74,8,Maharashtra,2024,Anxiety disorders,College Student,494
+882,64,Female,Healthcare,Yes,Medium,Yes,Low,5.7,42,2,Manipur,2024,Anxiety disorders,College Student,597
+883,40,Prefer not to say,Engineering,No,None,No,Low,4.5,76,7,Meghalaya,2024,Anxiety disorders,College Student,500
+884,43,Non-binary,Finance,Yes,High,Yes,Medium,4.6,72,7,Mizoram,2024,Anxiety disorders,College Student,497
+885,49,Female,IT,Yes,Medium,No,Medium,4.6,50,3,Nagaland,2024,Anxiety disorders,College Student,499
+886,34,Non-binary,Sales,No,None,Yes,Low,4.2,40,3,Odisha,2024,Anxiety disorders,College Student,502
+887,48,Prefer not to say,Education,No,None,No,Medium,8.8,71,6,Punjab,2024,Anxiety disorders,College Student,445
+888,41,Male,IT,No,High,Yes,Medium,6.5,78,1,Rajasthan,2024,Anxiety disorders,College Student,557
+889,19,Female,Engineering,No,Medium,No,Low,5.6,47,9,Sikkim,2024,Anxiety disorders,College Student,499
+890,26,Male,Other,No,High,Yes,Medium,6.1,51,0,Tamil Nadu,2024,Anxiety disorders,College Student,461
+891,54,Prefer not to say,Engineering,Yes,None,No,High,9.4,47,6,Tripura,2024,Anxiety disorders,College Student,502
+892,48,Prefer not to say,Healthcare,No,Low,No,High,4.6,59,4,West Bengal,2024,Anxiety disorders,College Student,475
+893,28,Non-binary,Healthcare,Yes,High,Yes,High,7.2,66,8,Bihar,2024,Anxiety disorders,College Student,500
+894,20,Female,IT,Yes,Low,No,Medium,4.4,72,8,Chhattisgarh,2024,Anxiety disorders,College Student,341
+895,29,Female,Finance,No,None,Yes,High,9.6,63,3,Jharkhand,2024,Anxiety disorders,College Student,576
+896,51,Non-binary,Engineering,No,None,Yes,High,8.2,62,5,Madhya Pradesh,2024,Anxiety disorders,College Student,359
+897,64,Female,Finance,Yes,Low,No,Medium,9.9,62,8,Uttar Pradesh,2024,Anxiety disorders,College Student,433
+898,33,Female,Other,No,None,Yes,High,9.5,41,3,Gujarat,2024,Anxiety disorders,College Student,413
+899,27,Prefer not to say,IT,No,High,No,Low,9.6,48,2,Telangana,2024,Anxiety disorders,College Student,499
+900,44,Non-binary,Education,No,High,Yes,High,9.7,59,10,Jammu & Kashmir and Ladakh,2024,Anxiety disorders,College Student,669
+901,42,Prefer not to say,Healthcare,Yes,None,Yes,Low,8.6,58,9,Arunachal Pradesh,2024,Anxiety disorders,College Student,662
+902,22,Prefer not to say,Engineering,No,None,Yes,High,7.2,35,4,Uttarakhand,2024,Anxiety disorders,College Student,669
+903,54,Non-binary,Healthcare,No,None,No,High,8.2,79,10,Himachal Pradesh,2024,Anxiety disorders,College Student,666
+904,61,Male,IT,No,Low,Yes,Medium,5.6,73,9,Other Union Territories,2024,Anxiety disorders,College Student,662
+905,42,Male,Engineering,Yes,None,No,Low,5.3,36,7,Andhra Pradesh,2024,Anxiety disorders,College Student,665
+906,37,Male,IT,Yes,None,Yes,Medium,7.7,33,5,Assam,2024,Anxiety disorders,College Student,661
+907,34,Non-binary,Education,No,None,No,Low,6.3,62,0,Delhi,2024,Anxiety disorders,College Student,669
+908,39,Non-binary,Education,No,Medium,Yes,Low,8.4,40,6,Goa,2024,Anxiety disorders,College Student,517
+909,45,Female,Healthcare,No,None,Yes,Medium,7.5,57,2,Haryana,2024,Anxiety disorders,College Student,666
+910,21,Male,IT,Yes,None,No,High,4.3,57,2,Karnataka,2024,Anxiety disorders,College Student,665
+911,23,Male,Sales,Yes,None,Yes,Medium,4.5,41,8,Kerala,2024,Anxiety disorders,College Student,847
+912,52,Non-binary,Healthcare,Yes,None,Yes,High,4.5,76,4,Maharashtra,2024,Anxiety disorders,College Student,663
+913,52,Male,Engineering,Yes,None,No,High,6,63,6,Manipur,2024,Anxiety disorders,College Student,846
+914,21,Prefer not to say,Sales,Yes,Medium,Yes,Low,5,39,9,Meghalaya,2024,Anxiety disorders,College Student,669
+915,20,Male,Healthcare,Yes,None,No,High,9.4,41,3,Mizoram,2024,Anxiety disorders,College Student,665
+916,56,Prefer not to say,IT,No,None,Yes,High,5.2,32,0,Nagaland,2024,Anxiety disorders,College Student,665
+917,65,Male,Sales,No,Medium,No,Low,8.9,42,7,Odisha,2024,Anxiety disorders,College Student,671
+918,56,Non-binary,Engineering,Yes,None,Yes,Low,4.9,74,1,Punjab,2024,Anxiety disorders,College Student,592
+919,33,Non-binary,Other,No,Low,No,High,8.4,33,4,Rajasthan,2024,Anxiety disorders,College Student,706
+920,54,Male,Healthcare,Yes,None,No,Low,6.7,38,4,Sikkim,2024,Anxiety disorders,College Student,663
+921,27,Prefer not to say,IT,No,None,Yes,High,8.8,57,0,Tamil Nadu,2024,Anxiety disorders,College Student,668
+922,40,Female,Engineering,No,None,Yes,Low,8.2,52,7,Tripura,2024,Anxiety disorders,College Student,661
+923,24,Prefer not to say,Other,No,High,No,High,8.5,42,1,West Bengal,2024,Anxiety disorders,College Student,733
+924,49,Male,IT,Yes,None,No,High,4.6,70,10,Bihar,2024,Anxiety disorders,College Student,673
+925,63,Non-binary,Finance,No,None,Yes,Medium,4.8,65,2,Chhattisgarh,2024,Anxiety disorders,College Student,502
+926,37,Female,IT,Yes,High,Yes,Medium,8.1,74,5,Jharkhand,2024,Anxiety disorders,College Student,722
+927,23,Female,Finance,No,Low,No,Medium,8.2,42,1,Madhya Pradesh,2024,Anxiety disorders,College Student,481
+928,45,Prefer not to say,Healthcare,Yes,Medium,No,Low,6.4,64,5,Uttar Pradesh,2024,Anxiety disorders,College Student,659
+929,56,Male,IT,Yes,None,No,High,8.5,55,5,Gujarat,2024,Anxiety disorders,College Student,630
+930,36,Female,IT,No,None,No,Low,5.4,42,1,Telangana,2024,Anxiety disorders,College Student,665
+931,47,Female,Healthcare,No,Low,Yes,Medium,4.4,30,6,Jammu & Kashmir and Ladakh,2024,Bipolar disorder,College Student,48
+932,46,Female,Engineering,No,Medium,Yes,Low,6.6,75,3,Arunachal Pradesh,2024,Bipolar disorder,College Student,49
+933,58,Female,IT,Yes,Low,Yes,Low,8.7,65,2,Uttarakhand,2024,Bipolar disorder,College Student,52
+934,43,Non-binary,Sales,No,High,Yes,Low,9.7,65,2,Himachal Pradesh,2024,Bipolar disorder,College Student,48
+935,34,Male,Other,Yes,Low,No,High,9,37,10,Other Union Territories,2024,Bipolar disorder,College Student,47
+936,31,Male,Healthcare,No,Low,Yes,Low,7.8,75,2,Andhra Pradesh,2024,Bipolar disorder,College Student,49
+937,25,Non-binary,Education,Yes,Low,Yes,Medium,4.6,59,9,Assam,2024,Bipolar disorder,College Student,50
+938,64,Female,Finance,No,None,Yes,Low,4.2,61,5,Delhi,2024,Bipolar disorder,College Student,49
+939,61,Male,Other,Yes,None,Yes,High,8.6,48,0,Goa,2024,Bipolar disorder,College Student,47
+940,18,Prefer not to say,Finance,No,None,Yes,Low,9.9,37,7,Haryana,2024,Bipolar disorder,College Student,49
+941,55,Non-binary,Sales,Yes,High,Yes,High,6.4,50,3,Karnataka,2024,Bipolar disorder,College Student,50
+942,63,Prefer not to say,Healthcare,No,None,No,Low,4.7,58,9,Kerala,2024,Bipolar disorder,College Student,47
+943,34,Non-binary,Education,Yes,Medium,No,Medium,5.7,78,6,Maharashtra,2024,Bipolar disorder,College Student,49
+944,59,Female,IT,No,None,Yes,Medium,7.4,40,3,Manipur,2024,Bipolar disorder,College Student,49
+945,46,Non-binary,Engineering,Yes,High,No,High,7.7,67,3,Meghalaya,2024,Bipolar disorder,College Student,49
+946,28,Non-binary,Education,Yes,High,Yes,Medium,10,53,0,Mizoram,2024,Bipolar disorder,College Student,49
+947,41,Non-binary,IT,Yes,None,No,High,9.1,50,7,Nagaland,2024,Bipolar disorder,College Student,49
+948,61,Female,IT,No,None,No,Low,9.9,37,9,Odisha,2024,Bipolar disorder,College Student,50
+949,62,Prefer not to say,Other,Yes,None,Yes,High,6.3,56,3,Punjab,2024,Bipolar disorder,College Student,50
+950,32,Prefer not to say,IT,Yes,Low,No,High,8.2,62,4,Rajasthan,2024,Bipolar disorder,College Student,50
+951,30,Prefer not to say,Other,No,Low,Yes,Low,4.1,80,9,Sikkim,2024,Bipolar disorder,College Student,48
+952,48,Prefer not to say,Finance,Yes,Medium,No,Low,4.9,51,7,Tamil Nadu,2024,Bipolar disorder,College Student,44
+953,51,Non-binary,Education,No,High,Yes,High,7,45,3,Tripura,2024,Bipolar disorder,College Student,49
+954,39,Female,Finance,No,High,No,Low,8.3,41,7,West Bengal,2024,Bipolar disorder,College Student,48
+955,31,Female,Engineering,Yes,None,Yes,Medium,4.8,49,6,Bihar,2024,Bipolar disorder,College Student,49
+956,34,Prefer not to say,Engineering,Yes,None,Yes,Low,6.7,35,0,Chhattisgarh,2024,Bipolar disorder,College Student,51
+957,43,Male,Sales,No,High,Yes,High,4.6,33,6,Jharkhand,2024,Bipolar disorder,College Student,49
+958,33,Male,Healthcare,No,High,No,Medium,9.1,67,9,Madhya Pradesh,2024,Bipolar disorder,College Student,50
+959,22,Prefer not to say,Finance,Yes,High,Yes,Medium,8.4,30,8,Uttar Pradesh,2024,Bipolar disorder,College Student,50
+960,20,Female,Sales,Yes,Low,Yes,High,8.2,45,8,Gujarat,2024,Bipolar disorder,College Student,49
+961,35,Prefer not to say,Finance,Yes,Medium,No,High,8.2,73,10,Telangana,2024,Bipolar disorder,College Student,49
+962,64,Prefer not to say,IT,No,Low,Yes,Medium,5.4,50,3,Jammu & Kashmir and Ladakh,2024,Bipolar disorder,College Student,40
+963,55,Male,IT,No,Low,No,Medium,9.5,40,7,Arunachal Pradesh,2024,Bipolar disorder,College Student,41
+964,33,Non-binary,IT,No,None,No,Low,7.8,33,4,Uttarakhand,2024,Bipolar disorder,College Student,42
+965,34,Female,Healthcare,Yes,None,Yes,High,8.1,42,2,Himachal Pradesh,2024,Bipolar disorder,College Student,40
+966,30,Prefer not to say,IT,Yes,None,Yes,Low,7.7,63,1,Other Union Territories,2024,Bipolar disorder,College Student,39
+967,35,Non-binary,Engineering,No,Low,No,Low,8.5,65,0,Andhra Pradesh,2024,Bipolar disorder,College Student,41
+968,63,Prefer not to say,Sales,Yes,Medium,Yes,Low,4.9,37,9,Assam,2024,Bipolar disorder,College Student,43
+969,41,Non-binary,Education,Yes,Low,Yes,High,9.9,43,6,Delhi,2024,Bipolar disorder,College Student,41
+970,21,Female,Education,Yes,Medium,Yes,High,6.1,50,3,Goa,2024,Bipolar disorder,College Student,39
+971,34,Non-binary,Other,Yes,None,No,Medium,8.8,78,7,Haryana,2024,Bipolar disorder,College Student,40
+972,62,Non-binary,Engineering,Yes,High,Yes,Low,7,44,5,Karnataka,2024,Bipolar disorder,College Student,41
+973,38,Female,Sales,Yes,None,Yes,High,7.7,34,1,Kerala,2024,Bipolar disorder,College Student,37
+974,45,Male,Engineering,No,None,No,High,5.9,36,10,Maharashtra,2024,Bipolar disorder,College Student,40
+975,52,Prefer not to say,Finance,Yes,High,Yes,Medium,8.9,56,0,Manipur,2024,Bipolar disorder,College Student,41
+976,36,Prefer not to say,Other,No,Medium,No,Low,8.4,35,4,Meghalaya,2024,Bipolar disorder,College Student,41
+977,18,Female,Education,Yes,Medium,No,Low,9.3,77,1,Mizoram,2024,Bipolar disorder,College Student,40
+978,53,Non-binary,Other,Yes,None,No,Low,9.2,48,9,Nagaland,2024,Bipolar disorder,College Student,41
+979,19,Non-binary,Sales,Yes,None,Yes,Low,7.5,40,7,Odisha,2024,Bipolar disorder,College Student,43
+980,44,Male,Sales,Yes,None,Yes,High,9.1,35,0,Punjab,2024,Bipolar disorder,College Student,40
+981,50,Non-binary,Other,No,High,Yes,Low,7.4,32,9,Rajasthan,2024,Bipolar disorder,College Student,41
+982,62,Male,Other,No,High,Yes,High,5.5,56,9,Sikkim,2024,Bipolar disorder,College Student,40
+983,58,Non-binary,Healthcare,No,High,No,High,4,30,1,Tamil Nadu,2024,Bipolar disorder,College Student,35
+984,38,Non-binary,Education,No,None,No,Medium,5.2,58,9,Tripura,2024,Bipolar disorder,College Student,40
+985,42,Female,Other,No,None,No,Low,4.7,40,4,West Bengal,2024,Bipolar disorder,College Student,41
+986,54,Non-binary,Other,Yes,None,Yes,Low,7.8,47,10,Bihar,2024,Bipolar disorder,College Student,42
+987,26,Prefer not to say,Other,Yes,Medium,No,Low,5.3,73,9,Chhattisgarh,2024,Bipolar disorder,College Student,43
+988,30,Prefer not to say,Education,No,None,No,Medium,8,63,7,Jharkhand,2024,Bipolar disorder,College Student,42
+989,26,Female,Engineering,No,None,Yes,High,8.4,44,3,Madhya Pradesh,2024,Bipolar disorder,College Student,42
+990,49,Female,Finance,No,None,No,High,9.7,64,2,Uttar Pradesh,2024,Bipolar disorder,College Student,43
+991,38,Female,Healthcare,No,High,No,Low,6.4,68,0,Gujarat,2024,Bipolar disorder,College Student,41
+992,40,Non-binary,IT,No,High,Yes,Low,8.2,67,9,Telangana,2024,Bipolar disorder,College Student,40
+993,52,Female,Education,Yes,High,No,Medium,7.9,57,2,Jammu & Kashmir and Ladakh,2024,Conduct disorder,College Student,43
+994,50,Prefer not to say,Sales,No,Medium,Yes,Medium,4.8,71,10,Arunachal Pradesh,2024,Conduct disorder,College Student,321
+995,56,Non-binary,Finance,Yes,None,No,High,7.5,75,8,Uttarakhand,2024,Conduct disorder,College Student,74
+996,46,Non-binary,Other,No,None,Yes,Low,9.3,50,0,Himachal Pradesh,2024,Conduct disorder,College Student,78
+997,31,Male,Sales,No,None,No,High,4.5,37,6,Other Union Territories,2024,Conduct disorder,College Student,62
+998,33,Female,IT,No,High,Yes,Medium,9.7,73,10,Andhra Pradesh,2024,Conduct disorder,College Student,86
+999,42,Female,Finance,Yes,None,No,Medium,6.5,79,8,Assam,2024,Conduct disorder,College Student,23
+1000,43,Prefer not to say,Sales,No,Low,Yes,Low,6,61,7,Delhi,2024,Conduct disorder,College Student,65
+1001,20,Male,Education,Yes,High,No,High,5.8,59,3,Goa,2024,Conduct disorder,College Student,72
+1002,22,Male,Education,Yes,None,No,High,6.6,74,3,Haryana,2024,Conduct disorder,College Student,34
+1003,21,Male,Education,No,None,Yes,High,9.7,42,6,Karnataka,2024,Conduct disorder,College Student,56
+1004,20,Male,Education,Yes,None,Yes,Medium,9.8,74,8,Kerala,2024,Conduct disorder,College Student,78
+1005,24,Male,Education,No,None,No,Low,6,64,9,Maharashtra,2024,Conduct disorder,College Student,55
+1006,24,Male,Education,Yes,Low,No,Medium,4.9,58,9,Manipur,2024,Conduct disorder,College Student,45
+1007,20,Male,Education,No,None,Yes,Medium,6.4,60,8,Meghalaya,2024,Conduct disorder,College Student,87
+1008,20,Male,Education,No,None,Yes,Medium,9.2,67,3,Mizoram,2024,Conduct disorder,College Student,456
+1009,21,Male,Education,No,High,No,Medium,7.7,51,3,Nagaland,2024,Conduct disorder,College Student,98
+1010,24,Male,Education,No,None,Yes,Medium,4.7,69,7,Odisha,2024,Conduct disorder,College Student,78
+1011,24,Male,Education,No,Low,No,Medium,5.5,32,1,Punjab,2024,Conduct disorder,College Student,87
+1012,24,Male,Education,No,High,No,Low,7.5,38,3,Rajasthan,2024,Conduct disorder,College Student,90
+1013,21,Male,Education,No,None,No,Low,5.1,80,6,Sikkim,2024,Conduct disorder,College Student,76
+1014,24,Male,Education,Yes,Medium,No,Low,8.5,78,6,Tamil Nadu,2024,Conduct disorder,College Student,43
+1015,20,Male,Education,No,None,Yes,High,5.2,36,8,Tripura,2024,Conduct disorder,College Student,23
+1016,21,Male,Education,No,High,Yes,Medium,7.5,31,2,West Bengal,2024,Conduct disorder,College Student,12
+1017,23,Male,Education,Yes,Low,Yes,Low,5.4,56,10,Bihar,2024,Conduct disorder,College Student,87
+1018,22,Male,Education,No,High,No,Medium,4.1,37,5,Chhattisgarh,2024,Conduct disorder,College Student,34
+1019,21,Male,Education,No,Low,Yes,Medium,8.8,47,5,Jharkhand,2024,Conduct disorder,College Student,65
+1020,22,Male,Education,No,High,Yes,Low,7.4,32,9,Madhya Pradesh,2024,Conduct disorder,College Student,32
+1021,20,Male,Education,No,None,No,Medium,8.1,69,5,Uttar Pradesh,2024,Conduct disorder,College Student,98
+1022,20,Male,Education,No,None,No,Low,8,75,9,Gujarat,2024,Conduct disorder,College Student,65
+1023,22,Male,Education,No,None,No,Low,7.5,72,7,Telangana,2024,Conduct disorder,College Student,55
+1024,22,Female,Education,Yes,Low,No,Low,7,70,4,Jammu & Kashmir and Ladakh,2024,Conduct disorder,College Student,67
+1025,20,Female,Education,No,None,Yes,High,6.4,65,0,Arunachal Pradesh,2024,Conduct disorder,College Student,43
+1026,23,Female,Education,Yes,None,No,Medium,7.6,76,4,Uttarakhand,2024,Conduct disorder,College Student,65
+1027,20,Female,Education,No,None,No,High,9.3,61,9,Himachal Pradesh,2024,Conduct disorder,College Student,78
+1028,23,Female,Education,No,None,No,High,4.5,37,6,Other Union Territories,2024,Conduct disorder,College Student,324
+1029,24,Female,Education,No,Low,Yes,Medium,7.3,67,8,Andhra Pradesh,2024,Conduct disorder,College Student,54
+1030,24,Female,Education,No,Low,No,Low,8.6,65,8,Assam,2024,Conduct disorder,College Student,143
+1031,22,Female,Education,No,None,No,Low,6.3,62,0,Delhi,2024,Conduct disorder,College Student,76
+1032,21,Female,Education,No,Low,No,Medium,8.1,44,8,Goa,2024,Conduct disorder,College Student,56
+1033,20,Female,Education,Yes,None,Yes,Low,9,66,4,Haryana,2024,Conduct disorder,College Student,34
+1034,21,Female,Education,Yes,None,No,Medium,6.1,44,0,Karnataka,2024,Conduct disorder,College Student,78
+1035,22,Female,Education,No,Medium,Yes,High,9.8,67,2,Kerala,2024,Conduct disorder,College Student,96
+1036,21,Female,Education,No,Low,Yes,Low,9.5,43,1,Maharashtra,2024,Conduct disorder,College Student,54
+1037,20,Female,Education,No,High,Yes,Medium,6.5,78,1,Manipur,2024,Conduct disorder,College Student,354
+1038,22,Female,Education,No,None,No,Low,8,75,9,Meghalaya,2024,Conduct disorder,College Student,56
+1039,22,Female,Education,Yes,High,No,Medium,8.3,66,4,Mizoram,2024,Conduct disorder,College Student,98
+1040,22,Female,Education,No,Medium,Yes,Low,5.3,75,10,Nagaland,2024,Conduct disorder,College Student,45
+1041,21,Female,Education,Yes,None,No,Medium,6.2,51,6,Odisha,2024,Conduct disorder,College Student,78
+1042,22,Female,Education,No,Medium,Yes,High,8.4,73,2,Punjab,2024,Conduct disorder,College Student,98
+1043,20,Female,Education,Yes,Medium,No,Low,6.5,51,7,Rajasthan,2024,Conduct disorder,College Student,23
+1044,21,Female,Education,Yes,High,Yes,High,7.5,35,2,Sikkim,2024,Conduct disorder,College Student,34
+1045,21,Female,Education,Yes,None,Yes,Medium,4,62,10,Tamil Nadu,2024,Conduct disorder,College Student,12
+1046,23,Female,Education,No,Low,Yes,High,7.8,30,1,Tripura,2024,Conduct disorder,College Student,216
+1047,22,Female,Education,Yes,Low,Yes,Medium,5.2,72,7,West Bengal,2024,Conduct disorder,College Student,87
+1048,24,Female,Education,No,None,No,Low,9.9,37,9,Bihar,2024,Conduct disorder,College Student,78
+1049,22,Female,Education,No,Low,Yes,High,8.3,50,7,Chhattisgarh,2024,Conduct disorder,College Student,54
+1050,20,Female,Education,No,High,No,High,9.9,36,5,Jharkhand,2024,Conduct disorder,College Student,98
+1051,20,Female,Education,No,None,No,Medium,4.1,32,1,Madhya Pradesh,2024,Conduct disorder,College Student,23
+1052,22,Female,Education,Yes,Low,No,High,5.8,52,10,Uttar Pradesh,2024,Conduct disorder,College Student,9
+1053,22,Female,Education,Yes,None,Yes,High,5.6,72,4,Gujarat,2024,Conduct disorder,College Student,78
+1054,21,Female,Education,No,Low,Yes,Low,4.8,64,0,Telangana,2024,Conduct disorder,College Student,677
+1055,24,Male,Education,No,Low,Yes,Low,7.8,75,2,Jammu & Kashmir and Ladakh,2024,Depressive disorders,College Student,2736
+1056,22,Male,Education,No,None,Yes,High,9.5,41,3,Arunachal Pradesh,2024,Depressive disorders,College Student,4031
+1057,23,Male,Education,Yes,None,Yes,Low,7.6,63,4,Uttarakhand,2024,Depressive disorders,College Student,2629
+1058,23,Male,Education,No,Medium,No,Low,4.8,37,9,Himachal Pradesh,2024,Depressive disorders,College Student,3117
+1059,22,Male,Education,Yes,None,Yes,Low,4.6,31,7,Other Union Territories,2024,Depressive disorders,College Student,3425
+1060,21,Male,Education,Yes,None,Yes,Medium,9.8,74,8,Andhra Pradesh,2024,Depressive disorders,College Student,4297
+1061,24,Male,Education,No,Low,Yes,Low,8.6,78,7,Assam,2024,Depressive disorders,College Student,3178
+1062,22,Male,Education,Yes,High,Yes,High,5.8,48,5,Delhi,2024,Depressive disorders,College Student,2477
+1063,24,Male,Education,No,Low,No,Medium,7.9,50,5,Goa,2024,Depressive disorders,College Student,3116
+1064,24,Male,Education,Yes,None,Yes,Low,8.3,43,7,Haryana,2024,Depressive disorders,College Student,4218
+1065,22,Male,Education,Yes,None,No,Medium,9.3,79,5,Karnataka,2024,Depressive disorders,College Student,3233
+1066,21,Male,Education,No,Low,Yes,High,8.3,50,7,Kerala,2024,Depressive disorders,College Student,3244
+1067,23,Male,Education,Yes,None,Yes,High,4.5,70,6,Maharashtra,2024,Depressive disorders,College Student,3607
+1068,20,Male,Education,Yes,None,No,Medium,5.4,52,10,Manipur,2024,Depressive disorders,College Student,3567
+1069,20,Male,Education,Yes,Medium,Yes,Low,5.7,42,2,Meghalaya,2024,Depressive disorders,College Student,4057
+1070,21,Male,Education,No,Medium,Yes,High,8,38,5,Mizoram,2024,Depressive disorders,College Student,2602
+1071,23,Male,Education,Yes,None,Yes,Low,5.9,64,0,Nagaland,2024,Depressive disorders,College Student,3003
+1072,20,Male,Education,No,Medium,No,High,9.3,66,9,Odisha,2024,Depressive disorders,College Student,4067
+1073,23,Male,Education,Yes,None,Yes,Low,5.1,54,0,Punjab,2024,Depressive disorders,College Student,2208
+1074,23,Male,Education,No,Medium,No,High,9.3,66,9,Rajasthan,2024,Depressive disorders,College Student,2860
+1075,22,Male,Education,No,None,No,Low,9.7,77,3,Sikkim,2024,Depressive disorders,College Student,2886
+1076,24,Male,Education,Yes,None,No,High,7.5,75,8,Tamil Nadu,2024,Depressive disorders,College Student,4554
+1077,20,Male,Education,Yes,Medium,Yes,Low,5.7,42,2,Tripura,2024,Depressive disorders,College Student,2680
+1078,20,Male,Education,No,Medium,No,Low,5,31,8,West Bengal,2024,Depressive disorders,College Student,2522
+1079,24,Male,Education,Yes,None,Yes,High,9.7,70,3,Bihar,2024,Depressive disorders,College Student,2540
+1080,22,Male,Education,No,High,Yes,Medium,6.4,64,8,Chhattisgarh,2024,Depressive disorders,College Student,1911
+1081,22,Male,Education,Yes,None,No,Low,5.6,48,4,Jharkhand,2024,Depressive disorders,College Student,3238
+1082,22,Male,Education,Yes,None,No,High,8.8,80,7,Madhya Pradesh,2024,Depressive disorders,College Student,2426
+1083,21,Male,Education,No,Medium,No,Medium,4.8,58,6,Uttar Pradesh,2024,Depressive disorders,College Student,2694
+1084,20,Male,Education,Yes,High,No,Medium,8.3,66,4,Gujarat,2024,Depressive disorders,College Student,2689
+1085,22,Male,Education,Yes,Medium,No,Low,9.3,77,1,Telangana,2024,Depressive disorders,College Student,4276
+1086,24,Female,Education,No,None,Yes,Low,9.3,50,0,Jammu & Kashmir and Ladakh,2024,Depressive disorders,College Student,3621
+1087,21,Female,Education,Yes,Medium,No,Low,8.7,46,9,Arunachal Pradesh,2024,Depressive disorders,College Student,5283
+1088,20,Female,Education,Yes,None,No,Low,4.2,33,4,Uttarakhand,2024,Depressive disorders,College Student,3536
+1089,22,Female,Education,No,Low,No,High,4.6,59,4,Himachal Pradesh,2024,Depressive disorders,College Student,4062
+1090,24,Female,Education,No,None,No,High,9.4,45,4,Other Union Territories,2024,Depressive disorders,College Student,4361
+1091,21,Female,Education,Yes,High,Yes,High,7.5,35,2,Andhra Pradesh,2024,Depressive disorders,College Student,5553
+1092,22,Female,Education,No,Medium,Yes,High,8,38,5,Assam,2024,Depressive disorders,College Student,4278
+1093,21,Female,Education,Yes,Medium,No,Low,8.7,46,9,Delhi,2024,Depressive disorders,College Student,3387
+1094,24,Female,Education,Yes,None,No,Low,5.9,80,9,Goa,2024,Depressive disorders,College Student,3750
+1095,20,Female,Education,Yes,High,Yes,High,6.4,50,3,Haryana,2024,Depressive disorders,College Student,6140
+1096,22,Female,Education,No,None,No,Medium,8,66,7,Karnataka,2024,Depressive disorders,College Student,4074
+1097,20,Female,Education,No,Medium,Yes,Medium,4.1,53,3,Kerala,2024,Depressive disorders,College Student,3874
+1098,22,Female,Education,Yes,None,No,High,8.8,80,7,Maharashtra,2024,Depressive disorders,College Student,4749
+1099,22,Female,Education,No,High,Yes,High,9.7,59,10,Manipur,2024,Depressive disorders,College Student,5457
+1100,20,Female,Education,No,None,Yes,Low,9.1,60,5,Meghalaya,2024,Depressive disorders,College Student,5256
+1101,24,Female,Education,No,None,Yes,Low,7.4,31,8,Mizoram,2024,Depressive disorders,College Student,3477
+1102,20,Female,Education,Yes,Medium,Yes,High,6.1,50,3,Nagaland,2024,Depressive disorders,College Student,4050
+1103,23,Female,Education,Yes,None,Yes,High,7,56,0,Odisha,2024,Depressive disorders,College Student,5540
+1104,20,Female,Education,No,None,Yes,Low,6,36,2,Punjab,2024,Depressive disorders,College Student,3555
+1105,24,Female,Education,Yes,None,No,High,8.5,41,9,Rajasthan,2024,Depressive disorders,College Student,3554
+1106,21,Female,Education,Yes,High,No,Medium,6.2,69,10,Sikkim,2024,Depressive disorders,College Student,4084
+1107,23,Female,Education,No,None,No,Low,6.3,64,8,Tamil Nadu,2024,Depressive disorders,College Student,6547
+1108,24,Female,Education,Yes,Medium,Yes,High,6.1,50,3,Tripura,2024,Depressive disorders,College Student,3690
+1109,22,Female,Education,No,Medium,No,High,5.6,43,1,West Bengal,2024,Depressive disorders,College Student,4369
+1110,24,Female,Education,No,None,Yes,High,6.7,63,10,Bihar,2024,Depressive disorders,College Student,3704
+1111,21,Female,Education,No,High,Yes,Low,9.4,37,3,Chhattisgarh,2024,Depressive disorders,College Student,3225
+1112,24,Female,Education,Yes,Medium,No,Low,4.9,51,7,Jharkhand,2024,Depressive disorders,College Student,3831
+1113,21,Female,Education,No,Low,No,Medium,8.8,65,2,Madhya Pradesh,2024,Depressive disorders,College Student,3863
+1114,22,Female,Education,Yes,Low,No,Medium,8.1,40,8,Uttar Pradesh,2024,Depressive disorders,College Student,3677
+1115,22,Female,Education,Yes,None,No,Medium,9.3,79,5,Gujarat,2024,Depressive disorders,College Student,3481
+1116,24,Female,Education,No,Medium,No,Medium,8.7,49,6,Telangana,2024,Depressive disorders,College Student,5492
+1117,20,Male,Education,No,None,Yes,Medium,5.4,43,2,Jammu & Kashmir and Ladakh,2024,Eating disorders,College Student,636
+1118,21,Male,Education,No,Low,No,Low,7.6,30,8,Arunachal Pradesh,2024,Eating disorders,College Student,671
+1119,22,Male,Education,No,None,Yes,High,9.3,72,7,Uttarakhand,2024,Eating disorders,College Student,703
+1120,24,Male,Education,Yes,High,Yes,Low,5.1,69,3,Himachal Pradesh,2024,Eating disorders,College Student,703
+1121,21,Male,Education,Yes,High,Yes,Medium,6.2,30,4,Other Union Territories,2024,Eating disorders,College Student,736
+1122,21,Male,Education,No,None,No,Low,7.5,59,8,Andhra Pradesh,2024,Eating disorders,College Student,665
+1123,20,Male,Education,Yes,Medium,Yes,High,4.2,57,9,Assam,2024,Eating disorders,College Student,608
+1124,20,Male,Education,Yes,Low,No,Low,9.9,52,0,Delhi,2024,Eating disorders,College Student,782
+1125,20,Male,Education,No,None,No,Medium,4.1,32,1,Goa,2024,Eating disorders,College Student,803
+1126,20,Male,Education,Yes,Medium,No,Low,6.4,64,5,Haryana,2024,Eating disorders,College Student,712
+1127,22,Male,Education,Yes,High,No,Low,5.8,74,8,Karnataka,2024,Eating disorders,College Student,697
+1128,24,Male,Education,Yes,None,Yes,Medium,7.3,39,7,Kerala,2024,Eating disorders,College Student,703
+1129,22,Male,Education,Yes,High,No,High,6.4,62,3,Maharashtra,2024,Eating disorders,College Student,710
+1130,23,Male,Education,No,Medium,No,Low,8.4,70,1,Manipur,2024,Eating disorders,College Student,597
+1131,24,Male,Education,No,None,Yes,High,9.4,62,4,Meghalaya,2024,Eating disorders,College Student,632
+1132,24,Male,Education,Yes,None,Yes,Low,6.9,72,1,Mizoram,2024,Eating disorders,College Student,680
+1133,23,Male,Education,Yes,None,No,Medium,8.4,34,9,Nagaland,2024,Eating disorders,College Student,657
+1134,23,Male,Education,Yes,None,Yes,Low,7.5,70,3,Odisha,2024,Eating disorders,College Student,624
+1135,23,Male,Education,No,None,Yes,High,6.4,65,0,Punjab,2024,Eating disorders,College Student,689
+1136,20,Male,Education,Yes,Low,Yes,Medium,7.8,57,9,Rajasthan,2024,Eating disorders,College Student,634
+1137,23,Male,Education,Yes,None,Yes,Medium,9.2,68,8,Sikkim,2024,Eating disorders,College Student,763
+1138,23,Male,Education,No,Low,No,Medium,4.4,58,8,Tamil Nadu,2024,Eating disorders,College Student,694
+1139,23,Male,Education,No,High,Yes,High,7.8,40,3,Tripura,2024,Eating disorders,College Student,636
+1140,20,Male,Education,Yes,Medium,No,Medium,4.6,50,3,West Bengal,2024,Eating disorders,College Student,630
+1141,20,Male,Education,No,Medium,No,Medium,6.2,63,8,Bihar,2024,Eating disorders,College Student,548
+1142,23,Male,Education,Yes,None,No,Low,9.4,72,3,Chhattisgarh,2024,Eating disorders,College Student,638
+1143,22,Male,Education,Yes,None,No,Medium,8.7,73,1,Jharkhand,2024,Eating disorders,College Student,606
+1144,20,Male,Education,Yes,None,Yes,High,4.9,72,10,Madhya Pradesh,2024,Eating disorders,College Student,614
+1145,21,Male,Education,Yes,Low,Yes,Medium,7.6,57,4,Uttar Pradesh,2024,Eating disorders,College Student,587
+1146,24,Male,Education,Yes,Low,Yes,Medium,7.8,57,9,Gujarat,2024,Eating disorders,College Student,702
+1147,21,Male,Education,Yes,Medium,No,Low,8.5,78,6,Telangana,2024,Eating disorders,College Student,700
+1148,21,Female,Education,No,None,Yes,Medium,6.4,60,8,Jammu & Kashmir and Ladakh,2024,Eating disorders,College Student,273
+1149,23,Female,Education,No,Medium,Yes,Low,7,56,2,Arunachal Pradesh,2024,Eating disorders,College Student,290
+1150,20,Female,Education,No,High,No,Low,4.9,73,6,Uttarakhand,2024,Eating disorders,College Student,306
+1151,24,Female,Education,Yes,None,Yes,Medium,7.2,45,2,Himachal Pradesh,2024,Eating disorders,College Student,303
+1152,20,Female,Education,Yes,High,Yes,Low,5.4,31,2,Other Union Territories,2024,Eating disorders,College Student,319
+1153,24,Female,Education,Yes,Low,No,Low,9.1,50,8,Andhra Pradesh,2024,Eating disorders,College Student,289
+1154,20,Female,Education,Yes,None,No,Medium,8.4,36,2,Assam,2024,Eating disorders,College Student,263
+1155,20,Female,Education,Yes,High,No,Medium,7.9,57,2,Delhi,2024,Eating disorders,College Student,339
+1156,21,Female,Education,Yes,None,Yes,High,6.3,56,3,Goa,2024,Eating disorders,College Student,350
+1157,23,Female,Education,No,High,Yes,Medium,6.2,37,0,Haryana,2024,Eating disorders,College Student,311
+1158,23,Female,Education,Yes,Medium,Yes,Medium,6.7,51,4,Karnataka,2024,Eating disorders,College Student,301
+1159,23,Female,Education,Yes,Medium,No,Low,7.4,44,0,Kerala,2024,Eating disorders,College Student,306
+1160,20,Female,Education,No,None,Yes,Medium,4.8,65,2,Maharashtra,2024,Eating disorders,College Student,306
+1161,23,Female,Education,No,Medium,Yes,Medium,9.6,38,6,Manipur,2024,Eating disorders,College Student,259
+1162,23,Female,Education,Yes,High,No,Low,8.4,58,10,Meghalaya,2024,Eating disorders,College Student,271
+1163,23,Female,Education,Yes,High,No,Low,6.5,58,7,Mizoram,2024,Eating disorders,College Student,288
+1164,23,Female,Education,No,Low,Yes,Medium,9.9,38,4,Nagaland,2024,Eating disorders,College Student,283
+1165,24,Female,Education,No,None,No,High,6.9,71,6,Odisha,2024,Eating disorders,College Student,267
+1166,23,Female,Education,No,None,No,High,8.9,73,10,Punjab,2024,Eating disorders,College Student,294
+1167,21,Female,Education,Yes,None,No,Medium,8.9,57,1,Rajasthan,2024,Eating disorders,College Student,274
+1168,21,Female,Education,No,None,No,High,6.4,53,9,Sikkim,2024,Eating disorders,College Student,333
+1169,20,Female,Education,No,High,Yes,Low,8.2,67,9,Tamil Nadu,2024,Eating disorders,College Student,302
+1170,24,Female,Education,Yes,Medium,No,High,5.9,47,5,Tripura,2024,Eating disorders,College Student,273
+1171,22,Female,Education,Yes,None,No,Low,9.4,72,3,West Bengal,2024,Eating disorders,College Student,272
+1172,20,Female,Education,No,None,Yes,Medium,9.7,46,0,Bihar,2024,Eating disorders,College Student,234
+1173,23,Female,Education,No,None,Yes,Medium,8,42,8,Chhattisgarh,2024,Eating disorders,College Student,274
+1174,24,Female,Education,No,High,No,Low,5.9,46,4,Jharkhand,2024,Eating disorders,College Student,260
+1175,20,Female,Education,No,Medium,Yes,Medium,6.7,72,6,Madhya Pradesh,2024,Eating disorders,College Student,263
+1176,24,Female,Education,No,None,No,Medium,5.2,58,9,Uttar Pradesh,2024,Eating disorders,College Student,252
+1177,21,Female,Education,Yes,High,No,Medium,7.1,63,8,Gujarat,2024,Eating disorders,College Student,301
+1178,24,Female,Education,No,Low,No,Low,7.3,78,3,Telangana,2024,Eating disorders,College Student,301
+1179,21,Male,Education,Yes,None,No,High,4.6,44,1,Jammu & Kashmir and Ladakh,2024,Attention-deficit/hyperactivity disorder,College Student,89
+1180,20,Male,Education,Yes,High,Yes,High,7,30,3,Arunachal Pradesh,2024,Attention-deficit/hyperactivity disorder,College Student,65
+1181,24,Male,Education,Yes,None,Yes,High,8.1,42,2,Uttarakhand,2024,Attention-deficit/hyperactivity disorder,College Student,34
+1182,24,Male,Education,Yes,None,No,High,8.5,56,4,Himachal Pradesh,2024,Attention-deficit/hyperactivity disorder,College Student,122
+1183,20,Male,Education,No,None,No,Medium,5.8,35,9,Other Union Territories,2024,Attention-deficit/hyperactivity disorder,College Student,67
+1184,20,Male,Education,Yes,None,No,Medium,8.3,79,0,Andhra Pradesh,2024,Attention-deficit/hyperactivity disorder,College Student,788
+1185,24,Male,Education,No,None,No,Low,5.1,80,6,Assam,2024,Attention-deficit/hyperactivity disorder,College Student,98
+1186,24,Male,Education,Yes,Medium,No,High,6.4,53,1,Delhi,2024,Attention-deficit/hyperactivity disorder,College Student,566
+1187,22,Male,Education,Yes,Low,No,High,8.7,63,7,Goa,2024,Attention-deficit/hyperactivity disorder,College Student,43
+1188,22,Male,Education,Yes,None,No,Low,4.4,78,4,Haryana,2024,Attention-deficit/hyperactivity disorder,College Student,45
+1189,22,Male,Education,No,None,Yes,High,8.1,55,5,Karnataka,2024,Attention-deficit/hyperactivity disorder,College Student,65
+1190,21,Male,Education,No,Medium,No,Low,4.8,37,9,Kerala,2024,Attention-deficit/hyperactivity disorder,College Student,76
+1191,22,Male,Education,No,Low,Yes,Medium,7.5,72,3,Maharashtra,2024,Attention-deficit/hyperactivity disorder,College Student,87
+1192,22,Male,Education,Yes,High,Yes,Low,8.1,47,4,Manipur,2024,Attention-deficit/hyperactivity disorder,College Student,32
+1193,20,Male,Education,Yes,Medium,No,Low,4.9,51,7,Meghalaya,2024,Attention-deficit/hyperactivity disorder,College Student,34
+1194,23,Male,Education,No,None,Yes,Low,8.9,57,6,Mizoram,2024,Attention-deficit/hyperactivity disorder,College Student,54
+1195,24,Male,Education,Yes,Low,No,Medium,6.3,72,3,Nagaland,2024,Attention-deficit/hyperactivity disorder,College Student,12
+1196,20,Male,Education,Yes,Low,Yes,Medium,8.2,46,4,Odisha,2024,Attention-deficit/hyperactivity disorder,College Student,21
+1197,21,Male,Education,Yes,Low,No,Medium,7,41,9,Punjab,2024,Attention-deficit/hyperactivity disorder,College Student,89
+1198,22,Male,Education,No,Low,No,Low,7.1,72,5,Rajasthan,2024,Attention-deficit/hyperactivity disorder,College Student,65
+1199,22,Male,Education,Yes,None,Yes,Low,6.9,72,1,Sikkim,2024,Attention-deficit/hyperactivity disorder,College Student,67
+1200,20,Male,Education,No,None,No,High,8.2,79,10,Tamil Nadu,2024,Attention-deficit/hyperactivity disorder,College Student,9
+1201,21,Male,Education,Yes,None,Yes,Low,8.6,58,9,Tripura,2024,Attention-deficit/hyperactivity disorder,College Student,78
+1202,22,Male,Education,No,None,No,High,6.3,48,7,West Bengal,2024,Attention-deficit/hyperactivity disorder,College Student,766
+1203,23,Male,Education,No,Medium,Yes,Medium,6.7,72,6,Bihar,2024,Attention-deficit/hyperactivity disorder,College Student,45
+1204,24,Male,Education,No,Medium,Yes,High,5,78,2,Chhattisgarh,2024,Attention-deficit/hyperactivity disorder,College Student,655
+1205,22,Male,Education,Yes,Low,No,Low,5.4,66,7,Jharkhand,2024,Attention-deficit/hyperactivity disorder,College Student,90
+1206,24,Male,Education,Yes,Low,No,High,4.2,70,8,Madhya Pradesh,2024,Attention-deficit/hyperactivity disorder,College Student,789
+1207,24,Male,Education,Yes,None,No,Medium,6.7,67,9,Uttar Pradesh,2024,Attention-deficit/hyperactivity disorder,College Student,765
+1208,20,Male,Education,Yes,None,No,High,5.5,50,2,Gujarat,2024,Attention-deficit/hyperactivity disorder,College Student,67
+1209,21,Male,Education,No,Low,Yes,Medium,5.4,50,3,Telangana,2024,Attention-deficit/hyperactivity disorder,College Student,876
+1210,20,Female,Education,Yes,Medium,Yes,Medium,4.8,40,7,Jammu & Kashmir and Ladakh,2024,Attention-deficit/hyperactivity disorder,College Student,789
+1211,20,Female,Education,Yes,None,Yes,High,4.5,76,4,Arunachal Pradesh,2024,Attention-deficit/hyperactivity disorder,College Student,34
+1212,24,Female,Education,Yes,Low,No,Medium,7.7,33,1,Uttarakhand,2024,Attention-deficit/hyperactivity disorder,College Student,54
+1213,22,Female,Education,No,Low,Yes,Medium,8.8,47,5,Himachal Pradesh,2024,Attention-deficit/hyperactivity disorder,College Student,23
+1214,24,Female,Education,Yes,None,Yes,Medium,7.5,69,6,Other Union Territories,2024,Attention-deficit/hyperactivity disorder,College Student,87
+1215,22,Female,Education,No,Low,No,High,8.2,30,6,Andhra Pradesh,2024,Attention-deficit/hyperactivity disorder,College Student,56
+1216,22,Female,Education,Yes,None,No,Low,7.5,62,3,Assam,2024,Attention-deficit/hyperactivity disorder,College Student,788
+1217,23,Female,Education,No,None,Yes,Medium,4.7,69,7,Delhi,2024,Attention-deficit/hyperactivity disorder,College Student,87
+1218,20,Female,Education,No,None,No,High,4.4,61,6,Goa,2024,Attention-deficit/hyperactivity disorder,College Student,66
+1219,23,Female,Education,No,Medium,Yes,Low,7.7,79,7,Haryana,2024,Attention-deficit/hyperactivity disorder,College Student,54
+1220,22,Female,Education,No,High,Yes,Medium,4.1,69,6,Karnataka,2024,Attention-deficit/hyperactivity disorder,College Student,76
+1221,20,Female,Education,No,Low,No,Low,6,65,2,Kerala,2024,Attention-deficit/hyperactivity disorder,College Student,655
+1222,21,Female,Education,No,None,Yes,High,8.6,40,3,Maharashtra,2024,Attention-deficit/hyperactivity disorder,College Student,877
+1223,22,Female,Education,No,Low,Yes,Medium,5.3,62,5,Manipur,2024,Attention-deficit/hyperactivity disorder,College Student,78
+1224,23,Female,Education,No,High,No,High,5.9,60,8,Meghalaya,2024,Attention-deficit/hyperactivity disorder,College Student,65
+1225,23,Female,Education,No,Medium,No,Medium,5.6,36,6,Mizoram,2024,Attention-deficit/hyperactivity disorder,College Student,543
+1226,20,Female,Education,No,Low,No,Low,8.1,56,9,Nagaland,2024,Attention-deficit/hyperactivity disorder,College Student,56
+1227,20,Female,Education,Yes,None,No,High,8.8,80,7,Odisha,2024,Attention-deficit/hyperactivity disorder,College Student,678
+1228,21,Female,Education,Yes,Medium,Yes,Low,4.9,37,9,Punjab,2024,Attention-deficit/hyperactivity disorder,College Student,34
+1229,20,Female,Education,No,High,Yes,High,7.6,43,0,Rajasthan,2024,Attention-deficit/hyperactivity disorder,College Student,54
+1230,22,Female,Education,Yes,None,Yes,Medium,7.9,54,5,Sikkim,2024,Attention-deficit/hyperactivity disorder,College Student,876
+1231,24,Female,Education,Yes,None,Yes,High,6.6,61,8,Tamil Nadu,2024,Attention-deficit/hyperactivity disorder,College Student,87
+1232,23,Female,Education,No,None,No,High,6,33,0,Tripura,2024,Attention-deficit/hyperactivity disorder,College Student,56
+1233,20,Female,Education,No,High,No,Low,5.5,35,8,West Bengal,2024,Attention-deficit/hyperactivity disorder,College Student,66
+1234,22,Female,Education,Yes,Medium,No,Low,5.6,67,5,Bihar,2024,Attention-deficit/hyperactivity disorder,College Student,55
+1235,20,Female,Education,No,None,Yes,High,8.8,57,0,Chhattisgarh,2024,Attention-deficit/hyperactivity disorder,College Student,43
+1236,22,Female,Education,No,None,Yes,High,8.8,57,0,Jharkhand,2024,Attention-deficit/hyperactivity disorder,College Student,64
+1237,21,Female,Education,No,Low,No,High,8.2,30,6,Madhya Pradesh,2024,Attention-deficit/hyperactivity disorder,College Student,53
+1238,20,Female,Education,Yes,None,No,High,5.7,43,9,Uttar Pradesh,2024,Attention-deficit/hyperactivity disorder,College Student,76
+1239,24,Female,Education,No,Low,No,Medium,4.4,58,8,Gujarat,2024,Attention-deficit/hyperactivity disorder,College Student,54
+1240,23,Female,Education,Yes,None,Yes,Medium,7.7,33,5,Telangana,2024,Attention-deficit/hyperactivity disorder,College Student,7
+1241,24,Male,Education,No,High,Yes,Medium,9.7,73,10,Jammu & Kashmir and Ladakh,2024,Schizophrenia,College Student,51
+1242,21,Male,Education,No,Low,Yes,Medium,6.1,44,10,Arunachal Pradesh,2024,Schizophrenia,College Student,52
+1243,21,Male,Education,No,None,No,Low,9.9,37,9,Uttarakhand,2024,Schizophrenia,College Student,51
+1244,21,Male,Education,No,None,Yes,Low,4.2,40,3,Himachal Pradesh,2024,Schizophrenia,College Student,51
+1245,21,Male,Education,No,Low,Yes,Low,6,61,7,Other Union Territories,2024,Schizophrenia,College Student,52
+1246,23,Male,Education,No,None,No,High,8.2,79,10,Andhra Pradesh,2024,Schizophrenia,College Student,51
+1247,21,Male,Education,Yes,None,No,High,6.6,74,3,Assam,2024,Schizophrenia,College Student,50
+1248,22,Male,Education,No,High,No,High,8.2,49,2,Delhi,2024,Schizophrenia,College Student,52
+1249,23,Male,Education,Yes,None,Yes,Low,4.9,47,0,Goa,2024,Schizophrenia,College Student,52
+1250,21,Male,Education,Yes,Medium,Yes,Low,7.7,57,5,Haryana,2024,Schizophrenia,College Student,51
+1251,21,Male,Education,Yes,High,Yes,High,9.8,54,8,Karnataka,2024,Schizophrenia,College Student,51
+1252,20,Male,Education,No,None,Yes,High,6.7,58,10,Kerala,2024,Schizophrenia,College Student,52
+1253,20,Male,Education,No,Medium,Yes,Low,8.5,36,2,Maharashtra,2024,Schizophrenia,College Student,51
+1254,23,Male,Education,Yes,None,Yes,High,9.6,55,4,Manipur,2024,Schizophrenia,College Student,51
+1255,21,Male,Education,Yes,None,No,Low,8.9,37,2,Meghalaya,2024,Schizophrenia,College Student,51
+1256,23,Male,Education,Yes,Low,No,High,9,31,9,Mizoram,2024,Schizophrenia,College Student,51
+1257,22,Male,Education,Yes,Low,Yes,Medium,4.4,67,2,Nagaland,2024,Schizophrenia,College Student,51
+1258,21,Male,Education,Yes,None,No,Medium,7.6,79,7,Odisha,2024,Schizophrenia,College Student,51
+1259,20,Male,Education,Yes,None,Yes,High,5.3,68,10,Punjab,2024,Schizophrenia,College Student,51
+1260,21,Male,Education,Yes,Low,Yes,High,9.5,30,9,Rajasthan,2024,Schizophrenia,College Student,51
+1261,22,Male,Education,Yes,None,No,Medium,9.3,79,5,Sikkim,2024,Schizophrenia,College Student,52
+1262,20,Male,Education,No,Medium,Yes,Low,7,56,2,Tamil Nadu,2024,Schizophrenia,College Student,46
+1263,22,Male,Education,No,High,No,Low,6.4,68,0,Tripura,2024,Schizophrenia,College Student,52
+1264,24,Male,Education,Yes,None,No,Medium,6.6,53,3,West Bengal,2024,Schizophrenia,College Student,52
+1265,24,Male,Education,Yes,Medium,Yes,Low,5.9,67,5,Bihar,2024,Schizophrenia,College Student,51
+1266,20,Male,Education,No,None,Yes,Low,5.8,40,9,Chhattisgarh,2024,Schizophrenia,College Student,51
+1267,22,Male,Education,Yes,None,Yes,Low,7.6,66,10,Jharkhand,2024,Schizophrenia,College Student,51
+1268,24,Male,Education,No,Medium,Yes,Low,7.9,32,3,Madhya Pradesh,2024,Schizophrenia,College Student,51
+1269,22,Male,Education,Yes,None,Yes,Low,7.8,47,10,Uttar Pradesh,2024,Schizophrenia,College Student,51
+1270,20,Male,Education,No,None,Yes,Medium,4.9,56,8,Gujarat,2024,Schizophrenia,College Student,52
+1271,23,Male,Education,No,Medium,No,High,9.3,66,9,Telangana,2024,Schizophrenia,College Student,52
+1272,22,Female,Education,Yes,Medium,No,High,9.1,63,4,Jammu & Kashmir and Ladakh,2024,Schizophrenia,College Student,38
+1273,24,Female,Education,Yes,None,Yes,Medium,7.4,60,9,Arunachal Pradesh,2024,Schizophrenia,College Student,38
+1274,20,Female,Education,No,None,Yes,Medium,4.1,76,2,Uttarakhand,2024,Schizophrenia,College Student,38
+1275,24,Female,Education,Yes,None,Yes,Low,5.1,54,0,Himachal Pradesh,2024,Schizophrenia,College Student,39
+1276,22,Female,Education,Yes,Low,Yes,Medium,7.8,57,9,Other Union Territories,2024,Schizophrenia,College Student,38
+1277,23,Female,Education,No,Low,No,Low,6,65,2,Andhra Pradesh,2024,Schizophrenia,College Student,38
+1278,24,Female,Education,Yes,None,No,Low,7.5,47,8,Assam,2024,Schizophrenia,College Student,38
+1279,24,Female,Education,No,None,No,Low,9.9,37,9,Delhi,2024,Schizophrenia,College Student,38
+1280,21,Female,Education,Yes,None,No,Low,4.6,31,2,Goa,2024,Schizophrenia,College Student,39
+1281,23,Female,Education,Yes,None,No,Medium,8.1,62,9,Haryana,2024,Schizophrenia,College Student,38
+1282,22,Female,Education,Yes,None,Yes,Low,5.5,74,6,Karnataka,2024,Schizophrenia,College Student,38
+1283,22,Female,Education,Yes,Low,Yes,High,5,59,10,Kerala,2024,Schizophrenia,College Student,39
+1284,20,Female,Education,No,None,No,High,8,48,6,Maharashtra,2024,Schizophrenia,College Student,38
+1285,22,Female,Education,No,None,Yes,High,9.6,71,5,Manipur,2024,Schizophrenia,College Student,38
+1286,22,Female,Education,Yes,None,No,Low,4.2,33,4,Meghalaya,2024,Schizophrenia,College Student,38
+1287,23,Female,Education,Yes,None,No,High,5.7,43,9,Mizoram,2024,Schizophrenia,College Student,38
+1288,23,Female,Education,No,None,Yes,Medium,6.8,49,3,Nagaland,2024,Schizophrenia,College Student,38
+1289,22,Female,Education,No,None,No,High,6.9,71,6,Odisha,2024,Schizophrenia,College Student,38
+1290,21,Female,Education,Yes,High,Yes,Medium,6.2,30,4,Punjab,2024,Schizophrenia,College Student,38
+1291,23,Female,Education,Yes,Medium,Yes,High,6.7,49,1,Rajasthan,2024,Schizophrenia,College Student,38
+1292,23,Female,Education,No,Low,No,Low,8.1,61,2,Sikkim,2024,Schizophrenia,College Student,39
+1293,21,Female,Education,Yes,None,No,Low,9.5,31,8,Tamil Nadu,2024,Schizophrenia,College Student,33
+1294,24,Female,Education,Yes,High,Yes,Low,9.6,52,3,Tripura,2024,Schizophrenia,College Student,38
+1295,23,Female,Education,Yes,None,Yes,High,8.5,59,3,West Bengal,2024,Schizophrenia,College Student,38
+1296,20,Female,Education,No,None,No,High,8.9,34,1,Bihar,2024,Schizophrenia,College Student,38
+1297,22,Female,Education,Yes,None,No,Medium,5.5,71,4,Chhattisgarh,2024,Schizophrenia,College Student,38
+1298,23,Female,Education,No,Low,No,High,8.2,30,6,Jharkhand,2024,Schizophrenia,College Student,37
+1299,24,Female,Education,No,High,No,Medium,8.8,62,8,Madhya Pradesh,2024,Schizophrenia,College Student,38
+1300,22,Female,Education,Yes,High,No,Low,7.7,46,7,Uttar Pradesh,2024,Schizophrenia,College Student,37
+1301,23,Female,Education,No,None,No,Low,7,60,8,Gujarat,2024,Schizophrenia,College Student,38
+1302,21,Female,Education,No,None,No,High,6.5,41,7,Telangana,2024,Schizophrenia,College Student,38
+1303,28,Male,Engineering,No,None,Yes,Medium,4.1,76,2,Jammu & Kashmir and Ladakh,2024,Anxiety disorders,Work ,543
+1304,26,Male,Sales,No,High,No,High,8.5,42,1,Arunachal Pradesh,2024,Anxiety disorders,Work ,545
+1305,27,Male,Other,Yes,None,Yes,High,6.2,46,4,Uttarakhand,2024,Anxiety disorders,Work ,542
+1306,29,Male,IT,No,None,No,High,8,48,6,Himachal Pradesh,2024,Anxiety disorders,Work ,543
+1307,26,Male,Healthcare,Yes,None,Yes,Medium,6,61,3,Other Union Territories,2024,Anxiety disorders,Work ,543
+1308,26,Male,Finance,No,Medium,No,High,9.9,76,8,Andhra Pradesh,2024,Anxiety disorders,Work ,544
+1309,26,Male,Healthcare,No,High,No,Low,7.5,38,3,Assam,2024,Anxiety disorders,Work ,546
+1310,26,Male,Other,Yes,Low,Yes,Low,4.3,38,8,Delhi,2024,Anxiety disorders,Work ,541
+1311,25,Male,Finance,Yes,Medium,Yes,Medium,7.8,77,1,Goa,2024,Anxiety disorders,Work ,407
+1312,29,Male,Engineering,Yes,Medium,No,High,5.7,57,7,Haryana,2024,Anxiety disorders,Work ,541
+1313,28,Male,Engineering,No,None,No,High,9.1,37,4,Karnataka,2024,Anxiety disorders,Work ,542
+1314,26,Male,Engineering,Yes,Medium,Yes,Low,5.9,67,5,Kerala,2024,Anxiety disorders,Work ,629
+1315,25,Male,Healthcare,No,None,No,Medium,8.1,58,0,Maharashtra,2024,Anxiety disorders,Work ,539
+1316,25,Male,Other,No,High,Yes,Medium,6.4,64,8,Manipur,2024,Anxiety disorders,Work ,647
+1317,26,Male,Engineering,Yes,None,No,Low,8.3,77,7,Meghalaya,2024,Anxiety disorders,Work ,543
+1318,29,Male,Healthcare,No,Medium,Yes,Low,5.3,45,7,Mizoram,2024,Anxiety disorders,Work ,541
+1319,29,Male,Finance,Yes,High,Yes,High,4.8,50,8,Nagaland,2024,Anxiety disorders,Work ,544
+1320,25,Male,Other,No,None,Yes,Low,9.9,37,7,Odisha,2024,Anxiety disorders,Work ,544
+1321,28,Male,Education,Yes,Medium,Yes,High,4.3,65,8,Punjab,2024,Anxiety disorders,Work ,484
+1322,29,Male,Engineering,Yes,None,No,Low,7.2,77,5,Rajasthan,2024,Anxiety disorders,Work ,605
+1323,28,Male,Education,Yes,Medium,No,Medium,5.8,71,6,Sikkim,2024,Anxiety disorders,Work ,543
+1324,29,Male,Sales,Yes,Medium,No,Medium,5,35,9,Tamil Nadu,2024,Anxiety disorders,Work ,500
+1325,29,Male,Engineering,No,None,Yes,High,6.9,50,1,Tripura,2024,Anxiety disorders,Work ,545
+1326,26,Male,Engineering,No,Low,No,High,8.4,33,4,West Bengal,2024,Anxiety disorders,Work ,517
+1327,28,Male,Sales,No,None,No,Low,4.5,76,7,Bihar,2024,Anxiety disorders,Work ,543
+1328,26,Male,Finance,Yes,Low,Yes,Low,6.8,44,3,Chhattisgarh,2024,Anxiety disorders,Work ,368
+1329,27,Male,Education,No,Low,Yes,Medium,5.3,62,5,Jharkhand,2024,Anxiety disorders,Work ,628
+1330,29,Male,Sales,No,Low,No,High,7.6,53,1,Madhya Pradesh,2024,Anxiety disorders,Work ,388
+1331,26,Male,Other,Yes,High,Yes,High,6.8,33,10,Uttar Pradesh,2024,Anxiety disorders,Work ,476
+1332,25,Male,Other,Yes,None,No,High,9,59,1,Gujarat,2024,Anxiety disorders,Work ,452
+1333,26,Male,Other,No,Low,Yes,Medium,9.9,38,4,Telangana,2024,Anxiety disorders,Work ,543
+1334,27,Female,Healthcare,No,Medium,Yes,Low,7.2,32,8,Jammu & Kashmir and Ladakh,2024,Anxiety disorders,Work ,747
+1335,25,Female,Engineering,No,None,No,High,8.5,40,6,Arunachal Pradesh,2024,Anxiety disorders,Work ,739
+1336,26,Female,Finance,Yes,None,No,Medium,4.4,43,1,Uttarakhand,2024,Anxiety disorders,Work ,744
+1337,26,Female,Healthcare,No,Low,No,High,6,59,5,Himachal Pradesh,2024,Anxiety disorders,Work ,743
+1338,25,Female,Finance,No,None,Yes,High,9.4,62,4,Other Union Territories,2024,Anxiety disorders,Work ,742
+1339,27,Female,Education,Yes,Medium,Yes,High,9.9,75,0,Andhra Pradesh,2024,Anxiety disorders,Work ,741
+1340,28,Female,Other,Yes,Low,No,Low,9.3,66,10,Assam,2024,Anxiety disorders,Work ,744
+1341,28,Female,Sales,Yes,None,No,Low,5.7,77,0,Delhi,2024,Anxiety disorders,Work ,742
+1342,29,Female,Education,No,Low,No,Medium,8.2,42,1,Goa,2024,Anxiety disorders,Work ,568
+1343,25,Female,Finance,Yes,None,Yes,Medium,7.5,51,5,Haryana,2024,Anxiety disorders,Work ,742
+1344,29,Female,Sales,No,None,Yes,High,7.2,35,4,Karnataka,2024,Anxiety disorders,Work ,741
+1345,25,Female,IT,No,Medium,No,High,9.8,58,5,Kerala,2024,Anxiety disorders,Work ,950
+1346,27,Female,IT,Yes,None,Yes,Low,9.5,48,10,Maharashtra,2024,Anxiety disorders,Work ,740
+1347,28,Female,Sales,Yes,High,Yes,Low,9.3,75,0,Manipur,2024,Anxiety disorders,Work ,938
+1348,29,Female,Finance,Yes,None,Yes,Medium,8.9,79,1,Meghalaya,2024,Anxiety disorders,Work ,742
+1349,26,Female,Engineering,No,None,No,High,5.5,64,5,Mizoram,2024,Anxiety disorders,Work ,742
+1350,27,Female,Healthcare,No,Low,Yes,High,8.3,50,7,Nagaland,2024,Anxiety disorders,Work ,740
+1351,25,Female,Sales,Yes,Medium,Yes,Medium,6.7,51,4,Odisha,2024,Anxiety disorders,Work ,744
+1352,28,Female,Healthcare,Yes,Low,No,Medium,9.3,71,4,Punjab,2024,Anxiety disorders,Work ,657
+1353,28,Female,Healthcare,No,Medium,No,High,5.6,43,1,Rajasthan,2024,Anxiety disorders,Work ,788
+1354,29,Female,Finance,No,High,No,Low,5.5,35,8,Sikkim,2024,Anxiety disorders,Work ,742
+1355,28,Female,Education,No,Low,No,Medium,5.5,32,1,Tamil Nadu,2024,Anxiety disorders,Work ,743
+1356,25,Female,Healthcare,Yes,Medium,No,Medium,7.4,66,9,Tripura,2024,Anxiety disorders,Work ,740
+1357,28,Female,Sales,Yes,None,No,Medium,9.7,48,10,West Bengal,2024,Anxiety disorders,Work ,819
+1358,28,Female,Sales,No,High,Yes,Medium,6.5,78,1,Bihar,2024,Anxiety disorders,Work ,749
+1359,27,Female,Sales,Yes,High,Yes,High,4.8,50,8,Chhattisgarh,2024,Anxiety disorders,Work ,561
+1360,26,Female,Education,Yes,Medium,No,Medium,9,80,2,Jharkhand,2024,Anxiety disorders,Work ,811
+1361,27,Female,Education,No,None,Yes,Medium,6.8,49,3,Madhya Pradesh,2024,Anxiety disorders,Work ,537
+1362,28,Female,Healthcare,Yes,None,Yes,Low,8.6,58,9,Uttar Pradesh,2024,Anxiety disorders,Work ,746
+1363,28,Female,Education,No,High,Yes,High,9.2,38,1,Gujarat,2024,Anxiety disorders,Work ,706
+1364,25,Female,Other,Yes,None,Yes,Medium,7.9,54,5,Telangana,2024,Anxiety disorders,Work ,741
+1365,29,Male,Finance,Yes,High,No,Low,8.5,36,2,Jammu & Kashmir and Ladakh,2024,Bipolar disorder,Work ,33
+1366,27,Male,Sales,Yes,High,Yes,Medium,8.9,56,0,Arunachal Pradesh,2024,Bipolar disorder,Work ,34
+1367,25,Male,Engineering,Yes,Medium,Yes,High,9,66,5,Uttarakhand,2024,Bipolar disorder,Work ,37
+1368,25,Male,Healthcare,No,High,Yes,Low,7.4,32,9,Himachal Pradesh,2024,Bipolar disorder,Work ,34
+1369,26,Male,Other,Yes,Medium,Yes,High,8.9,77,7,Other Union Territories,2024,Bipolar disorder,Work ,33
+1370,25,Male,Healthcare,Yes,Medium,No,Medium,7.3,61,7,Andhra Pradesh,2024,Bipolar disorder,Work ,34
+1371,26,Male,IT,No,Medium,Yes,High,8,38,5,Assam,2024,Bipolar disorder,Work ,35
+1372,25,Male,Education,Yes,Medium,No,High,9.1,34,3,Delhi,2024,Bipolar disorder,Work ,34
+1373,26,Male,Healthcare,Yes,None,No,Medium,8.8,78,7,Goa,2024,Bipolar disorder,Work ,33
+1374,27,Male,Other,Yes,Medium,Yes,Low,10,71,9,Haryana,2024,Bipolar disorder,Work ,35
+1375,26,Male,IT,No,Low,Yes,Low,9.3,39,7,Karnataka,2024,Bipolar disorder,Work ,35
+1376,25,Male,Healthcare,Yes,High,No,Low,7.7,46,7,Kerala,2024,Bipolar disorder,Work ,33
+1377,26,Male,Education,Yes,Medium,No,High,5.4,80,4,Maharashtra,2024,Bipolar disorder,Work ,35
+1378,25,Male,Healthcare,No,High,No,Low,4.5,70,5,Manipur,2024,Bipolar disorder,Work ,35
+1379,27,Male,Sales,Yes,Medium,No,Low,5.7,30,0,Meghalaya,2024,Bipolar disorder,Work ,35
+1380,28,Male,IT,Yes,None,No,Low,9.5,31,8,Mizoram,2024,Bipolar disorder,Work ,34
+1381,26,Male,Education,Yes,None,Yes,High,8.1,42,2,Nagaland,2024,Bipolar disorder,Work ,35
+1382,26,Male,Education,Yes,Medium,Yes,Medium,4.3,65,10,Odisha,2024,Bipolar disorder,Work ,35
+1383,27,Male,Healthcare,No,None,No,High,6.9,71,6,Punjab,2024,Bipolar disorder,Work ,35
+1384,29,Male,Other,Yes,None,Yes,Low,4,73,8,Rajasthan,2024,Bipolar disorder,Work ,35
+1385,29,Male,Education,Yes,Low,No,Low,9.6,38,5,Sikkim,2024,Bipolar disorder,Work ,34
+1386,27,Male,Engineering,No,None,No,Low,8.5,45,7,Tamil Nadu,2024,Bipolar disorder,Work ,32
+1387,27,Male,Education,Yes,None,Yes,Low,8.3,43,7,Tripura,2024,Bipolar disorder,Work ,35
+1388,27,Male,Finance,No,Low,No,Low,7.1,72,5,West Bengal,2024,Bipolar disorder,Work ,34
+1389,28,Male,Engineering,Yes,None,Yes,High,6,66,4,Bihar,2024,Bipolar disorder,Work ,34
+1390,25,Male,Sales,Yes,Low,Yes,Medium,6.3,44,0,Chhattisgarh,2024,Bipolar disorder,Work ,36
+1391,27,Male,Finance,No,None,No,Medium,5.2,58,9,Jharkhand,2024,Bipolar disorder,Work ,35
+1392,28,Male,Healthcare,Yes,None,No,High,6,63,6,Madhya Pradesh,2024,Bipolar disorder,Work ,36
+1393,28,Male,Engineering,No,Medium,Yes,High,8,38,5,Uttar Pradesh,2024,Bipolar disorder,Work ,35
+1394,29,Male,Engineering,No,None,No,Low,7,65,4,Gujarat,2024,Bipolar disorder,Work ,34
+1395,27,Male,Healthcare,Yes,Low,No,High,4.1,45,0,Telangana,2024,Bipolar disorder,Work ,34
+1396,29,Female,Finance,Yes,High,Yes,High,4.8,37,5,Jammu & Kashmir and Ladakh,2024,Bipolar disorder,Work ,28
+1397,28,Female,Healthcare,Yes,High,Yes,Medium,7.7,50,10,Arunachal Pradesh,2024,Bipolar disorder,Work ,28
+1398,29,Female,Other,No,Medium,Yes,Medium,9.5,45,1,Uttarakhand,2024,Bipolar disorder,Work ,30
+1399,26,Female,Finance,No,None,No,Medium,5.1,61,10,Himachal Pradesh,2024,Bipolar disorder,Work ,28
+1400,25,Female,Sales,No,High,No,Medium,9.1,67,9,Other Union Territories,2024,Bipolar disorder,Work ,27
+1401,28,Female,Education,No,None,No,High,8.2,79,10,Andhra Pradesh,2024,Bipolar disorder,Work ,29
+1402,28,Female,Healthcare,No,High,Yes,Medium,6.4,64,8,Assam,2024,Bipolar disorder,Work ,30
+1403,28,Female,IT,Yes,Low,No,High,6.4,67,0,Delhi,2024,Bipolar disorder,Work ,28
+1404,28,Female,IT,No,Medium,Yes,High,9.3,48,8,Goa,2024,Bipolar disorder,Work ,27
+1405,26,Female,Engineering,No,Low,Yes,Low,5.2,58,1,Haryana,2024,Bipolar disorder,Work ,28
+1406,27,Female,Other,Yes,None,Yes,Low,7.6,63,4,Karnataka,2024,Bipolar disorder,Work ,29
+1407,27,Female,Sales,Yes,None,No,Medium,9.7,32,4,Kerala,2024,Bipolar disorder,Work ,26
+1408,29,Female,Other,No,None,Yes,High,7.2,35,4,Maharashtra,2024,Bipolar disorder,Work ,28
+1409,27,Female,Healthcare,No,None,Yes,High,7.2,35,4,Manipur,2024,Bipolar disorder,Work ,29
+1410,29,Female,Other,No,None,No,Medium,8.3,79,10,Meghalaya,2024,Bipolar disorder,Work ,28
+1411,25,Female,Finance,No,High,No,Low,5.3,68,0,Mizoram,2024,Bipolar disorder,Work ,28
+1412,28,Female,Other,No,None,Yes,High,9.6,71,5,Nagaland,2024,Bipolar disorder,Work ,29
+1413,26,Female,Finance,No,Medium,Yes,Low,7.7,53,10,Odisha,2024,Bipolar disorder,Work ,30
+1414,28,Female,Other,No,None,No,Low,9.5,69,9,Punjab,2024,Bipolar disorder,Work ,28
+1415,25,Female,Healthcare,Yes,None,Yes,Low,5.9,64,0,Rajasthan,2024,Bipolar disorder,Work ,29
+1416,26,Female,IT,Yes,None,No,High,9.2,66,3,Sikkim,2024,Bipolar disorder,Work ,28
+1417,26,Female,IT,Yes,None,No,Medium,9.7,73,5,Tamil Nadu,2024,Bipolar disorder,Work ,25
+1418,29,Female,Healthcare,No,None,No,High,8,48,6,Tripura,2024,Bipolar disorder,Work ,29
+1419,29,Female,Healthcare,Yes,Medium,No,High,9.1,34,3,West Bengal,2024,Bipolar disorder,Work ,28
+1420,28,Female,Engineering,Yes,Low,No,High,8.5,65,8,Bihar,2024,Bipolar disorder,Work ,29
+1421,27,Female,Other,No,High,No,Low,4.8,64,6,Chhattisgarh,2024,Bipolar disorder,Work ,30
+1422,28,Female,IT,Yes,None,Yes,High,9.9,75,0,Jharkhand,2024,Bipolar disorder,Work ,30
+1423,27,Female,Other,Yes,High,Yes,High,6.4,59,9,Madhya Pradesh,2024,Bipolar disorder,Work ,29
+1424,26,Female,IT,Yes,Low,No,Low,9.6,38,5,Uttar Pradesh,2024,Bipolar disorder,Work ,30
+1425,29,Female,Engineering,Yes,Low,Yes,High,7.6,78,0,Gujarat,2024,Bipolar disorder,Work ,29
+1426,26,Female,Healthcare,Yes,Medium,No,Low,8.7,46,9,Telangana,2024,Bipolar disorder,Work ,28
+1427,27,Male,Other,Yes,None,Yes,High,5.4,73,4,Arunachal Pradesh,2024,Depressive disorders,Work ,4310
+1428,25,Male,Engineering,No,Medium,Yes,High,8.4,73,2,Uttarakhand,2024,Depressive disorders,Work ,2920
+1429,27,Male,IT,No,None,Yes,Low,6.1,70,10,Himachal Pradesh,2024,Depressive disorders,Work ,3330
+1430,28,Male,Healthcare,No,Low,No,High,6,59,5,Other Union Territories,2024,Depressive disorders,Work ,3627
+1431,28,Male,Other,No,Low,Yes,Low,9.9,71,0,Andhra Pradesh,2024,Depressive disorders,Work ,4607
+1432,29,Male,IT,Yes,None,No,High,8.5,41,9,Assam,2024,Depressive disorders,Work ,3399
+1433,25,Male,Engineering,No,None,Yes,Low,7.8,72,6,Delhi,2024,Depressive disorders,Work ,2696
+1434,27,Male,Other,No,Medium,No,High,5.5,60,10,Goa,2024,Depressive disorders,Work ,3283
+1435,28,Male,Sales,No,Medium,Yes,Medium,4.8,71,10,Haryana,2024,Depressive disorders,Work ,4665
+1436,25,Male,Engineering,No,None,No,High,9.8,37,3,Karnataka,2024,Depressive disorders,Work ,3584
+1437,29,Male,IT,Yes,None,No,High,9.4,47,6,Kerala,2024,Depressive disorders,Work ,3354
+1438,25,Male,IT,Yes,None,No,Low,9.2,75,10,Maharashtra,2024,Depressive disorders,Work ,3871
+1439,27,Male,Other,No,None,Yes,Low,4.6,40,10,Manipur,2024,Depressive disorders,Work ,3757
+1440,28,Male,Engineering,No,Medium,Yes,Medium,5.6,52,5,Meghalaya,2024,Depressive disorders,Work ,4291
+1441,25,Male,Finance,No,None,No,High,6.5,41,7,Mizoram,2024,Depressive disorders,Work ,2851
+1442,29,Male,IT,Yes,High,Yes,High,9.8,54,8,Nagaland,2024,Depressive disorders,Work ,3300
+1443,27,Male,Other,Yes,Low,No,High,8.2,62,4,Odisha,2024,Depressive disorders,Work ,4371
+1444,28,Male,Other,No,None,Yes,High,7.2,35,4,Punjab,2024,Depressive disorders,Work ,2374
+1445,29,Male,Healthcare,No,Medium,Yes,High,9.3,48,8,Rajasthan,2024,Depressive disorders,Work ,3192
+1446,26,Male,Education,No,None,Yes,Low,9.1,60,5,Sikkim,2024,Depressive disorders,Work ,3173
+1447,25,Male,IT,No,Medium,No,Medium,5.6,36,6,Tamil Nadu,2024,Depressive disorders,Work ,4824
+1448,25,Male,Sales,Yes,Medium,Yes,High,9.9,75,0,Tripura,2024,Depressive disorders,Work ,2960
+1449,25,Male,Sales,No,None,No,High,9.4,45,4,West Bengal,2024,Depressive disorders,Work ,2847
+1450,25,Male,IT,Yes,Medium,Yes,High,6.1,50,3,Bihar,2024,Depressive disorders,Work ,2755
+1451,26,Male,Education,Yes,None,Yes,Low,4.5,43,5,Chhattisgarh,2024,Depressive disorders,Work ,2200
+1452,27,Male,Engineering,Yes,None,Yes,Low,6.7,35,0,Jharkhand,2024,Depressive disorders,Work ,3668
+1453,27,Male,IT,No,Low,Yes,Low,7.4,35,2,Madhya Pradesh,2024,Depressive disorders,Work ,2645
+1454,28,Male,Engineering,Yes,None,Yes,Medium,7.9,54,5,Uttar Pradesh,2024,Depressive disorders,Work ,2963
+1455,28,Male,Education,Yes,None,No,Low,9.8,53,4,Gujarat,2024,Depressive disorders,Work ,2919
+1456,28,Male,Sales,No,Medium,Yes,Medium,4.1,39,5,Telangana,2024,Depressive disorders,Work ,4511
+1457,29,Female,Sales,No,None,Yes,Medium,7.4,40,3,Jammu & Kashmir and Ladakh,2024,Depressive disorders,Work ,3869
+1458,26,Female,IT,No,Low,No,Medium,7.9,50,5,Arunachal Pradesh,2024,Depressive disorders,Work ,5503
+1459,27,Female,Education,Yes,None,Yes,Low,5.5,74,6,Uttarakhand,2024,Depressive disorders,Work ,3817
+1460,28,Female,Other,No,Medium,No,Medium,8.3,53,3,Himachal Pradesh,2024,Depressive disorders,Work ,4322
+1461,29,Female,Finance,No,High,Yes,High,4.6,33,6,Other Union Territories,2024,Depressive disorders,Work ,4598
+1462,25,Female,Healthcare,Yes,None,No,Medium,7.6,79,7,Andhra Pradesh,2024,Depressive disorders,Work ,5695
+1463,27,Female,IT,No,None,No,Medium,6.8,45,2,Assam,2024,Depressive disorders,Work ,4378
+1464,29,Female,Healthcare,No,None,No,Medium,5.4,47,9,Delhi,2024,Depressive disorders,Work ,3683
+1465,26,Female,Finance,Yes,Low,Yes,Medium,6.3,44,0,Goa,2024,Depressive disorders,Work ,4007
+1466,28,Female,Finance,Yes,High,Yes,High,5.8,48,5,Haryana,2024,Depressive disorders,Work ,6498
+1467,29,Female,Engineering,Yes,High,Yes,Low,9.5,62,10,Karnataka,2024,Depressive disorders,Work ,4328
+1468,28,Female,Finance,No,None,No,High,4.7,46,4,Kerala,2024,Depressive disorders,Work ,4096
+1469,27,Female,Engineering,Yes,None,Yes,Low,6.7,35,0,Maharashtra,2024,Depressive disorders,Work ,5112
+1470,26,Female,Education,Yes,None,Yes,Medium,5.6,35,5,Manipur,2024,Depressive disorders,Work ,5724
+1471,26,Female,Finance,No,Low,Yes,High,4.2,54,1,Meghalaya,2024,Depressive disorders,Work ,5398
+1472,28,Female,Engineering,Yes,None,No,Medium,10,72,8,Mizoram,2024,Depressive disorders,Work ,3771
+1473,28,Female,Healthcare,No,Medium,Yes,High,7.9,76,3,Nagaland,2024,Depressive disorders,Work ,4293
+1474,28,Female,Engineering,No,Low,Yes,Low,7.8,75,2,Odisha,2024,Depressive disorders,Work ,5689
+1475,26,Female,IT,No,None,No,High,8,48,6,Punjab,2024,Depressive disorders,Work ,3830
+1476,25,Female,IT,No,None,No,Medium,8,63,7,Rajasthan,2024,Depressive disorders,Work ,3880
+1477,29,Female,Engineering,No,High,No,Low,5.9,46,4,Sikkim,2024,Depressive disorders,Work ,4343
+1478,25,Female,Engineering,Yes,None,No,High,9.4,47,6,Tamil Nadu,2024,Depressive disorders,Work ,6988
+1479,28,Female,Other,Yes,None,No,High,4.3,51,2,Tripura,2024,Depressive disorders,Work ,3937
+1480,28,Female,Finance,No,None,No,Medium,6.3,60,9,West Bengal,2024,Depressive disorders,Work ,4794
+1481,26,Female,Other,Yes,Low,No,High,4.4,62,9,Bihar,2024,Depressive disorders,Work ,3997
+1482,26,Female,Healthcare,No,Low,No,High,4.6,59,4,Chhattisgarh,2024,Depressive disorders,Work ,3395
+1483,27,Female,IT,No,None,Yes,High,5.8,80,1,Jharkhand,2024,Depressive disorders,Work ,4094
+1484,28,Female,Healthcare,Yes,Low,Yes,High,5,59,10,Madhya Pradesh,2024,Depressive disorders,Work ,4007
+1485,27,Female,Engineering,Yes,High,No,Medium,7.1,63,8,Uttar Pradesh,2024,Depressive disorders,Work ,3885
+1486,29,Female,Sales,No,None,Yes,Low,8.9,68,10,Gujarat,2024,Depressive disorders,Work ,3643
+1487,27,Female,Education,Yes,None,No,Low,9.2,48,9,Telangana,2024,Depressive disorders,Work ,5670
+1488,28,Male,IT,No,None,No,High,9.1,37,4,Jammu & Kashmir and Ladakh,2024,Eating disorders,Work ,440
+1489,25,Male,Healthcare,Yes,Medium,Yes,High,4.7,64,6,Arunachal Pradesh,2024,Eating disorders,Work ,462
+1490,26,Male,Other,No,Low,No,Low,7.3,78,3,Uttarakhand,2024,Eating disorders,Work ,484
+1491,27,Male,Education,Yes,None,Yes,Low,4,73,8,Himachal Pradesh,2024,Eating disorders,Work ,481
+1492,25,Male,Engineering,No,Low,No,Medium,7.9,50,5,Other Union Territories,2024,Eating disorders,Work ,504
+1493,25,Male,Engineering,Yes,High,Yes,Low,5.4,31,2,Andhra Pradesh,2024,Eating disorders,Work ,461
+1494,27,Male,IT,No,High,Yes,Medium,6.2,37,0,Assam,2024,Eating disorders,Work ,421
+1495,25,Male,Engineering,No,Medium,Yes,High,9.3,48,8,Delhi,2024,Eating disorders,Work ,532
+1496,25,Male,Education,No,High,No,Medium,8.4,78,9,Goa,2024,Eating disorders,Work ,552
+1497,27,Male,Engineering,No,None,No,Low,7.5,72,7,Haryana,2024,Eating disorders,Work ,490
+1498,26,Male,Healthcare,Yes,High,Yes,Low,6.7,41,4,Karnataka,2024,Eating disorders,Work ,480
+1499,29,Male,Healthcare,Yes,Low,No,Medium,5.6,68,2,Kerala,2024,Eating disorders,Work ,485
+1500,26,Male,Finance,Yes,None,Yes,Low,5.9,64,0,Maharashtra,2024,Eating disorders,Work ,487
+1501,25,Male,Sales,Yes,None,Yes,Low,8.6,41,6,Manipur,2024,Eating disorders,Work ,417
+1502,28,Male,Other,No,Low,No,High,4.6,59,4,Meghalaya,2024,Eating disorders,Work ,437
+1503,26,Male,Other,Yes,High,Yes,High,6.1,43,3,Mizoram,2024,Eating disorders,Work ,466
+1504,29,Male,Sales,Yes,Low,No,High,9,37,10,Nagaland,2024,Eating disorders,Work ,452
+1505,28,Male,Education,Yes,Medium,No,High,9,69,2,Odisha,2024,Eating disorders,Work ,428
+1506,28,Male,IT,Yes,High,No,Medium,8.8,50,9,Punjab,2024,Eating disorders,Work ,470
+1507,25,Male,IT,Yes,None,No,High,5.7,43,9,Rajasthan,2024,Eating disorders,Work ,439
+1508,28,Male,Other,No,Medium,Yes,Low,5.3,45,7,Sikkim,2024,Eating disorders,Work ,525
+1509,29,Male,Sales,No,None,No,Low,7.7,40,3,Tamil Nadu,2024,Eating disorders,Work ,477
+1510,28,Male,Sales,No,Medium,Yes,High,7.7,31,10,Tripura,2024,Eating disorders,Work ,440
+1511,29,Male,Sales,Yes,Medium,No,High,9.1,63,4,West Bengal,2024,Eating disorders,Work ,437
+1512,28,Male,Sales,Yes,High,No,High,5.8,59,3,Bihar,2024,Eating disorders,Work ,379
+1513,28,Male,Education,No,None,No,Low,6.5,78,4,Chhattisgarh,2024,Eating disorders,Work ,438
+1514,26,Male,Other,No,None,No,High,4.2,34,5,Jharkhand,2024,Eating disorders,Work ,419
+1515,28,Male,Finance,No,High,Yes,Low,5.6,55,4,Madhya Pradesh,2024,Eating disorders,Work ,425
+1516,28,Male,Education,No,Medium,Yes,High,6.3,61,5,Uttar Pradesh,2024,Eating disorders,Work ,406
+1517,29,Male,IT,No,None,No,Low,7.5,72,7,Gujarat,2024,Eating disorders,Work ,482
+1518,27,Male,IT,Yes,Medium,Yes,Low,10,71,9,Telangana,2024,Eating disorders,Work ,482
+1519,28,Female,Other,No,High,Yes,Medium,4.1,69,6,Jammu & Kashmir and Ladakh,2024,Eating disorders,Work ,171
+1520,29,Female,Sales,Yes,None,No,Medium,6.7,67,9,Arunachal Pradesh,2024,Eating disorders,Work ,181
+1521,25,Female,IT,Yes,None,Yes,High,9.8,37,1,Uttarakhand,2024,Eating disorders,Work ,190
+1522,28,Female,Education,No,None,No,Low,6.7,33,9,Himachal Pradesh,2024,Eating disorders,Work ,188
+1523,27,Female,Healthcare,Yes,High,Yes,Medium,8.1,74,5,Other Union Territories,2024,Eating disorders,Work ,197
+1524,26,Female,Other,No,Low,Yes,High,4.9,77,6,Andhra Pradesh,2024,Eating disorders,Work ,179
+1525,27,Female,Healthcare,Yes,Medium,Yes,Low,7.7,57,5,Assam,2024,Eating disorders,Work ,165
+1526,26,Female,IT,Yes,None,Yes,High,7.3,74,7,Delhi,2024,Eating disorders,Work ,209
+1527,26,Female,Finance,No,None,No,Low,6.5,78,4,Goa,2024,Eating disorders,Work ,215
+1528,25,Female,Other,Yes,None,Yes,Medium,9.2,68,8,Haryana,2024,Eating disorders,Work ,193
+1529,28,Female,Finance,Yes,Medium,No,Medium,5.4,37,8,Karnataka,2024,Eating disorders,Work ,188
+1530,27,Female,IT,Yes,Medium,No,High,5.9,47,5,Kerala,2024,Eating disorders,Work ,190
+1531,25,Female,Engineering,No,Low,Yes,High,5,54,3,Maharashtra,2024,Eating disorders,Work ,191
+1532,27,Female,IT,Yes,None,No,Low,7.9,64,9,Manipur,2024,Eating disorders,Work ,164
+1533,26,Female,Other,Yes,None,Yes,Medium,4.9,55,1,Meghalaya,2024,Eating disorders,Work ,170
+1534,29,Female,Other,Yes,None,Yes,Low,6.9,72,1,Mizoram,2024,Eating disorders,Work ,180
+1535,27,Female,Healthcare,Yes,None,No,High,7.5,75,8,Nagaland,2024,Eating disorders,Work ,177
+1536,27,Female,Finance,Yes,Medium,No,Low,6.9,50,5,Odisha,2024,Eating disorders,Work ,166
+1537,27,Female,Healthcare,No,Medium,Yes,Medium,9.6,38,6,Punjab,2024,Eating disorders,Work ,183
+1538,28,Female,Healthcare,No,None,Yes,Low,7.2,40,7,Rajasthan,2024,Eating disorders,Work ,172
+1539,27,Female,Sales,Yes,Medium,Yes,Medium,5.2,52,6,Sikkim,2024,Eating disorders,Work ,205
+1540,27,Female,Sales,No,Low,No,High,4.6,59,4,Tamil Nadu,2024,Eating disorders,Work ,187
+1541,28,Female,Other,No,Low,No,Medium,5.3,51,1,Tripura,2024,Eating disorders,Work ,171
+1542,26,Female,Healthcare,No,Low,No,High,7.7,44,1,West Bengal,2024,Eating disorders,Work ,171
+1543,26,Female,Engineering,No,None,No,High,9.7,64,2,Bihar,2024,Eating disorders,Work ,147
+1544,28,Female,Healthcare,No,None,No,Low,6,64,9,Chhattisgarh,2024,Eating disorders,Work ,172
+1545,29,Female,Healthcare,Yes,None,Yes,High,9.9,43,4,Jharkhand,2024,Eating disorders,Work ,163
+1546,28,Female,Other,Yes,None,No,High,5.4,71,7,Madhya Pradesh,2024,Eating disorders,Work ,165
+1547,29,Female,IT,Yes,Medium,Yes,Medium,4.8,40,7,Uttar Pradesh,2024,Eating disorders,Work ,158
+1548,27,Female,Healthcare,No,None,Yes,Low,7.8,72,6,Gujarat,2024,Eating disorders,Work ,189
+1549,27,Female,Healthcare,No,High,Yes,Medium,8.4,31,9,Telangana,2024,Eating disorders,Work ,187
+1550,27,Male,Healthcare,No,None,No,High,9.5,56,5,Jammu & Kashmir and Ladakh,2024,Attention-deficit/hyperactivity disorder,Work ,456
+1551,26,Male,Engineering,No,High,No,Low,8.6,62,3,Arunachal Pradesh,2024,Attention-deficit/hyperactivity disorder,Work ,67
+1552,29,Male,IT,Yes,None,No,High,6.6,74,3,Uttarakhand,2024,Attention-deficit/hyperactivity disorder,Work ,87
+1553,29,Male,Healthcare,Yes,None,Yes,Low,7.7,63,1,Himachal Pradesh,2024,Attention-deficit/hyperactivity disorder,Work ,45
+1554,29,Male,Healthcare,No,None,Yes,Low,4.2,61,5,Other Union Territories,2024,Attention-deficit/hyperactivity disorder,Work ,34
+1555,25,Male,Finance,No,None,Yes,Low,9.9,38,9,Andhra Pradesh,2024,Attention-deficit/hyperactivity disorder,Work ,689
+1556,28,Male,Engineering,No,Medium,No,Medium,7.8,41,6,Assam,2024,Attention-deficit/hyperactivity disorder,Work ,67
+1557,27,Male,Other,Yes,Low,No,Medium,8.7,50,2,Delhi,2024,Attention-deficit/hyperactivity disorder,Work ,98
+1558,25,Male,Finance,Yes,None,Yes,High,5.4,73,4,Goa,2024,Attention-deficit/hyperactivity disorder,Work ,89
+1559,25,Male,Engineering,Yes,None,No,Medium,6.1,44,0,Haryana,2024,Attention-deficit/hyperactivity disorder,Work ,78
+1560,25,Male,IT,Yes,None,Yes,Medium,7,39,0,Karnataka,2024,Attention-deficit/hyperactivity disorder,Work ,67
+1561,29,Male,Sales,Yes,Medium,Yes,Medium,8.9,59,1,Kerala,2024,Attention-deficit/hyperactivity disorder,Work ,34
+1562,28,Male,Other,Yes,None,Yes,High,9.4,40,7,Maharashtra,2024,Attention-deficit/hyperactivity disorder,Work ,23
+1563,29,Male,IT,No,Medium,Yes,High,8.4,73,2,Manipur,2024,Attention-deficit/hyperactivity disorder,Work ,9
+1564,26,Male,Education,No,None,No,Medium,5.4,47,9,Meghalaya,2024,Attention-deficit/hyperactivity disorder,Work ,87
+1565,25,Male,Education,Yes,Medium,No,High,5.7,57,7,Mizoram,2024,Attention-deficit/hyperactivity disorder,Work ,23
+1566,29,Male,Engineering,Yes,Low,Yes,Medium,6.3,44,0,Nagaland,2024,Attention-deficit/hyperactivity disorder,Work ,12
+1567,27,Male,Healthcare,No,Low,Yes,Medium,5.4,50,3,Odisha,2024,Attention-deficit/hyperactivity disorder,Work ,21
+1568,27,Male,Finance,Yes,Low,Yes,Medium,4.4,75,2,Punjab,2024,Attention-deficit/hyperactivity disorder,Work ,34
+1569,28,Male,Engineering,No,None,No,Medium,6.4,55,5,Rajasthan,2024,Attention-deficit/hyperactivity disorder,Work ,677
+1570,27,Male,Education,No,High,Yes,High,9.6,73,3,Sikkim,2024,Attention-deficit/hyperactivity disorder,Work ,876
+1571,27,Male,Sales,Yes,None,Yes,High,9.8,37,1,Tamil Nadu,2024,Attention-deficit/hyperactivity disorder,Work ,56
+1572,27,Male,Sales,Yes,None,No,High,4.6,70,10,Tripura,2024,Attention-deficit/hyperactivity disorder,Work ,677
+1573,29,Female,Other,Yes,High,No,Medium,8.3,66,4,Telangana,2024,Attention-deficit/hyperactivity disorder,Work ,76
+1574,25,Male,Engineering,Yes,Low,No,Medium,5.2,42,2,Jammu & Kashmir and Ladakh,2024,Schizophrenia,Work ,48
+1575,25,Male,Education,Yes,Medium,No,Low,6.5,51,7,Arunachal Pradesh,2024,Schizophrenia,Work ,47
+1576,29,Male,Other,Yes,None,No,High,9.8,51,5,Uttarakhand,2024,Schizophrenia,Work ,47
+1577,26,Male,Finance,No,None,No,Medium,8.8,71,6,Himachal Pradesh,2024,Schizophrenia,Work ,47
+1578,26,Male,Sales,No,None,Yes,Medium,5.4,43,2,Other Union Territories,2024,Schizophrenia,Work ,47
+1579,28,Male,Engineering,Yes,High,No,High,7.4,33,9,Andhra Pradesh,2024,Schizophrenia,Work ,47
+1580,25,Male,Sales,Yes,None,Yes,Medium,4.9,55,1,Assam,2024,Schizophrenia,Work ,47
+1581,27,Male,Other,Yes,None,No,Medium,4.6,67,8,Delhi,2024,Schizophrenia,Work ,47
+1582,27,Male,Education,No,Low,No,Low,4.9,59,7,Goa,2024,Schizophrenia,Work ,48
+1583,28,Male,IT,No,Medium,Yes,High,8,38,5,Haryana,2024,Schizophrenia,Work ,47
+1584,25,Male,Healthcare,Yes,None,No,Medium,5.4,52,10,Karnataka,2024,Schizophrenia,Work ,47
+1585,25,Male,Education,Yes,None,No,Low,7.4,78,4,Kerala,2024,Schizophrenia,Work ,48
+1586,27,Male,IT,Yes,Medium,No,Low,8.7,50,4,Maharashtra,2024,Schizophrenia,Work ,47
+1587,29,Male,Healthcare,Yes,High,No,High,7,64,6,Manipur,2024,Schizophrenia,Work ,47
+1588,29,Male,Engineering,Yes,Medium,No,Medium,9.7,53,6,Meghalaya,2024,Schizophrenia,Work ,47
+1589,25,Male,Other,No,Low,No,Medium,8.1,58,0,Mizoram,2024,Schizophrenia,Work ,47
+1590,28,Male,Engineering,No,Low,No,Medium,4.4,58,8,Nagaland,2024,Schizophrenia,Work ,47
+1591,25,Male,IT,No,None,Yes,Low,4.2,61,5,Odisha,2024,Schizophrenia,Work ,47
+1592,29,Male,Education,No,None,No,Low,7.7,40,3,Punjab,2024,Schizophrenia,Work ,47
+1593,25,Male,IT,Yes,None,Yes,Low,9.5,48,10,Rajasthan,2024,Schizophrenia,Work ,47
+1594,26,Male,Engineering,Yes,None,No,Low,4.2,33,4,Sikkim,2024,Schizophrenia,Work ,48
+1595,28,Male,Sales,Yes,Medium,No,High,6.2,76,4,Tamil Nadu,2024,Schizophrenia,Work ,42
+1596,25,Male,Healthcare,No,Medium,No,Low,5.2,67,10,Tripura,2024,Schizophrenia,Work ,47
+1597,29,Male,Finance,Yes,None,No,High,4.3,51,2,West Bengal,2024,Schizophrenia,Work ,47
+1598,27,Male,Other,No,Low,No,Medium,5.3,51,1,Bihar,2024,Schizophrenia,Work ,48
+1599,28,Male,Education,Yes,Low,Yes,Medium,5.7,35,10,Chhattisgarh,2024,Schizophrenia,Work ,47
+1600,29,Male,Engineering,No,Low,No,Low,8.1,56,9,Jharkhand,2024,Schizophrenia,Work ,48
+1601,29,Male,Finance,No,High,No,Low,8.6,62,3,Madhya Pradesh,2024,Schizophrenia,Work ,48
+1602,27,Male,IT,Yes,High,Yes,High,7.5,35,2,Uttar Pradesh,2024,Schizophrenia,Work ,47
+1603,27,Male,Engineering,Yes,Medium,Yes,High,5.2,34,2,Gujarat,2024,Schizophrenia,Work ,48
+1604,27,Male,IT,Yes,Medium,No,Low,8.7,46,9,Telangana,2024,Schizophrenia,Work ,47
+1605,27,Female,Engineering,Yes,High,No,High,7.4,33,9,Jammu & Kashmir and Ladakh,2024,Schizophrenia,Work ,36
+1606,26,Female,Other,No,High,Yes,Low,5.5,67,5,Arunachal Pradesh,2024,Schizophrenia,Work ,36
+1607,28,Female,Education,Yes,Medium,No,Medium,8.5,62,6,Uttarakhand,2024,Schizophrenia,Work ,36
+1608,25,Female,Other,Yes,None,Yes,Low,9.4,67,6,Himachal Pradesh,2024,Schizophrenia,Work ,37
+1609,29,Female,Other,No,Low,No,Medium,7.9,50,5,Other Union Territories,2024,Schizophrenia,Work ,36
+1610,28,Female,Finance,Yes,Medium,Yes,Medium,5.6,73,2,Andhra Pradesh,2024,Schizophrenia,Work ,36
+1611,26,Female,Healthcare,Yes,None,Yes,Low,8.1,53,10,Assam,2024,Schizophrenia,Work ,36
+1612,27,Female,Other,No,Medium,No,Low,7.9,44,7,Delhi,2024,Schizophrenia,Work ,36
+1613,29,Female,Other,Yes,None,Yes,High,8.1,42,2,Goa,2024,Schizophrenia,Work ,36
+1614,25,Female,Finance,Yes,None,Yes,High,6.2,46,4,Haryana,2024,Schizophrenia,Work ,36
+1615,29,Female,Other,No,Medium,Yes,Medium,6.7,72,6,Karnataka,2024,Schizophrenia,Work ,36
+1616,25,Female,Other,No,None,Yes,Low,8.9,68,10,Kerala,2024,Schizophrenia,Work ,36
+1617,28,Female,Sales,Yes,None,Yes,Medium,7.2,45,2,Maharashtra,2024,Schizophrenia,Work ,36
+1618,28,Female,Finance,Yes,High,No,Low,7.7,46,7,Manipur,2024,Schizophrenia,Work ,36
+1619,26,Female,Education,Yes,None,No,High,6.1,47,5,Meghalaya,2024,Schizophrenia,Work ,36
+1620,25,Female,Finance,No,Medium,Yes,Medium,5.7,31,6,Mizoram,2024,Schizophrenia,Work ,36
+1621,25,Female,Engineering,Yes,Low,No,Medium,5.2,42,2,Nagaland,2024,Schizophrenia,Work ,36
+1622,29,Female,Engineering,No,Low,Yes,High,6.5,43,2,Odisha,2024,Schizophrenia,Work ,36
+1623,27,Female,Other,No,None,No,High,6.8,49,2,Punjab,2024,Schizophrenia,Work ,36
+1624,28,Female,Sales,No,Low,Yes,Medium,5.2,46,9,Rajasthan,2024,Schizophrenia,Work ,36
+1625,25,Female,Other,Yes,None,No,Medium,8.4,52,3,Sikkim,2024,Schizophrenia,Work ,36
+1626,26,Female,Other,Yes,None,Yes,High,8.5,59,3,Tamil Nadu,2024,Schizophrenia,Work ,31
+1627,27,Female,IT,No,None,No,Medium,5.2,40,2,Tripura,2024,Schizophrenia,Work ,36
+1628,25,Female,IT,Yes,Medium,No,Medium,9,80,2,West Bengal,2024,Schizophrenia,Work ,36
+1629,28,Female,Other,Yes,None,No,Low,6.4,79,4,Bihar,2024,Schizophrenia,Work ,36
+1630,28,Female,Engineering,No,None,Yes,Low,9.3,30,0,Chhattisgarh,2024,Schizophrenia,Work ,36
+1631,26,Female,IT,Yes,Low,No,Low,5.4,66,7,Jharkhand,2024,Schizophrenia,Work ,36
+1632,27,Female,Engineering,Yes,Low,No,High,8.3,37,5,Madhya Pradesh,2024,Schizophrenia,Work ,36
+1633,25,Female,Healthcare,No,High,No,Low,8.6,40,5,Uttar Pradesh,2024,Schizophrenia,Work ,36
+1634,28,Female,IT,Yes,High,No,Low,8.5,36,2,Gujarat,2024,Schizophrenia,Work ,36
+1635,27,Female,Sales,Yes,Low,No,Low,9.7,45,0,Telangana,2024,Schizophrenia,Work ,36
+1636,34,Male,IT,No,High,No,Low,7.1,57,2,Jammu & Kashmir and Ladakh,2024,Anxiety disorders,Work ,587
+1637,33,Male,IT,No,Medium,Yes,Low,6.8,80,6,Arunachal Pradesh,2024,Anxiety disorders,Work ,588
+1638,33,Male,Finance,No,Low,No,Medium,5.3,51,1,Uttarakhand,2024,Anxiety disorders,Work ,585
+1639,32,Male,Sales,No,None,No,High,9.7,64,2,Himachal Pradesh,2024,Anxiety disorders,Work ,589
+1640,34,Male,Healthcare,No,None,No,Medium,7.8,55,2,Other Union Territories,2024,Anxiety disorders,Work ,584
+1641,32,Male,Other,Yes,None,No,Medium,9.4,53,6,Andhra Pradesh,2024,Anxiety disorders,Work ,585
+1642,30,Male,Education,No,Low,No,Medium,8.9,66,7,Assam,2024,Anxiety disorders,Work ,586
+1643,34,Male,Education,Yes,None,Yes,Medium,7.4,60,9,Delhi,2024,Anxiety disorders,Work ,588
+1644,30,Male,Healthcare,No,Medium,Yes,Medium,7,41,4,Goa,2024,Anxiety disorders,Work ,438
+1645,32,Male,Engineering,No,Low,No,High,4.6,59,4,Haryana,2024,Anxiety disorders,Work ,585
+1646,31,Male,IT,Yes,High,No,High,7.4,33,9,Karnataka,2024,Anxiety disorders,Work ,584
+1647,31,Male,Sales,No,High,Yes,High,5.3,61,7,Kerala,2024,Anxiety disorders,Work ,680
+1648,30,Male,Healthcare,Yes,Low,Yes,Low,5,37,1,Maharashtra,2024,Anxiety disorders,Work ,584
+1649,31,Male,Healthcare,Yes,Low,Yes,Low,5,37,1,Manipur,2024,Anxiety disorders,Work ,699
+1650,32,Male,Finance,Yes,None,No,Medium,10,72,8,Meghalaya,2024,Anxiety disorders,Work ,587
+1651,31,Male,Engineering,No,High,Yes,Low,4.5,37,5,Mizoram,2024,Anxiety disorders,Work ,586
+1652,31,Male,Other,No,None,No,Low,7.7,42,1,Nagaland,2024,Anxiety disorders,Work ,588
+1653,31,Male,Other,No,Medium,Yes,High,8.4,62,8,Odisha,2024,Anxiety disorders,Work ,586
+1654,30,Male,Engineering,No,Medium,Yes,High,8,38,5,Punjab,2024,Anxiety disorders,Work ,523
+1655,33,Male,Healthcare,Yes,High,Yes,Medium,8.9,56,0,Rajasthan,2024,Anxiety disorders,Work ,653
+1656,34,Male,Engineering,No,None,No,High,8.2,79,0,Sikkim,2024,Anxiety disorders,Work ,588
+1657,33,Male,Healthcare,Yes,Medium,No,High,5.9,47,5,Tamil Nadu,2024,Anxiety disorders,Work ,537
+1658,34,Male,Other,Yes,None,No,High,9.1,50,7,Tripura,2024,Anxiety disorders,Work ,587
+1659,34,Male,IT,Yes,Low,No,High,8.9,35,6,West Bengal,2024,Anxiety disorders,Work ,559
+1660,32,Male,Other,Yes,Medium,No,Medium,4.6,50,3,Bihar,2024,Anxiety disorders,Work ,586
+1661,30,Male,Engineering,Yes,None,No,High,9,59,1,Chhattisgarh,2024,Anxiety disorders,Work ,395
+1662,32,Male,Engineering,No,None,No,High,6.5,41,7,Jharkhand,2024,Anxiety disorders,Work ,676
+1663,34,Male,Education,No,None,Yes,Medium,6.5,71,5,Madhya Pradesh,2024,Anxiety disorders,Work ,417
+1664,34,Male,Education,Yes,None,Yes,Low,9.5,48,10,Uttar Pradesh,2024,Anxiety disorders,Work ,516
+1665,33,Male,Other,No,Medium,No,High,9.9,76,8,Gujarat,2024,Anxiety disorders,Work ,488
+1666,30,Male,Healthcare,No,None,No,Low,10,67,3,Telangana,2024,Anxiety disorders,Work ,587
+1667,32,Female,Sales,Yes,None,No,Medium,9.4,53,6,Jammu & Kashmir and Ladakh,2024,Anxiety disorders,Work ,825
+1668,30,Female,Healthcare,No,High,No,High,4.5,58,0,Arunachal Pradesh,2024,Anxiety disorders,Work ,816
+1669,34,Female,Other,No,None,No,Medium,5.8,35,9,Uttarakhand,2024,Anxiety disorders,Work ,819
+1670,34,Female,IT,Yes,None,Yes,Medium,8.1,46,2,Himachal Pradesh,2024,Anxiety disorders,Work ,820
+1671,30,Female,Sales,Yes,None,No,Low,9.2,48,9,Other Union Territories,2024,Anxiety disorders,Work ,820
+1672,34,Female,Engineering,No,Low,Yes,Medium,4.4,30,6,Andhra Pradesh,2024,Anxiety disorders,Work ,817
+1673,32,Female,Other,No,None,Yes,Low,5.5,40,8,Assam,2024,Anxiety disorders,Work ,826
+1674,34,Female,Other,No,None,No,Low,9.5,69,9,Delhi,2024,Anxiety disorders,Work ,815
+1675,30,Female,Other,No,High,Yes,Low,7.4,32,9,Goa,2024,Anxiety disorders,Work ,619
+1676,32,Female,Finance,No,None,No,Low,7.7,42,1,Haryana,2024,Anxiety disorders,Work ,817
+1677,34,Female,Sales,Yes,None,Yes,High,6.2,46,4,Karnataka,2024,Anxiety disorders,Work ,816
+1678,30,Female,IT,No,Medium,No,Low,8.4,66,8,Kerala,2024,Anxiety disorders,Work ,1048
+1679,33,Female,Engineering,Yes,Low,No,Low,9.9,52,0,Maharashtra,2024,Anxiety disorders,Work ,817
+1680,34,Female,Sales,No,Medium,Yes,Medium,7,41,4,Manipur,2024,Anxiety disorders,Work ,1027
+1681,32,Female,Healthcare,No,None,No,High,6.8,76,7,Meghalaya,2024,Anxiety disorders,Work ,815
+1682,32,Female,Healthcare,No,None,Yes,Low,9.9,37,7,Mizoram,2024,Anxiety disorders,Work ,819
+1683,32,Female,Education,Yes,None,Yes,High,5.4,73,4,Nagaland,2024,Anxiety disorders,Work ,814
+1684,30,Female,Engineering,No,None,Yes,High,8.8,45,7,Odisha,2024,Anxiety disorders,Work ,817
+1685,32,Female,Engineering,No,None,No,High,5.6,65,9,Punjab,2024,Anxiety disorders,Work ,721
+1686,30,Female,IT,No,Low,No,Medium,8.1,58,0,Rajasthan,2024,Anxiety disorders,Work ,870
+1687,33,Female,Engineering,No,Low,Yes,High,6.5,43,2,Sikkim,2024,Anxiety disorders,Work ,819
+1688,34,Female,Finance,No,Medium,No,High,5.5,60,10,Tamil Nadu,2024,Anxiety disorders,Work ,818
+1689,32,Female,Finance,No,Low,No,Low,4.2,39,8,Tripura,2024,Anxiety disorders,Work ,817
+1690,31,Female,Other,Yes,None,Yes,High,6.6,61,8,West Bengal,2024,Anxiety disorders,Work ,905
+1691,32,Female,Healthcare,Yes,Low,Yes,Medium,4.4,67,2,Bihar,2024,Anxiety disorders,Work ,825
+1692,33,Female,Education,No,None,No,Medium,8.1,58,0,Chhattisgarh,2024,Anxiety disorders,Work ,618
+1693,30,Female,Healthcare,No,None,Yes,Low,5.4,54,2,Jharkhand,2024,Anxiety disorders,Work ,892
+1694,33,Female,Other,Yes,Low,No,High,8.3,37,5,Madhya Pradesh,2024,Anxiety disorders,Work ,590
+1695,32,Female,Other,No,None,No,High,5.5,49,4,Uttar Pradesh,2024,Anxiety disorders,Work ,827
+1696,34,Female,Healthcare,No,High,No,Low,5.5,35,8,Gujarat,2024,Anxiety disorders,Work ,781
+1697,33,Female,Sales,Yes,None,No,Medium,4.1,33,0,Telangana,2024,Anxiety disorders,Work ,816
+1698,30,Male,Engineering,Yes,None,No,High,5.5,41,3,Jammu & Kashmir and Ladakh,2024,Bipolar disorder,Work ,30
+1699,31,Male,Engineering,No,High,Yes,Medium,4.9,63,5,Arunachal Pradesh,2024,Bipolar disorder,Work ,31
+1700,32,Male,Other,No,None,Yes,High,9.4,62,4,Uttarakhand,2024,Bipolar disorder,Work ,33
+1701,33,Male,Healthcare,Yes,High,No,Medium,6.2,69,10,Himachal Pradesh,2024,Bipolar disorder,Work ,31
+1702,31,Male,Engineering,Yes,Low,Yes,Medium,5.7,35,10,Other Union Territories,2024,Bipolar disorder,Work ,31
+1703,32,Male,Sales,Yes,Low,No,Low,9.7,45,0,Andhra Pradesh,2024,Bipolar disorder,Work ,31
+1704,30,Male,Sales,Yes,Medium,No,Medium,5.4,37,8,Assam,2024,Bipolar disorder,Work ,32
+1705,34,Male,Finance,Yes,Medium,No,Low,8.2,31,10,Delhi,2024,Bipolar disorder,Work ,31
+1706,34,Male,Other,Yes,Medium,No,Low,8.7,50,4,Goa,2024,Bipolar disorder,Work ,30
+1707,32,Male,Other,No,None,No,High,8.9,73,10,Haryana,2024,Bipolar disorder,Work ,32
+1708,34,Male,IT,Yes,High,No,Medium,6.2,69,10,Karnataka,2024,Bipolar disorder,Work ,32
+1709,33,Male,Engineering,No,Low,No,Low,6.8,66,5,Kerala,2024,Bipolar disorder,Work ,30
+1710,31,Male,Education,No,Medium,Yes,Low,5.3,75,10,Maharashtra,2024,Bipolar disorder,Work ,32
+1711,34,Male,Finance,Yes,None,Yes,High,5.6,36,2,Manipur,2024,Bipolar disorder,Work ,32
+1712,31,Male,Other,No,None,Yes,Medium,4.8,65,2,Meghalaya,2024,Bipolar disorder,Work ,32
+1713,30,Male,Other,No,Medium,No,Medium,8.7,49,6,Mizoram,2024,Bipolar disorder,Work ,31
+1714,31,Male,Education,No,None,No,Low,6.4,66,7,Nagaland,2024,Bipolar disorder,Work ,32
+1715,34,Male,Healthcare,No,None,No,Medium,6.4,55,5,Odisha,2024,Bipolar disorder,Work ,32
+1716,33,Male,Engineering,No,High,Yes,High,9.2,38,1,Punjab,2024,Bipolar disorder,Work ,32
+1717,31,Male,Other,Yes,None,Yes,Medium,4,62,10,Rajasthan,2024,Bipolar disorder,Work ,32
+1718,33,Male,IT,No,None,Yes,High,8.4,44,3,Sikkim,2024,Bipolar disorder,Work ,31
+1719,31,Male,Finance,No,None,Yes,High,9.9,62,8,Tamil Nadu,2024,Bipolar disorder,Work ,29
+1720,34,Male,Sales,No,Low,Yes,High,6.5,43,2,Tripura,2024,Bipolar disorder,Work ,32
+1721,32,Male,Healthcare,Yes,None,Yes,Medium,8.6,59,6,West Bengal,2024,Bipolar disorder,Work ,31
+1722,34,Male,Sales,No,Medium,Yes,Low,8.5,36,2,Bihar,2024,Bipolar disorder,Work ,31
+1723,31,Male,Education,Yes,None,No,Medium,5.3,34,1,Chhattisgarh,2024,Bipolar disorder,Work ,33
+1724,34,Male,Engineering,Yes,None,Yes,Low,8.6,44,2,Jharkhand,2024,Bipolar disorder,Work ,32
+1725,32,Male,Finance,Yes,Low,No,Medium,4.4,72,8,Madhya Pradesh,2024,Bipolar disorder,Work ,33
+1726,33,Male,Engineering,Yes,Low,Yes,Medium,9.2,37,6,Uttar Pradesh,2024,Bipolar disorder,Work ,32
+1727,34,Male,Sales,No,Medium,Yes,Low,4.6,61,9,Gujarat,2024,Bipolar disorder,Work ,32
+1728,34,Male,IT,No,None,No,Low,7.7,42,1,Telangana,2024,Bipolar disorder,Work ,32
+1729,32,Female,Healthcare,Yes,None,No,Low,6.8,32,10,Jammu & Kashmir and Ladakh,2024,Bipolar disorder,Work ,25
+1730,31,Female,Engineering,No,None,Yes,High,7.3,40,6,Arunachal Pradesh,2024,Bipolar disorder,Work ,26
+1731,34,Female,Finance,No,High,Yes,Medium,10,34,7,Uttarakhand,2024,Bipolar disorder,Work ,27
+1732,33,Female,Other,No,None,Yes,High,6.9,50,1,Himachal Pradesh,2024,Bipolar disorder,Work ,26
+1733,31,Female,Education,Yes,Medium,Yes,High,6.1,50,3,Other Union Territories,2024,Bipolar disorder,Work ,26
+1734,32,Female,Education,No,None,No,High,7.6,64,10,Andhra Pradesh,2024,Bipolar disorder,Work ,27
+1735,33,Female,Other,No,Low,No,Medium,5.5,32,1,Assam,2024,Bipolar disorder,Work ,28
+1736,34,Female,Other,No,Medium,No,Low,4.8,37,9,Delhi,2024,Bipolar disorder,Work ,26
+1737,33,Female,Finance,No,High,Yes,High,9.6,73,3,Goa,2024,Bipolar disorder,Work ,25
+1738,31,Female,Education,Yes,Low,No,High,8.4,37,2,Haryana,2024,Bipolar disorder,Work ,26
+1739,30,Female,Other,Yes,None,Yes,High,9,72,7,Karnataka,2024,Bipolar disorder,Work ,26
+1740,32,Female,Other,Yes,None,Yes,Medium,5.7,45,2,Kerala,2024,Bipolar disorder,Work ,25
+1741,31,Female,Engineering,Yes,High,Yes,Low,6.7,41,4,Maharashtra,2024,Bipolar disorder,Work ,26
+1742,33,Female,Engineering,No,None,No,Low,8.1,43,4,Manipur,2024,Bipolar disorder,Work ,26
+1743,31,Female,Healthcare,Yes,None,No,Medium,9.4,53,6,Meghalaya,2024,Bipolar disorder,Work ,26
+1744,33,Female,Engineering,No,Low,Yes,Low,7.4,35,2,Mizoram,2024,Bipolar disorder,Work ,26
+1745,30,Female,Healthcare,Yes,High,Yes,Low,9.6,52,3,Nagaland,2024,Bipolar disorder,Work ,27
+1746,30,Female,Other,No,Low,Yes,Low,9.5,43,1,Odisha,2024,Bipolar disorder,Work ,27
+1747,31,Female,Sales,No,None,No,High,8.5,44,5,Punjab,2024,Bipolar disorder,Work ,26
+1748,34,Female,Sales,No,Low,No,Medium,9.5,40,7,Rajasthan,2024,Bipolar disorder,Work ,26
+1749,30,Female,Healthcare,No,High,Yes,Low,9.4,37,3,Sikkim,2024,Bipolar disorder,Work ,26
+1750,31,Female,Sales,Yes,Low,Yes,Low,8,31,3,Tamil Nadu,2024,Bipolar disorder,Work ,24
+1751,30,Female,Healthcare,No,None,Yes,Low,6.1,69,8,Tripura,2024,Bipolar disorder,Work ,26
+1752,34,Female,Healthcare,No,None,No,Low,5.1,80,6,West Bengal,2024,Bipolar disorder,Work ,26
+1753,30,Female,Healthcare,Yes,High,No,High,9.7,42,6,Bihar,2024,Bipolar disorder,Work ,27
+1754,33,Female,Finance,No,Low,No,Medium,8.2,42,1,Chhattisgarh,2024,Bipolar disorder,Work ,28
+1755,30,Female,Education,No,None,Yes,Low,8.1,33,9,Jharkhand,2024,Bipolar disorder,Work ,27
+1756,34,Female,Finance,No,Low,Yes,High,6.2,61,10,Madhya Pradesh,2024,Bipolar disorder,Work ,27
+1757,31,Female,Education,No,None,No,High,9.1,37,4,Uttar Pradesh,2024,Bipolar disorder,Work ,27
+1758,30,Female,Healthcare,No,High,No,Low,7.1,57,2,Gujarat,2024,Bipolar disorder,Work ,26
+1759,31,Female,Finance,Yes,None,No,Medium,4.2,76,5,Telangana,2024,Bipolar disorder,Work ,26
+1760,31,Male,Sales,Yes,High,Yes,Medium,7.4,76,5,Jammu & Kashmir and Ladakh,2024,Conduct disorder,Work ,65
+1761,30,Male,Engineering,No,Low,No,Medium,7.3,75,8,Arunachal Pradesh,2024,Conduct disorder,Work ,465
+1762,32,Male,Sales,Yes,None,No,Medium,6.5,79,8,Uttarakhand,2024,Conduct disorder,Work ,98
+1763,34,Male,Sales,Yes,Medium,No,Low,9.3,77,1,Himachal Pradesh,2024,Conduct disorder,Work ,786
+1764,34,Male,IT,Yes,None,No,Low,4.2,33,4,Other Union Territories,2024,Conduct disorder,Work ,67
+1765,33,Male,Finance,No,None,No,Low,5.7,58,2,Andhra Pradesh,2024,Conduct disorder,Work ,45
+1766,30,Male,Finance,Yes,Medium,No,High,5.3,70,9,Assam,2024,Conduct disorder,Work ,345
+1767,32,Male,Other,No,Medium,Yes,Low,8.6,49,8,Delhi,2024,Conduct disorder,Work ,67
+1768,30,Male,Sales,Yes,None,Yes,Medium,8.9,79,1,Goa,2024,Conduct disorder,Work ,789
+1769,30,Male,Finance,Yes,Medium,No,Medium,5.4,37,8,Haryana,2024,Conduct disorder,Work ,87
+1770,30,Male,Healthcare,No,None,Yes,Low,7.4,31,8,Karnataka,2024,Conduct disorder,Work ,56
+1771,32,Male,Education,No,None,Yes,High,6.9,30,8,Kerala,2024,Conduct disorder,Work ,765
+1772,32,Male,IT,No,Low,No,Low,6,65,2,Maharashtra,2024,Conduct disorder,Work ,98
+1773,31,Male,Finance,Yes,None,No,Low,9.5,77,4,Manipur,2024,Conduct disorder,Work ,43
+1774,33,Male,Engineering,No,High,Yes,High,5.3,61,7,Meghalaya,2024,Conduct disorder,Work ,54
+1775,31,Male,Education,Yes,None,Yes,High,9.8,52,7,Mizoram,2024,Conduct disorder,Work ,56
+1776,30,Male,Sales,No,Low,No,Low,8.2,40,2,Nagaland,2024,Conduct disorder,Work ,78
+1777,33,Male,IT,Yes,None,No,Medium,10,72,8,Odisha,2024,Conduct disorder,Work ,2
+1778,31,Male,Engineering,No,Low,No,Low,8.6,65,8,Punjab,2024,Conduct disorder,Work ,36
+1779,31,Male,Education,No,None,No,High,5.5,49,4,Rajasthan,2024,Conduct disorder,Work ,76
+1780,32,Male,Engineering,No,None,No,Low,8.5,45,7,Sikkim,2024,Conduct disorder,Work ,54
+1781,34,Male,IT,No,Medium,No,High,9.9,76,8,Tamil Nadu,2024,Conduct disorder,Work ,98
+1782,34,Male,Engineering,Yes,Medium,No,Medium,5,35,9,Tripura,2024,Conduct disorder,Work ,23
+1783,30,Male,IT,No,None,Yes,Medium,9.8,67,5,West Bengal,2024,Conduct disorder,Work ,54
+1784,31,Male,IT,Yes,None,Yes,High,4.3,79,5,Bihar,2024,Conduct disorder,Work ,93
+1785,30,Male,Education,Yes,None,Yes,Medium,4.5,44,8,Chhattisgarh,2024,Conduct disorder,Work ,546
+1786,32,Male,Engineering,No,None,No,Medium,8.1,58,0,Jharkhand,2024,Conduct disorder,Work ,87
+1787,32,Male,Education,Yes,None,No,Low,6.8,32,10,Madhya Pradesh,2024,Conduct disorder,Work ,43
+1788,33,Male,Engineering,Yes,None,Yes,Medium,4.5,41,8,Uttar Pradesh,2024,Conduct disorder,Work ,65
+1789,33,Male,Education,Yes,None,No,High,9,59,1,Gujarat,2024,Conduct disorder,Work ,66
+1790,31,Male,Sales,No,High,Yes,Medium,9.7,73,10,Telangana,2024,Conduct disorder,Work ,43
+1791,33,Female,Finance,Yes,None,No,Medium,9.7,73,5,Jammu & Kashmir and Ladakh,2024,Conduct disorder,Work ,23
+1792,31,Male,Sales,Yes,None,Yes,High,9.5,40,2,Jammu & Kashmir and Ladakh,2024,Depressive disorders,Work ,3486
+1793,33,Male,Other,No,Low,Yes,Medium,9.9,38,4,Arunachal Pradesh,2024,Depressive disorders,Work ,4822
+1794,31,Male,Education,No,None,Yes,High,7,60,3,Uttarakhand,2024,Depressive disorders,Work ,3412
+1795,33,Male,IT,No,Medium,Yes,High,7.7,31,10,Himachal Pradesh,2024,Depressive disorders,Work ,3768
+1796,33,Male,Engineering,No,None,Yes,High,8.8,57,0,Other Union Territories,2024,Depressive disorders,Work ,4096
+1797,32,Male,Education,No,High,No,High,9.4,70,6,Andhra Pradesh,2024,Depressive disorders,Work ,5168
+1798,30,Male,IT,Yes,None,Yes,Medium,4.3,58,7,Assam,2024,Depressive disorders,Work ,3750
+1799,32,Male,Engineering,No,Low,No,Low,4.6,52,4,Delhi,2024,Depressive disorders,Work ,3125
+1800,31,Male,Sales,No,None,No,High,8.3,76,5,Goa,2024,Depressive disorders,Work ,3671
+1801,31,Male,Engineering,No,Medium,Yes,Low,6.8,80,6,Haryana,2024,Depressive disorders,Work ,5268
+1802,34,Male,Sales,Yes,None,No,High,5.5,41,3,Karnataka,2024,Depressive disorders,Work ,3994
+1803,31,Male,Other,No,None,Yes,Low,6.1,69,8,Kerala,2024,Depressive disorders,Work ,3725
+1804,31,Male,Engineering,Yes,None,Yes,Medium,9.8,74,8,Maharashtra,2024,Depressive disorders,Work ,4352
+1805,30,Male,IT,No,Medium,No,High,8.4,66,10,Manipur,2024,Depressive disorders,Work ,4161
+1806,34,Male,Healthcare,Yes,High,Yes,Medium,6.2,30,4,Meghalaya,2024,Depressive disorders,Work ,4764
+1807,34,Male,Education,No,None,Yes,High,4.6,47,0,Mizoram,2024,Depressive disorders,Work ,3301
+1808,30,Male,Engineering,Yes,Low,No,High,4.2,70,8,Nagaland,2024,Depressive disorders,Work ,3794
+1809,33,Male,Engineering,No,High,Yes,Medium,4.9,63,5,Odisha,2024,Depressive disorders,Work ,4917
+1810,33,Male,Other,Yes,None,Yes,Low,5.7,58,2,Punjab,2024,Depressive disorders,Work ,2691
+1811,33,Male,Sales,No,High,Yes,High,7.8,40,3,Rajasthan,2024,Depressive disorders,Work ,3730
+1812,30,Male,Other,Yes,None,Yes,High,6.2,59,2,Sikkim,2024,Depressive disorders,Work ,3631
+1813,32,Male,Finance,No,None,Yes,Low,9.3,50,0,Tamil Nadu,2024,Depressive disorders,Work ,5393
+1814,33,Male,Sales,No,Medium,Yes,High,7.7,31,10,Tripura,2024,Depressive disorders,Work ,3423
+1815,34,Male,Sales,No,Medium,No,Low,5,31,8,West Bengal,2024,Depressive disorders,Work ,3353
+1816,34,Male,Education,No,None,No,Low,6.3,64,8,Bihar,2024,Depressive disorders,Work ,3190
+1817,31,Male,Other,No,None,No,Medium,5.4,47,9,Chhattisgarh,2024,Depressive disorders,Work ,2514
+1818,31,Male,Sales,No,None,No,High,9.7,64,2,Jharkhand,2024,Depressive disorders,Work ,4328
+1819,30,Male,Education,No,High,No,Low,5.9,46,4,Madhya Pradesh,2024,Depressive disorders,Work ,2934
+1820,34,Male,Sales,Yes,None,No,Low,6.8,32,10,Uttar Pradesh,2024,Depressive disorders,Work ,3381
+1821,31,Male,Other,Yes,None,No,Medium,5.5,71,4,Gujarat,2024,Depressive disorders,Work ,3295
+1822,31,Male,Engineering,No,None,No,Medium,5.1,61,10,Telangana,2024,Depressive disorders,Work ,5011
+1823,34,Female,Sales,Yes,None,No,Medium,8.8,78,7,Jammu & Kashmir and Ladakh,2024,Depressive disorders,Work ,4419
+1824,30,Female,Education,Yes,Low,Yes,Medium,4.2,57,9,Arunachal Pradesh,2024,Depressive disorders,Work ,6163
+1825,34,Female,Other,No,Low,No,High,5.8,42,5,Uttarakhand,2024,Depressive disorders,Work ,4410
+1826,32,Female,Healthcare,Yes,Medium,No,Medium,6.7,54,1,Himachal Pradesh,2024,Depressive disorders,Work ,4903
+1827,30,Female,Education,Yes,None,Yes,Medium,4,62,10,Other Union Territories,2024,Depressive disorders,Work ,5214
+1828,31,Female,Education,Yes,Low,Yes,Medium,9.2,37,6,Andhra Pradesh,2024,Depressive disorders,Work ,6329
+1829,34,Female,Engineering,Yes,None,Yes,High,8.1,42,2,Assam,2024,Depressive disorders,Work ,4766
+1830,34,Female,Healthcare,Yes,High,No,Medium,8.6,30,3,Delhi,2024,Depressive disorders,Work ,4248
+1831,34,Female,Other,Yes,None,No,High,4.6,70,10,Goa,2024,Depressive disorders,Work ,4563
+1832,34,Female,Sales,No,High,Yes,Low,8.1,37,5,Haryana,2024,Depressive disorders,Work ,7246
+1833,30,Female,Finance,No,Medium,Yes,Medium,9.5,45,1,Karnataka,2024,Depressive disorders,Work ,4824
+1834,34,Female,Education,Yes,None,No,Medium,6.1,44,0,Kerala,2024,Depressive disorders,Work ,4672
+1835,31,Female,Other,Yes,Low,No,High,4.1,45,0,Maharashtra,2024,Depressive disorders,Work ,5795
+1836,33,Female,Healthcare,Yes,High,No,Medium,6.3,52,7,Manipur,2024,Depressive disorders,Work ,6468
+1837,33,Male,Education,Yes,High,Yes,Low,9.6,52,3,Arunachal Pradesh,2024,Eating disorders,Work ,268
+1838,34,Male,Other,Yes,Medium,No,Medium,9,80,2,Himachal Pradesh,2024,Eating disorders,Work ,278
+1839,31,Male,Engineering,No,Low,No,Medium,5,67,1,Other Union Territories,2024,Eating disorders,Work ,292
+1840,33,Male,Other,Yes,None,Yes,Low,4.2,32,7,Andhra Pradesh,2024,Eating disorders,Work ,270
+1841,33,Male,Healthcare,No,None,Yes,High,4.6,47,0,Assam,2024,Eating disorders,Work ,246
+1842,33,Male,Engineering,Yes,Medium,No,Low,5.6,67,5,Delhi,2024,Eating disorders,Work ,306
+1843,33,Male,IT,Yes,None,No,High,5.4,71,7,Goa,2024,Eating disorders,Work ,321
+1844,31,Male,Other,Yes,High,Yes,Low,8.1,47,4,Haryana,2024,Eating disorders,Work ,285
+1845,32,Male,Finance,Yes,Low,Yes,High,6.6,47,7,Karnataka,2024,Eating disorders,Work ,279
+1846,32,Male,Engineering,Yes,High,Yes,High,4.8,50,8,Kerala,2024,Eating disorders,Work ,283
+1847,33,Male,IT,No,Low,No,Low,6.8,66,5,Maharashtra,2024,Eating disorders,Work ,282
+1848,30,Male,Healthcare,No,None,No,High,9.3,61,9,Manipur,2024,Eating disorders,Work ,246
+1849,33,Male,Other,Yes,Low,Yes,Medium,5.4,30,5,Meghalaya,2024,Eating disorders,Work ,255
+1850,32,Male,Engineering,No,Low,Yes,Medium,5.6,73,9,Mizoram,2024,Eating disorders,Work ,270
