@@ -1,1 +1,6 @@
-streamlit>=1.36\npandas>=2.0\nplotly>=5.18\n
+streamlit>=1.36
+pandas>=2.0
+plotly>=5.18
+scikit-learn
+numpy
+joblib
